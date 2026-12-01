@@ -41,7 +41,7 @@ jobs:
         run: |
           python -m src.crimewatch.site_data --out web/public/data \
             --previous "$SITE_URL/data/incidents.json" --hours "${{ inputs.hours || '48' }}"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
