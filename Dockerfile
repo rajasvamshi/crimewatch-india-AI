@@ -1,7 +1,7 @@
 # CrimeWatch India - production image.
 # Secure by default: CW_APP_ENV=production refuses to start without authentication and
 # disables the Live Pulse simulation. Mount users/secrets at runtime; never bake them in.
-FROM python:3.11-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
