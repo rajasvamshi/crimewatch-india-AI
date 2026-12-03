@@ -1,4 +1,24 @@
 release_id,day,state_name,district_name,police_station,category,release_url
+01c88b82ceabf4f0,2026-12-03,Delhi,Special Cell,Swr,Robbery,https://delhipolice.gov.in/Images/newpressrelease/38856_03%2012%2026%20SPL%20CELL%20SWR%20DACOITY.pdf
+145ce21e5ad11c41,2026-12-03,Delhi,Outer,-,Snatching,https://delhipolice.gov.in/Images/newpressrelease/51247_03%2012%2026%20OD%20SPECIAL%20DRIVE.pdf
+24a1309f0ee388e8,2026-12-03,Delhi,Special Cell,Swr,Murder,https://delhipolice.gov.in/Images/newpressrelease/82866_03%2012%2026%20SPL%20CELL%20SWR%20MURDER.pdf
+2b41df1cdee07e66,2026-12-03,Delhi,South,-,Awareness,https://delhipolice.gov.in/Images/newpressrelease/41152_03%2012%2026%20SD%20Drug%20Awareness.pdf
+335daacaca03fe25,2026-12-03,Delhi,North East,Sonia Vihar,Other,https://delhipolice.gov.in/Images/newpressrelease/92662_03%2012%2026%20NED%20PS%20SONIA%20VIHAR%20BOOTLEGGER.pdf
+4f3ff5acd7c63696,2026-12-03,Delhi,New Delhi,Mandir Marg,Robbery,https://delhipolice.gov.in/Images/newpressrelease/50072_03%2012%2026%20NDD%20PS%20MANDIR%20MARG%20DACOITY.pdf
+64357d29185a597b,2026-12-03,Delhi,Central,Prasad Nagar,Theft,https://delhipolice.gov.in/Images/newpressrelease/19201_03%2012%2026%20CD%20PS%20PRASAD%20NAGAR%20THEFT.pdf
+6726aa7f04e13f99,2026-12-03,Delhi,Unspecified,Traffic,Awareness,https://delhipolice.gov.in/Images/newpressrelease/40390_03%2012%2026%20TRAFFIC%20AWARENESS.pdf
+76239d1c10b48820,2026-12-03,Delhi,North East,Jafrabad,Robbery,https://delhipolice.gov.in/Images/newpressrelease/80349_03%2012%2026%20NED%20PS%20JAFRABAD%20ROBBERY.pdf
+7cb63d3f2bbf09d1,2026-12-03,Delhi,Dwarka,Jail Bail Release Cell,Domestic Violence,https://delhipolice.gov.in/Images/newpressrelease/17546_03%2012%2026%20DWD%20JAIL%20BAIL%20CELL%20PO.pdf
+8dbd86e3a9833574,2026-12-03,Delhi,South,-,Awareness,https://delhipolice.gov.in/Images/newpressrelease/81714_03%2012%2026%20SD%20Women%20and%20child%20Safety%20and%20cyber%20awairness%20programe.pdf
+926236d7ce01b7c9,2026-12-03,Delhi,Shahdara,Cyber Police Station,Cyber Crime,https://delhipolice.gov.in/Images/newpressrelease/79707_03%2012%2026%20SHD%20PS%20CYBER%20FRAUDSTER.pdf
+94ec807b225cbbbb,2026-12-03,Delhi,Rohini,Special Staff,Gambling,https://delhipolice.gov.in/Images/newpressrelease/83483_03%2012%2026%20RHN%20STF%20GAMBLING.pdf
+965d85dc11078a26,2026-12-03,Delhi,Dwarka,Special Staff,Other,https://delhipolice.gov.in/Images/newpressrelease/60076_03%2012%2026%20DWD%20SPL%20STAFF%20ILLICIT%20LIQUOR.pdf
+b275046f6601d4dd,2026-12-03,Delhi,Dwarka,-,Awareness,https://delhipolice.gov.in/Images/newpressrelease/74111_03%2012%2026%20DWD%20AWARENESS.pdf
+c66c777fb221db90,2026-12-03,Delhi,Rohini,Traffic,Other,https://delhipolice.gov.in/Images/newpressrelease/73651_03%2012%2026%20TRAFFIC%20MEETING.pdf
+c8563cf629571321,2026-12-03,Delhi,Outer North,-,Missing persons traced,https://delhipolice.gov.in/Images/newpressrelease/57355_03%2012%2026%20OND%20MISSING.pdf
+d096eea72b3b7383,2026-12-03,Delhi,Rohini,-,Awareness,https://delhipolice.gov.in/Images/newpressrelease/71831_03%2012%2026%20RHN%20AWARENESS.pdf
+e2d9a2e611ac211d,2026-12-03,Delhi,North West,-,Awareness,https://delhipolice.gov.in/Images/newpressrelease/53845_03%2012%2026%20NWD%20AWARENESS.pdf
+f109dc6407f34b02,2026-12-03,Delhi,Outer North,Narela Industrial Area,Fraud,https://delhipolice.gov.in/Images/newpressrelease/30357_03%2012%2026%20OND%20NIA%20FICN.pdf
 0ed594a7e593bf43,2026-12-02,Delhi,Special Cell,Swr,Assault,https://delhipolice.gov.in/Images/newpressrelease/25655_02%2012%2026%20SPECIAL%20CELL%20SWR%20EXCHANGE%20OF%20FIRE.pdf
 355b32eb797fbaae,2026-12-02,Delhi,Unspecified,Traffic,Other,https://delhipolice.gov.in/Images/newpressrelease/9575_02%2012%2026%20TRAFFIC%20SPECIAL%20DRIVE.pdf
 4309c297ccaa195c,2026-12-02,Delhi,Outer North,Aats,Other,https://delhipolice.gov.in/Images/newpressrelease/77091_02%2012%2026%20OND%20AATS%20PO.pdf
