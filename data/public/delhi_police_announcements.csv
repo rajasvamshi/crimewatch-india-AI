@@ -1,4 +1,12 @@
 release_id,day,state_name,district_name,police_station,category,release_url
+170738d81a9bd58f,2026-12-07,Delhi,Unspecified,Traffic,Other,https://delhipolice.gov.in/Images/newpressrelease/81688_07%2012%202026%20Traffic%20Reducing%20Traffic%20Congestion%20updated.pdf
+3dc87abdff94dcf0,2026-12-07,Delhi,Dwarka,Chhawla,Missing persons traced,"https://delhipolice.gov.in/Images/newpressrelease/91814_07%2012%20%202026%20Dwarka%20PS%20CHHAWLA,%20%20MISSING.pdf"
+4ac8eb7a65d11fbb,2026-12-07,Delhi,North East,Harsh Vihar,Burglary,https://delhipolice.gov.in/Images/newpressrelease/58928_07%2012%202026%20North%20East%20%20Harsh%20Vihar%20Burglary%20Nexus%20%20busted.pdf
+50c0e84252d76d84,2026-12-07,Delhi,Unspecified,Traffic,Other,https://delhipolice.gov.in/Images/newpressrelease/55295_26%2012%202026%20%20Traffic%20PUCC%20Challans.pdf
+7d9c5c2c31c3caf3,2026-12-07,Delhi,Crime Branch,Arsc- Anti-Robbery & Snatching Cell,Robbery,https://delhipolice.gov.in/Images/newpressrelease/21022_07%2012%202026%20%20Crime%20ARSC%20Riy%20%20%20Extortion.pdf
+974c2c1905ac0bd4,2026-12-07,Delhi,Dwarka,Anti Burglary Cell,Burglary,https://delhipolice.gov.in/Images/newpressrelease/76824_07%2012%202026%20Dwarka%20%20ANTI%20%20BURGLARY%20CELL%20%20PROCLAIMED%20OFFENDER.pdf
+bef88e2ad419c1dc,2026-12-07,Delhi,Dwarka,-,Awareness,https://delhipolice.gov.in/Images/newpressrelease/14479_07%2012%202026%20%20DWD%20DWARKA%20%20%20Dwarka%20%20WOMEN%20SAFETY.pdf
+fe94c48b46eb1042,2026-12-07,Delhi,Outer North,Aats,Other,https://delhipolice.gov.in/Images/newpressrelease/31669_07%2012%2026%20Outer%20North%20AATS%20PO.pdf
 12e985a2200cfe15,2026-12-06,Delhi,Rohini,-,Awareness,https://delhipolice.gov.in/Images/newpressrelease/72288_06%2012%2026%20RHN%20CAMPAIGN.pdf
 2a15c155dd2c5a24,2026-12-06,Delhi,Crime Branch,Wr-I,Fraud,https://delhipolice.gov.in/Images/newpressrelease/32310_06%2012%2026%20CRIME%20BRANCH%20WR%20I%20WANTED.pdf
 3afbad1f57e8f8c6,2026-12-06,Delhi,Dwarka,Dwarka Sec-23,Snatching,https://delhipolice.gov.in/Images/newpressrelease/93003_06%2012%2026%20DWD%20SEC%2023%20SNATCHING.pdf
