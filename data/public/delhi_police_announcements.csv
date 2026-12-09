@@ -1,4 +1,25 @@
 release_id,day,state_name,district_name,police_station,category,release_url
+06b3a837d3ef600a,2026-12-08,Delhi,South East,Badar Pur,Theft,https://delhipolice.gov.in/Images/newpressrelease/92078_08%2012%2026%20SED%20PS%20BADARPUR%20THEFT.pdf
+0965d15a65a9b3e5,2026-12-08,Delhi,Unspecified,Traffic,Other,https://delhipolice.gov.in/Images/newpressrelease/63629_08%2012%2026%20TRAFFIC%20PR.pdf
+1a243d134bff4a63,2026-12-08,Delhi,Crime Branch,Antf- Anti-Narcotics Task Force,Awareness,https://delhipolice.gov.in/Images/newpressrelease/10611_08%2012%2026%20CRIME%20ANTF%20AWARENESS.pdf
+1b68b9e92642c979,2026-12-08,Delhi,Unspecified,Traffic,Other,https://delhipolice.gov.in/Images/newpressrelease/62944_08%2012%2026%20TRAFFIC%20SPECIAL%20DRIVE.pdf
+28fe087a9a7aabd9,2026-12-08,Delhi,Crime Branch,Ags,Drug Offense,https://delhipolice.gov.in/Images/newpressrelease/24874_08%2012%2026%20CRIME%20AGS%20NARCOTICS.pdf
+5e0a38fd3a5d2854,2026-12-08,Delhi,North West,-,Awareness,https://delhipolice.gov.in/Images/newpressrelease/95620_08%2012%2026%20NWD%20AWARENESS.pdf
+67903a6e9dfb091f,2026-12-08,Delhi,Dwarka,Jail Bail Release Cell,Other,https://delhipolice.gov.in/Images/newpressrelease/60624_08%2012%2026%20DWD%20ANTI%20JAIL%20BAIL%20AND%20PO%20CELL%20PO.pdf
+73aed9f0be5c4836,2026-12-08,Delhi,Central,Rajinder Nagar,Snatching,https://delhipolice.gov.in/Images/newpressrelease/6894_08%2012%2026%20CD%20PS%20RAJINDER%20NAGAR%20SNATCHING.pdf
+7e1c57e852ebedea,2026-12-08,Delhi,Dwarka,Special Staff,Drug Offense,https://delhipolice.gov.in/Images/newpressrelease/61824_08%2012%2026%20DWD%20SPECIAL%20STAFF%20NARCOTICS.pdf
+7f34e72cf02d94b3,2026-12-08,Delhi,Rohini,Narcotics Staff,Drug Offense,https://delhipolice.gov.in/Images/newpressrelease/38817_08%2012%2026%20RD%20NARCOTICS%20SQUAD%20GAMBLING.pdf
+831c23c412c5b939,2026-12-08,Delhi,Central,Nabi Karim,Missing persons traced,https://delhipolice.gov.in/Images/newpressrelease/50724_08%2012%2026%20CD%20PS%20NABI%20KARIM%20OPERATION%20MILAP.pdf
+8d59bf14e92476b0,2026-12-08,Delhi,Rohini,Prashant Vihar,Drug Offense,https://delhipolice.gov.in/Images/newpressrelease/82142_08%2012%2026%20RD%20PS%20PRASHANT%20VIHAR%20DRUG%20PEDDLER.pdf
+958d6de1d88166e1,2026-12-08,Delhi,North West,Several,Other,https://delhipolice.gov.in/Images/newpressrelease/83582_08%2012%2026%20NWD%20SEVERAL%20LLICIT%20LIQUOR.pdf
+9c374bf3dcaa4dff,2026-12-08,Delhi,Outer North,Anti Human Traffiking Staff,Missing persons traced,https://delhipolice.gov.in/Images/newpressrelease/20898_08%2012%2026%20OND%20AHTU%20OPERATION%20MILAP.pdf
+9ff69f59c6a7cb9b,2026-12-08,Delhi,Unspecified,Traffic,Other,https://delhipolice.gov.in/Images/newpressrelease/43077_08%2012%2026%20TRAFFIC%20INAUGRATION.pdf
+a2ff996f8f2f5006,2026-12-08,Delhi,West,Janak Puri,Theft,https://delhipolice.gov.in/Images/newpressrelease/30758_08%2012%2026%20WD%20PS%20JANAKPURI%20AUTOLIFTER.pdf
+d37e4f89742904e6,2026-12-08,Delhi,North,-,Robbery,https://delhipolice.gov.in/Images/newpressrelease/19215_08%2012%2026%20ND%20JOINT%20EXCHANGE%20OF%20FIRE.pdf
+e6b1fb11ae018515,2026-12-08,Delhi,Metro,-,Theft,https://delhipolice.gov.in/Images/newpressrelease/50781_08%2012%2026%20METRO%20GOOD%20WORK.pdf
+e79c7844084bdbac,2026-12-08,Delhi,North West,Anti Burglary And Snatching Cell,Burglary,https://delhipolice.gov.in/Images/newpressrelease/81007_08%2012%2026%20NWD%20ABC%20BURGLARY.pdf
+e861cce7777f2770,2026-12-08,Delhi,Central,Patel Nagar,Snatching,https://delhipolice.gov.in/Images/newpressrelease/27484_08%2012%2026%20CD%20%20PS%20PATEL%20NAGAR%20SNATCHER.pdf
+fbe9f8791123f54f,2026-12-08,Delhi,South East,Badar Pur,Other,https://delhipolice.gov.in/Images/newpressrelease/3950_08%2012%2026%20SED%20PS%20BADARPUR%20BOOTLEGGER.pdf
 170738d81a9bd58f,2026-12-07,Delhi,Unspecified,Traffic,Other,https://delhipolice.gov.in/Images/newpressrelease/81688_07%2012%202026%20Traffic%20Reducing%20Traffic%20Congestion%20updated.pdf
 3dc87abdff94dcf0,2026-12-07,Delhi,Dwarka,Chhawla,Missing persons traced,"https://delhipolice.gov.in/Images/newpressrelease/91814_07%2012%20%202026%20Dwarka%20PS%20CHHAWLA,%20%20MISSING.pdf"
 4ac8eb7a65d11fbb,2026-12-07,Delhi,North East,Harsh Vihar,Burglary,https://delhipolice.gov.in/Images/newpressrelease/58928_07%2012%202026%20North%20East%20%20Harsh%20Vihar%20Burglary%20Nexus%20%20busted.pdf
