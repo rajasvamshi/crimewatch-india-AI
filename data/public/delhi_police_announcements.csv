@@ -1,5 +1,22 @@
 release_id,day,state_name,district_name,police_station,category,release_url
+0dda771295557864,2026-12-15,Delhi,East,East District,Other,https://delhipolice.gov.in/Images/newpressrelease/23124_15%2012%2026%20ED%20CP%20DELHI%20VISIT%20PR.pdf
+119e74103bb895eb,2026-12-15,Delhi,East,East District,Drug Offense,https://delhipolice.gov.in/Images/newpressrelease/90154_15%2012%20%2026%20ED%20CP%20DELHI%20RWA%20MEETING.pdf
+5a5a843dfaf4b6e8,2026-12-15,Delhi,South,Malviya Nagar,Robbery,https://delhipolice.gov.in/Images/newpressrelease/16673_15%2012%2026%20SD%20PS%20Malviya%20Nagar%20Robbery.pdf
+9add7acf628956c1,2026-12-15,Delhi,Unspecified,Traffic,Other,https://delhipolice.gov.in/Images/newpressrelease/74645_15%2012%2026%20TRAFFIC%20NR%20SPL%20DRIVE.pdf
+adf18b27c5083335,2026-12-15,Delhi,Central,Karol Bagh,Snatching,https://delhipolice.gov.in/Images/newpressrelease/97221_15%2012%2026%20CD%20PS%20KAROL%20BAGH%20Snatching.pdf
+be9a00e0d1110820,2026-12-15,Delhi,Central,Nabi Karim,Gambling,https://delhipolice.gov.in/Images/newpressrelease/65365_15%2012%2026%20CD%20PS%20NABI%20KARIM%20GAMBLING.pdf
+da9f9a84f84ffc07,2026-12-15,Delhi,South,Cyber Police Station,Cyber Crime,https://delhipolice.gov.in/Images/newpressrelease/33328_15%2012%2026%20SD%20PS%20Cyber%20Fraudsters.pdf
+0df21d9555d2db3a,2026-12-14,Delhi,Central,Nabi Karim,Snatching,https://delhipolice.gov.in/Images/newpressrelease/90841_14%2012%2026%20CD%20PS%20NABI%20KARIM%20SNATCHING.pdf
+3039e177e4ccf0ce,2026-12-14,Delhi,Outer North,Narela,Arms Act,https://delhipolice.gov.in/Images/newpressrelease/34471_14%2012%2026%20OND%20PS%20NARELA%20ARMS%20ACT.pdf
+3b429b053c4e9bdc,2026-12-14,Delhi,Unspecified,Traffic,Other,https://delhipolice.gov.in/Images/newpressrelease/55205_14%2012%2026%20TRAFFIC%20SPECIAL%20DRIVE.pdf
+4c6967fb80e943a9,2026-12-14,Delhi,Outer North,Samai Pur Badli,Robbery,https://delhipolice.gov.in/Images/newpressrelease/16873_14%2012%2026%20OND%20PS%20SP%20BADLI%20ROBBERY.pdf
+6dfead65a33c308a,2026-12-14,Delhi,Outer North,Bawana,Missing persons traced,https://delhipolice.gov.in/Images/newpressrelease/84544_14%2012%2026%20OND%20PS%20BAWANA%20KIDNAPPING.pdf
+84b9317e77fe6fd1,2026-12-14,Delhi,Special Cell,-,Assault,https://delhipolice.gov.in/Images/newpressrelease/92714_14%2012%2026%20SPECIAL%20CELL%20ER%20WANTED.pdf
+99739f69b7bfee68,2026-12-14,Delhi,Central,Hauz Qazi,Missing persons traced,https://delhipolice.gov.in/Images/newpressrelease/32425_14%2012%2026%20CD%20PS%20HAUZ%20KAZI%20OPERATION%20MILAP.pdf
 9c4099c579c24498,2026-12-14,Delhi,North East,Welcome,Burglary,https://delhipolice.gov.in/Images/newpressrelease/86877_14%2012%2026%20NED%20PS%20WELCOME%20BURGLARY.pdf
+a4341a4d4c9d6bcb,2026-12-14,Delhi,Dwarka,Anti Burglary Cell,Snatching,https://delhipolice.gov.in/Images/newpressrelease/89130_14%2012%2026%20DWD%20ANTI%20BURGLARY%20CELL%20SNATCHER.pdf
+b9ee024ecceb0a12,2026-12-14,Delhi,Unspecified,Traffic,Awareness,https://delhipolice.gov.in/Images/newpressrelease/49807_14%2012%2026%20TRAFFIC%20ROAD%20SAFETY.pdf
+ecee98233473015b,2026-12-14,Delhi,West,Narcotics Squad,Kidnapping,https://delhipolice.gov.in/Images/newpressrelease/71774_14%2012%2026%20WD%20ANTI%20NARCOTICS%20SQUAD%20NARCOTICS.pdf
 16230d9036710e5e,2026-12-13,Delhi,North West,Several,Snatching,https://delhipolice.gov.in/Images/newpressrelease/5614_13%2012%2026%20NWD%20SEVERAL%20ROBBER%20CUM%20SNATCHER.pdf
 22e29aee4afd81eb,2026-12-13,Delhi,Special Cell,Ifso,Cyber Crime,https://delhipolice.gov.in/Images/newpressrelease/29927_13%2012%2026%20IFSO%20NBFC%20%20CYBER%20FRAUDSTERS.pdf
 65ad33a5fa3cb80e,2026-12-13,Delhi,Outer North,Bawana,Missing persons traced,https://delhipolice.gov.in/Images/newpressrelease/22032_13%2012%2026%20OND%20PS%20BAWANA%20OPERATION%20MILAP.pdf
