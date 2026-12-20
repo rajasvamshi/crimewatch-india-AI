@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-20T16:25:49Z",
- "total": 5990,
- "last_24h": 241,
+ "generated_at": "2026-12-20T22:07:15Z",
+ "total": 6027,
+ "last_24h": 225,
  "states_last_24h": 23,
  "by_category": [
   [
    "Murder",
-   1688
+   1696
   ],
   [
    "Assault",
-   938
+   947
   ],
   [
    "Fraud",
-   584
+   587
   ],
   [
    "Drug Offense",
-   556
+   562
   ],
   [
    "Sexual violence",
-   535
+   537
   ],
   [
    "Cyber Crime",
-   352
+   356
   ],
   [
    "Theft",
-   351
+   353
   ],
   [
    "Robbery",
-   315
+   317
   ],
   [
    "Kidnapping",
@@ -50,7 +50,7 @@
   ],
   [
    "Arms Act",
-   68
+   69
   ],
   [
    "Domestic Violence",
@@ -72,39 +72,39 @@
  "by_category_24h": [
   [
    "Murder",
-   74
+   66
   ],
   [
    "Assault",
-   37
-  ],
-  [
-   "Cyber Crime",
-   25
+   33
   ],
   [
    "Fraud",
-   24
+   25
+  ],
+  [
+   "Cyber Crime",
+   23
   ],
   [
    "Drug Offense",
-   17
-  ],
-  [
-   "Sexual violence",
-   16
+   18
   ],
   [
    "Theft",
    15
   ],
   [
+   "Sexual violence",
+   15
+  ],
+  [
    "Robbery",
-   14
+   13
   ],
   [
    "Kidnapping",
-   7
+   6
   ],
   [
    "Burglary",
@@ -115,34 +115,34 @@
    3
   ],
   [
-   "Domestic Violence",
-   3
-  ],
-  [
    "Other crime",
    2
   ],
   [
-   "Arson",
+   "Domestic Violence",
+   2
+  ],
+  [
+   "Arms Act",
    1
   ]
  ],
  "by_state": [
   [
    "Delhi",
-   1043
+   1049
   ],
   [
    "Maharashtra",
-   821
+   825
   ],
   [
    "Uttar Pradesh",
-   640
+   641
   ],
   [
    "Madhya Pradesh",
-   368
+   369
   ],
   [
    "Karnataka",
@@ -150,27 +150,27 @@
   ],
   [
    "Haryana",
-   298
+   299
   ],
   [
    "Tamil Nadu",
+   257
+  ],
+  [
+   "Punjab",
    254
   ],
   [
    "Gujarat",
-   246
+   248
   ],
   [
-   "Punjab",
-   245
+   "Bihar",
+   211
   ],
   [
    "Telangana",
    211
-  ],
-  [
-   "Bihar",
-   208
   ],
   [
    "Kerala",
@@ -182,19 +182,19 @@
   ],
   [
    "Odisha",
-   158
+   159
   ],
   [
    "Rajasthan",
-   142
+   144
   ],
   [
    "West Bengal",
-   131
+   132
   ],
   [
    "Jharkhand",
-   115
+   116
   ],
   [
    "Chhattisgarh",
@@ -202,7 +202,7 @@
   ],
   [
    "Jammu And Kashmir",
-   80
+   81
   ],
   [
    "Andhra Pradesh",
@@ -210,7 +210,7 @@
   ],
   [
    "Uttarakhand",
-   46
+   47
   ],
   [
    "Goa",
@@ -252,15 +252,15 @@
  "by_place": [
   [
    "Delhi",
-   491
+   496
   ],
   [
    "Mumbai, Maharashtra",
-   427
+   429
   ],
   [
    "New Delhi, Delhi",
-   214
+   215
   ],
   [
    "Hyderabad, Telangana",
@@ -272,7 +272,7 @@
   ],
   [
    "Pune, Maharashtra",
-   121
+   122
   ],
   [
    "Guwahati, Assam",
@@ -280,7 +280,7 @@
   ],
   [
    "Bhopal, Madhya Pradesh",
-   107
+   108
   ],
   [
    "Lucknow, Uttar Pradesh",
@@ -295,20 +295,20 @@
    77
   ],
   [
+   "Ludhiana, Punjab",
+   73
+  ],
+  [
    "Uttar Pradesh",
    72
   ],
   [
-   "Ludhiana, Punjab",
-   70
-  ],
-  [
    "Mohali, Punjab",
-   66
+   67
   ],
   [
    "Patna, Bihar",
-   61
+   63
   ],
   [
    "Madhya Pradesh",
@@ -316,31 +316,31 @@
   ],
   [
    "Haryana",
-   59
+   60
   ],
   [
    "Kolkata, West Bengal",
-   57
+   58
   ],
   [
    "Jaipur, Rajasthan",
-   56
+   57
   ],
   [
    "Ghaziabad, Uttar Pradesh",
-   55
+   56
   ],
   [
    "Chennai, Tamil Nadu",
-   53
+   54
+  ],
+  [
+   "Tamil Nadu",
+   48
   ],
   [
    "Ahmedabad, Gujarat",
    48
-  ],
-  [
-   "Tamil Nadu",
-   47
   ],
   [
    "Bhubaneswar, Odisha",
@@ -808,30 +808,31 @@
   },
   {
    "day": "2026-12-20",
-   "Fraud": 21,
-   "Murder": 55,
-   "Drug Offense": 10,
-   "Cyber Crime": 19,
+   "Fraud": 24,
+   "Murder": 63,
+   "Drug Offense": 16,
+   "Theft": 15,
+   "Assault": 32,
+   "Cyber Crime": 23,
+   "Sexual violence": 14,
+   "Robbery": 13,
+   "Arms Act": 1,
    "Burglary": 3,
-   "Sexual violence": 12,
-   "Assault": 23,
-   "Robbery": 11,
    "Kidnapping": 6,
-   "Theft": 13,
    "Snatching": 2,
    "Other crime": 2,
    "Domestic Violence": 1,
-   "total": 178
+   "total": 215
   }
  ],
  "by_origin": [
   [
    "news",
-   4116
+   4143
   ],
   [
    "news-translated",
-   1560
+   1570
   ],
   [
    "police",
