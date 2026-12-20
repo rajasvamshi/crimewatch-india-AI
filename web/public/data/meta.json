@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-27T06:43:29Z",
+ "generated_at": "2026-12-20T16:20:05Z",
  "window": {
-  "from": "2026-11-27T05:30+00:00",
-  "to": "2026-11-27T06:43+00:00"
+  "from": "2026-12-20T12:30+00:00",
+  "to": "2026-12-20T16:20+00:00"
  },
- "new_news": 10,
- "new_police": 18,
+ "new_news": 39,
+ "new_police": 21,
  "kept_days": 30,
  "sources": {
   "news": "GDELT 2.0 Global Knowledge Graph (gdeltproject.org), English + translated Indian-language news",
