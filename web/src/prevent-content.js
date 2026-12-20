@@ -9,6 +9,13 @@ export const HELPLINES = [
   { n: '1098', en: 'Childline', hi: 'चाइल्डलाइन' },
 ];
 
+export const SCAM_HI = {
+  'Digital arrest': 'डिजिटल अरेस्ट', 'Investment and trading': 'निवेश और ट्रेडिंग', 'Job and task': 'नौकरी और टास्क',
+  'Cyber slavery abroad': 'विदेश में साइबर ग़ुलामी', Sextortion: 'सेक्सटॉर्शन', 'Loan app': 'लोन ऐप',
+  'Bank, KYC and OTP': 'बैंक, KYC और OTP', 'Courier and parcel': 'कूरियर और पार्सल', 'Matrimonial and romance': 'वैवाहिक और रोमांस',
+  'Lottery and prize': 'लॉटरी और इनाम', 'Fake government scheme': 'नकली सरकारी योजना',
+};
+
 // key = scam type name produced by src/crimewatch/prevent.py
 export const SCAMS = {
   'Digital arrest': {
