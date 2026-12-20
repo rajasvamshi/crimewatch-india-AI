@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useJson, fmtIST, timeAgo } from '../data.js';
-import { useLang, rgb } from '../i18n.js';
+import { useLang, rgb, CATEGORY_HI } from '../i18n.js';
 import { useCountUp, reducedMotion } from '../motion.js';
 import { SCAMS, SCAM_HI, HELPLINES, playbook } from '../prevent-content.js';
 import { PLANS, GOV_ACTIONS, CMD_STRINGS } from '../command-content.js';
@@ -140,6 +140,18 @@ function StoryViewer({ items, start, onClose, s, role, lang, cat }) {
 }
 
 /* ---------------- action card ---------------- */
+// prevent.json writes its reasons in English; rebuild the two known shapes in Hindi.
+const reasonHi = (r, cat) => {
+  let m = r.match(/^(\d+) in the last 3 days/);
+  if (m) return `पिछले 3 दिनों में ${m[1]} (अपराध अक्सर कुछ दिनों में पास में दोहराता है)`;
+  m = r.match(/^mostly (.+) \((\d+) of (\d+)\)$/);
+  if (m) {
+    const c = Object.keys(CATEGORY_HI).find((k) => k.toLowerCase() === m[1].toLowerCase());
+    return `ज़्यादातर ${c ? cat(c) : m[1]} (${m[3]} में से ${m[2]})`;
+  }
+  return r;
+};
+
 function ActionCard({ c, role, s, lang, cat, saved, onSave }) {
   const [shared, setShared] = useState(false);
   const L = lang === 'hi' ? 'hi' : 'en';
@@ -148,9 +160,9 @@ function ActionCard({ c, role, s, lang, cat, saved, onSave }) {
     : c.kind === 'scam' ? s.s_title(scamName)
       : c.kind === 'spike' ? s.sp_title(c.state)
         : s.su_title(cat(c.category));
-  const why = c.kind === 'forecast' ? [s.r7(c.n), ...(c.reasons || []).slice(1)]
+  const why = c.kind === 'forecast' ? [s.r7(c.n), ...(c.reasons || []).slice(1).map((r) => (lang === 'hi' ? reasonHi(r, cat) : r))]
     : c.kind === 'scam' ? [s.wk(c.n, c.last), SCAMS[c.scam]?.[L]?.how].filter(Boolean)
-      : c.kind === 'spike' ? [s.sp_why(c.n, c.base), lang === 'hi' ? 'सांख्यिकीय जाँच (पॉइसन) में असामान्य' : `Statistically unusual (Poisson test, p = ${c.p})`]
+      : c.kind === 'spike' ? [s.sp_why(c.n, c.base), lang === 'hi' ? 'सांख्यिकीय जाँच (पॉइसन) में असामान्य' : `Statistically unusual (Poisson test, p ${c.p < 0.001 ? "< 0.001" : `= ${c.p}`})`]
         : [s.su_why(c.n, c.base)];
   const pb = playbook(c.category, lang);
   const actions = role === 'you' ? (c.kind === 'scam' ? [SCAMS[c.scam]?.[L]?.act, ...pb.you.slice(0, 2)] : pb.you)
