@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-20T16:20:05Z",
- "total": 6018,
+ "generated_at": "2026-12-20T16:22:50Z",
+ "total": 5990,
  "last_24h": 241,
  "states_last_24h": 23,
  "by_category": [
   [
    "Murder",
-   1711
+   1688
   ],
   [
    "Assault",
-   941
+   938
   ],
   [
    "Fraud",
-   585
+   584
   ],
   [
    "Drug Offense",
@@ -30,7 +30,7 @@
   ],
   [
    "Theft",
-   352
+   351
   ],
   [
    "Robbery",
@@ -72,18 +72,18 @@
  "by_category_24h": [
   [
    "Murder",
-   75
+   74
   ],
   [
    "Assault",
    37
   ],
   [
-   "Fraud",
-   24
+   "Cyber Crime",
+   25
   ],
   [
-   "Cyber Crime",
+   "Fraud",
    24
   ],
   [
@@ -134,7 +134,7 @@
   ],
   [
    "Maharashtra",
-   820
+   821
   ],
   [
    "Uttar Pradesh",
@@ -142,7 +142,7 @@
   ],
   [
    "Madhya Pradesh",
-   434
+   368
   ],
   [
    "Karnataka",
@@ -161,6 +161,10 @@
    246
   ],
   [
+   "Punjab",
+   245
+  ],
+  [
    "Telangana",
    211
   ],
@@ -173,20 +177,16 @@
    199
   ],
   [
-   "Punjab",
-   179
-  ],
-  [
    "Assam",
    172
   ],
   [
-   "Rajasthan",
-   171
-  ],
-  [
    "Odisha",
    158
+  ],
+  [
+   "Rajasthan",
+   142
   ],
   [
    "West Bengal",
@@ -256,7 +256,7 @@
   ],
   [
    "Mumbai, Maharashtra",
-   426
+   427
   ],
   [
    "New Delhi, Delhi",
@@ -303,7 +303,7 @@
    70
   ],
   [
-   "Mohali, Madhya Pradesh",
+   "Mohali, Punjab",
    66
   ],
   [
@@ -361,14 +361,14 @@
    "Fraud": 24,
    "Robbery": 9,
    "Cyber Crime": 17,
-   "Murder": 57,
+   "Murder": 55,
    "Burglary": 1,
    "Theft": 10,
    "Arms Act": 3,
    "Domestic Violence": 3,
    "Snatching": 5,
    "Gambling": 1,
-   "total": 211
+   "total": 209
   },
   {
    "day": "2026-11-26",
@@ -444,7 +444,7 @@
   },
   {
    "day": "2026-11-30",
-   "Murder": 39,
+   "Murder": 38,
    "Arms Act": 4,
    "Assault": 41,
    "Kidnapping": 11,
@@ -459,7 +459,7 @@
    "Other crime": 4,
    "Gambling": 1,
    "Snatching": 1,
-   "total": 207
+   "total": 206
   },
   {
    "day": "2026-12-01",
@@ -507,13 +507,13 @@
    "Domestic Violence": 4,
    "Sexual violence": 16,
    "Arms Act": 2,
-   "Theft": 12,
+   "Theft": 11,
    "Snatching": 3,
    "Robbery": 9,
    "Other crime": 3,
    "Gambling": 1,
    "Burglary": 2,
-   "total": 257
+   "total": 256
   },
   {
    "day": "2026-12-04",
@@ -521,7 +521,7 @@
    "Robbery": 18,
    "Assault": 30,
    "Drug Offense": 14,
-   "Murder": 48,
+   "Murder": 47,
    "Fraud": 31,
    "Cyber Crime": 8,
    "Theft": 14,
@@ -532,14 +532,14 @@
    "Other crime": 6,
    "Arms Act": 1,
    "Burglary": 1,
-   "total": 212
+   "total": 211
   },
   {
    "day": "2026-12-05",
    "Fraud": 22,
    "Assault": 32,
    "Drug Offense": 34,
-   "Murder": 62,
+   "Murder": 55,
    "Theft": 19,
    "Kidnapping": 7,
    "Sexual violence": 9,
@@ -550,7 +550,7 @@
    "Snatching": 4,
    "Burglary": 1,
    "Domestic Violence": 1,
-   "total": 216
+   "total": 209
   },
   {
    "day": "2026-12-06",
@@ -562,19 +562,19 @@
    "Drug Offense": 23,
    "Snatching": 3,
    "Domestic Violence": 1,
-   "Murder": 55,
+   "Murder": 52,
    "Robbery": 11,
    "Sexual violence": 15,
    "Arms Act": 2,
    "Burglary": 1,
    "Other crime": 1,
-   "total": 195
+   "total": 192
   },
   {
    "day": "2026-12-07",
    "Drug Offense": 23,
    "Fraud": 23,
-   "Murder": 78,
+   "Murder": 76,
    "Arms Act": 8,
    "Cyber Crime": 15,
    "Robbery": 15,
@@ -586,11 +586,11 @@
    "Burglary": 4,
    "Other crime": 4,
    "Arson": 2,
-   "total": 243
+   "total": 241
   },
   {
    "day": "2026-12-08",
-   "Murder": 57,
+   "Murder": 56,
    "Drug Offense": 31,
    "Sexual violence": 38,
    "Assault": 34,
@@ -604,7 +604,7 @@
    "Burglary": 1,
    "Snatching": 3,
    "Arms Act": 4,
-   "total": 253
+   "total": 252
   },
   {
    "day": "2026-12-09",
@@ -643,7 +643,7 @@
   },
   {
    "day": "2026-12-11",
-   "Murder": 77,
+   "Murder": 76,
    "Fraud": 21,
    "Assault": 30,
    "Kidnapping": 14,
@@ -658,7 +658,7 @@
    "Gambling": 2,
    "Snatching": 4,
    "Burglary": 1,
-   "total": 259
+   "total": 258
   },
   {
    "day": "2026-12-12",
@@ -719,11 +719,11 @@
   {
    "day": "2026-12-15",
    "Drug Offense": 27,
-   "Assault": 45,
+   "Assault": 43,
    "Sexual violence": 15,
    "Cyber Crime": 15,
    "Kidnapping": 10,
-   "Murder": 60,
+   "Murder": 59,
    "Arms Act": 3,
    "Fraud": 21,
    "Theft": 10,
@@ -732,14 +732,14 @@
    "Gambling": 1,
    "Snatching": 2,
    "Burglary": 1,
-   "total": 217
+   "total": 214
   },
   {
    "day": "2026-12-16",
    "Fraud": 16,
    "Sexual violence": 20,
-   "Murder": 88,
-   "Assault": 76,
+   "Murder": 87,
+   "Assault": 75,
    "Drug Offense": 31,
    "Kidnapping": 13,
    "Cyber Crime": 8,
@@ -749,18 +749,18 @@
    "Arson": 1,
    "Snatching": 7,
    "Other crime": 6,
-   "total": 303
+   "total": 301
   },
   {
    "day": "2026-12-17",
    "Assault": 46,
-   "Fraud": 26,
-   "Murder": 82,
+   "Fraud": 25,
+   "Murder": 81,
    "Robbery": 12,
    "Sexual violence": 15,
    "Theft": 10,
    "Arms Act": 5,
-   "Cyber Crime": 19,
+   "Cyber Crime": 18,
    "Drug Offense": 23,
    "Kidnapping": 9,
    "Domestic Violence": 5,
@@ -768,7 +768,7 @@
    "Snatching": 5,
    "Burglary": 3,
    "Other crime": 4,
-   "total": 266
+   "total": 263
   },
   {
    "day": "2026-12-18",
@@ -793,7 +793,7 @@
    "Sexual violence": 22,
    "Drug Offense": 26,
    "Fraud": 23,
-   "Murder": 84,
+   "Murder": 83,
    "Assault": 48,
    "Snatching": 4,
    "Theft": 6,
@@ -804,14 +804,14 @@
    "Burglary": 2,
    "Arms Act": 1,
    "Other crime": 3,
-   "total": 270
+   "total": 269
   },
   {
    "day": "2026-12-20",
    "Fraud": 21,
-   "Murder": 56,
+   "Murder": 55,
    "Drug Offense": 10,
-   "Cyber Crime": 18,
+   "Cyber Crime": 19,
    "Burglary": 3,
    "Sexual violence": 12,
    "Assault": 23,
@@ -827,11 +827,11 @@
  "by_origin": [
   [
    "news",
-   4140
+   4116
   ],
   [
    "news-translated",
-   1564
+   1560
   ],
   [
    "police",
