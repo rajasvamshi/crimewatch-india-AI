@@ -8,7 +8,7 @@ import { PLANS, GOV_ACTIONS, CMD_STRINGS } from '../command-content.js';
 import { buildCards, planStats, freshness, lastPolice, projector, geoPath } from '../command.js';
 import '../command.css';
 
-const LEVEL = { high: '#ff3b30', elevated: '#ffb020', normal: '#4da3ff' };
+const LEVEL = { high: '#b42318', elevated: '#b54708', normal: '#1d5fad' };
 const ROLES = ['police', 'gov', 'you'];
 const store = {
   get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
@@ -32,35 +32,40 @@ function TrustBar({ meta, incidents, official, s, lang }) {
   const natl = (official?.rows || []).filter((r) => r.level === 'national');
   const year = natl.length ? Math.max(...natl.map((r) => r.year)) : null;
   const items = [
-    { k: 'official', label: s.t_official, src: 'NCRB', detail: year ? `Crime in India ${year} · ${s.latest_ed}` : '–', state: year ? 'fresh' : 'old' },
+    { k: 'official', label: s.t_official, src: 'NCRB', detail: year ? `CII ${year}` : '–', state: year ? 'fresh' : 'old' },
     { k: 'police', label: s.t_police, src: 'Delhi Police', detail: police ? timeAgo(police, lang) : '–', state: freshness(police, 48, 24 * 7) },
     { k: 'news', label: s.t_news, src: 'GDELT', detail: meta ? timeAgo(meta.generated_at, lang) : '–', state: freshness(meta?.generated_at, 8, 30) },
   ];
   return (
-    <div className="cmd-trust" role="list" aria-label={s.trust}>
-      <span className="cmd-trust-h">{s.trust}</span>
-      {items.map((i) => (
-        <span key={i.k} role="listitem" className={`tchip t-${i.k} st-${i.state}`} title={s[i.state]}>
-          <i aria-hidden="true" />
-          <b>{i.label}</b>
-          <span>{i.src}</span>
-          <em>{i.detail}</em>
-          <span className="sr-only">{s[i.state]}</span>
-        </span>))}
-    </div>
+    <section className="cmd-trust" aria-label={s.trust}>
+      <h2 className="cmd-h2">{s.trust}</h2>
+      <ul>
+        {items.map((i) => (
+          <li key={i.k} className={`st-${i.state}`}>
+            <span className="tier">{i.label}</span>
+            <span className="src">{i.src}</span>
+            <span className="state"><i aria-hidden="true" />{s[i.state]}</span>
+            <span className="age mono">{i.detail}</span>
+          </li>))}
+      </ul>
+    </section>
   );
 }
 
 /* ---------------- stories ---------------- */
-function Stories({ items, onOpen, s }) {
+function Plans({ items, onOpen, s }) {
   return (
-    <section className="cmd-stories" aria-label={s.stories}>
-      {items.map((it, n) => (
-        <button key={it.id} className={`story-ring lv-${it.level}`} onClick={() => onOpen(n)}>
-          <span className="ring"><span className="face">{it.icon}</span></span>
-          <span className="lbl">{it.label}</span>
-          {it.badge != null && <span className="badge mono">{it.badge}</span>}
-        </button>))}
+    <section className="cmd-plans" aria-labelledby="plans-h">
+      <h2 id="plans-h" className="cmd-h2">{s.stories}</h2>
+      <div className="plan-row">
+        {items.map((it, n) => (
+          <button key={it.id} className={`plan lv-${it.level}`} onClick={() => onOpen(n)}>
+            <span className="plan-l">{it.label}</span>
+            <span className="plan-n mono">{it.badge ?? '–'}<small>{s.live7}</small></span>
+            <span className="plan-s">{it.sub}</span>
+            <span className="plan-go">{s.open_brief} →</span>
+          </button>))}
+      </div>
     </section>
   );
 }
@@ -104,7 +109,6 @@ function StoryViewer({ items, start, onClose, s, role, lang, cat }) {
         <div className="sv-bars">{slides.map((_, k) => (
           <span key={k}><i className={k < slide ? 'done' : k === slide ? (paused ? 'now paused' : 'now') : ''} key={`${idx}-${slide}`} /></span>))}</div>
         <header className="sv-head">
-          <span className="ring sm"><span className="face">{item.icon}</span></span>
           <div><b>{item.label}</b><small>{item.sub}</small></div>
           <button ref={closeRef} className="sv-x" onClick={onClose} aria-label={s.close}>×</button>
         </header>
@@ -171,7 +175,6 @@ function ActionCard({ c, role, s, lang, cat, saved, onSave }) {
   const helpline = c.kind === 'scam' || ['Cyber Crime', 'Fraud'].includes(c.category) ? HELPLINES[1]
     : ['Sexual violence', 'Domestic Violence'].includes(c.category) ? HELPLINES[2]
       : c.category === 'Kidnapping' ? HELPLINES[3] : HELPLINES[0];
-  const icon = c.kind === 'scam' ? SCAMS[c.scam]?.icon || '⚠' : c.kind === 'forecast' ? '◎' : c.kind === 'spike' ? '↗' : '▲';
   const share = async () => {
     const url = `${window.location.origin}${window.location.pathname}#/command`;
     const text = `${title}. ${actions.filter(Boolean)[0] || ''}`;
@@ -183,7 +186,6 @@ function ActionCard({ c, role, s, lang, cat, saved, onSave }) {
   return (
     <article className={`acard lv-${c.level}`}>
       <header>
-        <span className="av" aria-hidden="true">{icon}</span>
         <div className="who">
           <b>{c.place || (c.kind === 'scam' ? (lang === 'hi' ? 'भारत · ऑनलाइन' : 'India · online') : lang === 'hi' ? 'भारत' : 'India')}</b>
           <small>{s[`k_${c.kind}`]}{c.state && c.place !== c.state ? ` · ${c.state}` : ''}</small>
@@ -233,11 +235,6 @@ function RiskMap({ forecast, onPick, s }) {
       <h3>{s.map}</h3>
       <p className="cap">{s.map_s}</p>
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={s.map}>
-        <defs>
-          <radialGradient id="cm-glow"><stop offset="0" stopColor="#fff" stopOpacity=".9" /><stop offset="1" stopColor="#fff" stopOpacity="0" /></radialGradient>
-          <pattern id="cm-grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="rgba(120,170,255,.07)" /></pattern>
-        </defs>
-        <rect width={W} height={H} fill="url(#cm-grid)" />
         <g className="states">{paths.map((p) => <path key={p.name} d={p.d}><title>{p.name}</title></path>)}</g>
         <g>{dots.map((d) => {
           const [x, y] = project([d.lon, d.lat]);
@@ -246,9 +243,8 @@ function RiskMap({ forecast, onPick, s }) {
             <g key={d.name} className={`dot lv-${d.level}`} transform={`translate(${x},${y})`} tabIndex={0} role="button"
               aria-label={`${d.name}: ${d.reports_7d}`} onClick={() => onPick(d)} onKeyDown={(e) => e.key === 'Enter' && onPick(d)}
               onMouseEnter={() => setHover(d)} onMouseLeave={() => setHover(null)}>
-              {d.level === 'high' && <circle className="pulse" r={r} fill="none" stroke={LEVEL[d.level]} />}
-              <circle r={r * 2.2} fill={LEVEL[d.level]} opacity=".14" />
-              <circle r={r} fill={LEVEL[d.level]} fillOpacity=".85" stroke="#fff" strokeOpacity=".6" strokeWidth=".8" />
+              {d.level === 'high' && <circle r={r + 3} fill="none" stroke={LEVEL[d.level]} strokeWidth="1" />}
+              <circle r={r} fill={LEVEL[d.level]} fillOpacity=".8" stroke="#fff" strokeWidth="1" />
             </g>);
         })}</g>
         {hover && (() => {
@@ -346,10 +342,9 @@ export default function Command({ go }) {
 
   return (
     <main id="main" className="cmd">
-      <div className="cmd-aurora" aria-hidden="true" />
       <section className="cmd-top">
         <div>
-          <p className="cmd-eyebrow"><span className="pulse" aria-hidden="true" />{s.eyebrow}</p>
+          <p className="cmd-eyebrow">{s.eyebrow}</p>
           <h1 className="display">{s.title}</h1>
           <p className="cmd-lead">{s.lead}</p>
         </div>
@@ -363,15 +358,19 @@ export default function Command({ go }) {
         </div>
       </section>
 
-      <TrustBar meta={meta} incidents={incidents} official={official} s={s} lang={lang} />
-      <Stories items={storyItems} onOpen={setStory} s={s} />
-
-      <section className="cmd-kpis">
-        <div className="kpi"><b className="mono"><Count to={sum?.last_24h} /></b><span>{s.k_24h}</span></div>
-        <div className="kpi"><b className="mono"><Count to={sum?.states_last_24h} /></b><span>{s.k_states}</span></div>
-        <div className="kpi"><b className="mono"><Count to={pv ? scamWeek : null} /></b><span>{s.k_scams}</span></div>
-        <div className="kpi off"><b className="mono"><Count to={rate?.crime_rate} dec={1} /></b><span>{s.k_rate}</span></div>
-      </section>
+      <div className="cmd-status">
+        <TrustBar meta={meta} incidents={incidents} official={official} s={s} lang={lang} />
+        <section className="cmd-kpis-wrap">
+          <h2 className="cmd-h2">{s.figures}</h2>
+          <div className="cmd-kpis">
+            <div className="kpi"><b className="mono"><Count to={sum?.last_24h} /></b><span>{s.k_24h}</span></div>
+            <div className="kpi"><b className="mono"><Count to={sum?.states_last_24h} /></b><span>{s.k_states}</span></div>
+            <div className="kpi"><b className="mono"><Count to={pv ? scamWeek : null} /></b><span>{s.k_scams}</span></div>
+            <div className="kpi off"><b className="mono"><Count to={rate?.crime_rate} dec={1} /></b><span>{s.k_rate}</span></div>
+          </div>
+        </section>
+      </div>
+      <Plans items={storyItems.filter((x) => !x.id.startsWith('p-'))} onOpen={(n) => setStory(n)} s={s} />
 
       <div className="cmd-grid">
         <section className="cmd-feed" aria-labelledby="feed-h">

@@ -121,14 +121,14 @@ export default function LiveMap({ query }) {
       return [new HexagonLayer({
         id: 'hex', data: visible, getPosition: (d) => [d.lon, d.lat], radius: 12000, extruded: true, elevationScale: 60,
         coverage: 0.85, upperPercentile: 99, pickable: true, opacity: 0.85, onHover, onClick: pick,
-        colorRange: [[255, 237, 160], [254, 217, 118], [254, 178, 76], [253, 141, 60], [240, 59, 32], [189, 0, 38]],
+        colorRange: [[222, 235, 247], [198, 219, 239], [158, 202, 225], [107, 174, 214], [49, 130, 189], [8, 81, 156]],
         material: { ambient: 0.6, diffuse: 0.6, shininess: 24 },
         transitions: { elevationScale: 600 },
       })];
     }
     if (mode === 'heat') {
       return [new HeatmapLayer({ id: 'heat', data: visible, getPosition: (d) => [d.lon, d.lat], radiusPixels: 45, intensity: 1.2, threshold: 0.04,
-        colorRange: [[40, 20, 60], [120, 30, 90], [200, 40, 70], [255, 90, 54], [255, 176, 32], [255, 240, 180]] })];
+        colorRange: [[222, 235, 247], [198, 219, 239], [158, 202, 225], [107, 174, 214], [49, 130, 189], [8, 81, 156]] })];
     }
     const recent = now - 24 * HOUR;
     return [
@@ -143,7 +143,7 @@ export default function LiveMap({ query }) {
         id: 'pts', data: visible, getPosition: (d) => [d.plon, d.plat], pickable: true, onClick: pick, onHover, autoHighlight: true,
         highlightColor: [255, 255, 255, 90],
         radiusUnits: 'pixels', getRadius: (d) => (selected && d.id === selected.id ? 8 : 4.5),
-        getFillColor: (d) => [...colorOf(d.category), 235], stroked: true, getLineColor: [7, 9, 13, 220], lineWidthUnits: 'pixels', getLineWidth: 1,
+        getFillColor: (d) => [...colorOf(d.category), 235], stroked: true, getLineColor: [255, 255, 255, 230], lineWidthUnits: 'pixels', getLineWidth: 1,
         updateTriggers: { getRadius: selected?.id },
       }),
     ];

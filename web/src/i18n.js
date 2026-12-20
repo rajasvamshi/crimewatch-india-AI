@@ -196,12 +196,12 @@ export const CATEGORY_HI = {
   Gambling: 'जुआ', 'Other crime': 'अन्य अपराध',
 };
 
-// colour per category: violent = warm, property = amber, cyber/fraud = blue/violet, drugs = green
+// colour per category (muted, print-safe): violent = reds, property = ochres, cyber/fraud = blues, drugs = teal
 export const CATEGORY_COLOR = {
-  Murder: [255, 59, 48], 'Sexual violence': [255, 45, 120], Assault: [255, 107, 61], Kidnapping: [255, 149, 0],
-  Robbery: [255, 176, 32], Snatching: [255, 204, 0], Theft: [232, 214, 120], Burglary: [214, 190, 140],
-  Fraud: [94, 92, 230], 'Cyber Crime': [77, 163, 255], 'Drug Offense': [47, 214, 160], 'Domestic Violence': [191, 90, 242],
-  'Arms Act': [255, 120, 120], Arson: [255, 85, 0], Gambling: [160, 160, 170], 'Other crime': [150, 160, 175],
+  Murder: [158, 27, 50], 'Sexual violence': [128, 22, 80], Assault: [196, 78, 32], Kidnapping: [168, 100, 0], Robbery: [184, 134, 11],
+  Snatching: [150, 120, 40], Theft: [120, 110, 70], Burglary: [110, 98, 82], Fraud: [18, 67, 109], 'Cyber Crime': [29, 95, 173],
+  'Drug Offense': [40, 120, 110], 'Domestic Violence': [96, 60, 140], 'Arms Act': [120, 40, 40], Arson: [190, 60, 20],
+  Gambling: [110, 115, 125], 'Other crime': [130, 136, 146],
 };
 export const colorOf = (c) => CATEGORY_COLOR[c] || [150, 160, 175];
 export const rgb = (c, a = 1) => `rgba(${colorOf(c).join(',')},${a})`;
