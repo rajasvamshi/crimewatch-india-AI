@@ -218,3 +218,5 @@
   .cmd-map .pulse { animation: none; opacity: 0; }
   .sv-bars i.now { animation: none; width: 100%; }
 }
+.more-btn { align-self: center; border: 1px solid var(--c-edge); background: var(--c-glass); color: var(--text); padding: 12px 22px; border-radius: 999px; cursor: pointer; font-weight: 600; backdrop-filter: blur(12px); }
+.more-btn:hover { border-color: var(--c-cyan); }

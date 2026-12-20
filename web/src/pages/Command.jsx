@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { useJson, fmtIST, timeAgo } from '../data.js';
 import { useLang, rgb } from '../i18n.js';
 import { useCountUp, reducedMotion } from '../motion.js';
@@ -96,7 +97,7 @@ function StoryViewer({ items, start, onClose, s, role, lang, cat }) {
   });
   if (!item) return null;
   const sl = slides[slide];
-  return (
+  return createPortal(
     <div className="sv-back" role="dialog" aria-modal="true" aria-label={item.label} onClick={onClose}>
       <div className={`sv lv-${item.level}`} onClick={(e) => e.stopPropagation()}
         onPointerDown={() => setPaused(true)} onPointerUp={() => setPaused(false)}>
@@ -133,7 +134,8 @@ function StoryViewer({ items, start, onClose, s, role, lang, cat }) {
         <button className="sv-tap r" onClick={next} aria-label={s.next} />
         <footer className="sv-foot"><span className="mono">{role === 'you' ? s.r_you : role === 'gov' ? s.r_gov : s.r_police}</span><span>{lang === 'hi' ? 'टैप करें →' : 'Tap to continue →'}</span></footer>
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
 
@@ -277,6 +279,7 @@ export default function Command({ go }) {
   const [role, setRole] = useState(() => store.get('cw-role', 'police'));
   const [saved, setSaved] = useState(() => new Set(store.get('cw-saved', [])));
   const [story, setStory] = useState(null);
+  const [all, setAll] = useState(false);
   useEffect(() => store.set('cw-role', role), [role]);
   const incidents = inc?.incidents || [];
   // Time windows are measured from when the data was generated, the same clock prevent.json used.
@@ -292,9 +295,9 @@ export default function Command({ go }) {
       const c = p[L];
       const liveScams = (pv?.scams || []).filter((r) => p.scams.includes(r.type) && r.this_week > 0).map((r) => [r.type, r.this_week]);
       return {
-        id: p.id, icon: p.icon, label: c.name, sub: c.line, badge: st.count, level: st.count >= 25 ? 'high' : st.count >= 8 ? 'elevated' : 'normal',
+        id: p.id, icon: p.icon, label: c.name, sub: c.line, badge: st.count, level: st.count >= 40 ? 'high' : st.count >= 10 ? 'elevated' : 'normal',
         slides: [
-          { kind: 'hero', n: st.count, cap: `${s.live7} · ${p.cats.map(cat).join(', ')}`, places: st.places },
+          { kind: 'hero', n: st.count, cap: p.words ? s.plan_words(p.cats.map(cat).join(', ')) : `${s.live7} · ${p.cats.map(cat).join(', ')}`, places: st.places },
           liveScams.length
             ? { kind: 'bars', title: s.watch, rows: liveScams, fmt: (k) => (lang === 'hi' ? SCAM_HI[k] || k : k) }
             : { kind: 'bars', title: s.watch, rows: st.cats },
@@ -362,7 +365,8 @@ export default function Command({ go }) {
         <section className="cmd-feed" aria-labelledby="feed-h">
           <div className="feed-head"><h2 id="feed-h">{s.feed}</h2><p className="cap">{s.feed_s}</p></div>
           {cards.length === 0 && inc && <p className="cap">{s.none}</p>}
-          {cards.map((c) => <ActionCard key={c.id} c={c} role={role} s={s} lang={lang} cat={cat} saved={saved.has(c.id)} onSave={() => toggleSave(c.id)} />)}
+          {(all ? cards : cards.slice(0, 6)).map((c) => <ActionCard key={c.id} c={c} role={role} s={s} lang={lang} cat={cat} saved={saved.has(c.id)} onSave={() => toggleSave(c.id)} />)}
+          {!all && cards.length > 6 && <button className="more-btn" onClick={() => setAll(true)}>{s.more(cards.length - 6)}</button>}
           <p className="cap dim">{s.disclaimer} <a href="#/about">{t('nav_about')}</a></p>
         </section>
         <aside className="cmd-side">

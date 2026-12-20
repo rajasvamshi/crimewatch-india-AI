@@ -43,7 +43,10 @@ export function surges(incidents, now = Date.now()) {
 
 /** Reports in the last 7 days that match a protection plan's crime types. */
 export function planStats(plan, incidents, now = Date.now()) {
-  const list = incidents.filter((i) => now - Date.parse(i.ts) < 7 * DAY && plan.cats.includes(i.category));
+  // A plan with `words` only counts reports whose headline names that group (an older person, a child, a station);
+  // the rest count every report of the plan's crime types.
+  const list = incidents.filter((i) => now - Date.parse(i.ts) < 7 * DAY && plan.cats.includes(i.category)
+    && (!plan.words || plan.words.test(i.title || '')));
   return {
     count: list.length,
     places: tally(list.map((i) => i.place.split(',')[0])).slice(0, 3),
@@ -91,7 +94,16 @@ export function buildCards({ prevent, incidents, now = Date.now() }) {
       score: 70 + su.recent / Math.max(su.base, 1),
     });
   }
-  return cards.sort((a, b) => b.score - a.score);
+  // Most urgent first, but mixed by kind so the first screen shows forecasts, scams and rises side by side.
+  const byKind = new Map();
+  for (const c of cards.sort((a, b) => b.score - a.score)) {
+    if (!byKind.has(c.kind)) byKind.set(c.kind, []);
+    byKind.get(c.kind).push(c);
+  }
+  const queues = [...byKind.values()];
+  const out = [];
+  while (queues.some((q) => q.length)) for (const q of queues) if (q.length) out.push(q.shift());
+  return out;
 }
 
 /** Simple equirectangular projection for India, corrected for latitude so the shape is not stretched. */

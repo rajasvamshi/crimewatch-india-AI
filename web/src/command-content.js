@@ -5,6 +5,7 @@
 export const PLANS = [
   {
     id: 'elders',
+    words: /\b(senior citizens?|elderly|old (?:man|woman|couple)|retired|pensioners?|[6-9]\d[- ]years?[- ]old)\b|बुज़ुर्ग|बुजुर्ग|वृद्ध/i,
     icon: '👵',
     cats: ['Fraud', 'Cyber Crime', 'Burglary'],
     scams: ['Digital arrest', 'Bank, KYC and OTP', 'Investment and trading', 'Courier and parcel'],
@@ -43,6 +44,7 @@ export const PLANS = [
   },
   {
     id: 'children',
+    words: /\b(child(?:ren)?|minors?|girls?|boys?|students?|schools?|teen(?:age(?:r|d)?)?|juveniles?|infants?|newborn|kids?)\b|बच्च|नाबालिग|छात्र/i,
     icon: '🎒',
     cats: ['Kidnapping', 'Drug Offense'],
     scams: ['Job and task', 'Cyber slavery abroad'],
@@ -62,6 +64,7 @@ export const PLANS = [
   },
   {
     id: 'visitors',
+    words: /\b(tourists?|foreign(?:er|ers| national)?|stations?|railway|metro|bus(?:es)?|airport|trains?|passengers?|commuters?|market)\b|स्टेशन|यात्री|पर्यटक/i,
     icon: '🧳',
     cats: ['Theft', 'Snatching', 'Robbery'],
     scams: ['Fake government scheme', 'Lottery and prize'],
@@ -150,6 +153,8 @@ export const CMD_STRINGS = {
     help: 'Helplines', rules: 'Built-in rules', rule1: 'Predicts places and times, never people', rule2: 'No faces, names or phone data', rule3: 'Every number shows its source and age',
     next: 'Next', prev: 'Back', close: 'Close', live7: 'reports in the last 7 days', watch: 'What to watch for', where: 'Most reported in', quiet: 'Quiet this week in the news feed',
     places: 'Top places', reported: 'Reported in news and police releases', none: 'No cards right now. Check back after the next refresh.',
+    plan_words: (c) => `reports in the last 7 days whose headline names this group (${c})`,
+    more: (n) => `Show ${n} more cards`,
     disclaimer: 'Reports, not total crime. News reports are leads to check, not official figures.',
   },
   hi: {
@@ -181,6 +186,8 @@ export const CMD_STRINGS = {
     help: 'हेल्पलाइन', rules: 'अंतर्निहित नियम', rule1: 'स्थान और समय का अनुमान, कभी व्यक्तियों का नहीं', rule2: 'चेहरे, नाम या फ़ोन डेटा नहीं', rule3: 'हर संख्या अपना स्रोत और समय दिखाती है',
     next: 'आगे', prev: 'पीछे', close: 'बंद करें', live7: 'पिछले 7 दिनों में रिपोर्ट', watch: 'किस पर नज़र रखें', where: 'सबसे ज़्यादा रिपोर्ट', quiet: 'इस हफ़्ते समाचार फ़ीड में शांत',
     places: 'मुख्य स्थान', reported: 'समाचार और पुलिस विज्ञप्तियों में रिपोर्ट', none: 'अभी कोई कार्ड नहीं। अगले अपडेट के बाद देखें।',
+    plan_words: (c) => `पिछले 7 दिनों की रिपोर्टें जिनके शीर्षक में यह समूह है (${c})`,
+    more: (n) => `${n} और कार्ड दिखाएँ`,
     disclaimer: 'ये रिपोर्टें हैं, कुल अपराध नहीं। समाचार रिपोर्टें जाँचने लायक सुराग हैं, आधिकारिक आँकड़े नहीं।',
   },
 };

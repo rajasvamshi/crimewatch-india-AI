@@ -141,3 +141,15 @@ def test_business_policy_and_political_stories_dropped():
     assert j.category == "Cyber Crime"
     hi = _row("https://hi.ex.in/b7", "भोपाल रेल मंडल में चेतावनी सिस्टम", ["KIDNAP", "ARREST"], LKO)
     assert list(g.parse_rows([hi], origin="news-translated")) == []
+
+
+def test_misplaced_towns_are_moved_or_dropped():
+    mohali_mp = "4#Mohali, Madhya Pradesh, India#IN#IN35#IN35a#24.1492#78.9817#-1#10"
+    (i,) = g.parse_rows([_row("https://ex.in/m1", "Two held for murder of Mohali leader", [], mohali_mp)])
+    assert (i.place, i.state, i.lat, i.lon) == ("Mohali, Punjab", "Punjab", 30.7046, 76.7179)
+    old = {"origin": "news", "title": "Two held for robbery", "place": "Mohali, Madhya Pradesh",
+           "state": "Madhya Pradesh", "lat": 24.1492, "lon": 78.9817}
+    moved = g.recheck(old)
+    assert moved["state"] == "Punjab" and moved["lat"] == 30.7046
+    shiv = "4#Shiv, Rajasthan, India#IN#IN24#IN24a#26.1833#71.25#-1#10"
+    assert list(g.parse_rows([_row("https://ex.in/s1", "Shiv Sena leader murder: accused held", [], shiv)])) == []

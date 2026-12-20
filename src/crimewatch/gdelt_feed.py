@@ -149,7 +149,9 @@ PLACE_FIXES = {"Orissa": "Odisha", "Uttaranchal": "Uttarakhand", "Pondicherry": 
                "Bombay": "Mumbai", "Calcutta": "Kolkata", "Palghat": "Palakkad", "Trivandrum": "Thiruvananthapuram",
                "Bangalore": "Bengaluru", "Mysore": "Mysuru", "Gurgaon": "Gurugram", "Poona": "Pune"}
 # GDELT resolves some common city names to a same-named village elsewhere; drop rather than misplace
-MISRESOLVED = {("Udaipur", "Odisha")}
+MISRESOLVED = {("Udaipur", "Odisha"), ("Shiv", "Rajasthan")}  # "Shiv" = Shiv Sena stories, not the Barmer village
+# ...and some to the wrong state when the real place is unambiguous: move them to it
+RELOCATE = {("Mohali", "Madhya Pradesh"): ("Mohali, Punjab", "Punjab", 30.7046, 76.7179)}
 TELANGANA_CITIES = {"Telangana", "Hyderabad",
                     "Secunderabad", "Warangal", "Karimnagar", "Nizamabad", "Khammam", "Ranga Reddy",
                     "Medak", "Nalgonda", "Mahbubnagar", "Adilabad", "Siddipet", "Sangareddy"}
@@ -254,6 +256,9 @@ def _india_location(loc2: str, loc1: str) -> tuple[str, str | None, float, float
         state = parts[-2] = "Telangana"
     if (parts[0], state) in MISRESOLVED:
         return None
+    if (parts[0], state) in RELOCATE:
+        place, state, lat, lon = RELOCATE[(parts[0], state)]
+        return place, state, lat, lon, "city"
     parts = [p for i, p in enumerate(parts) if i == 0 or p != parts[i - 1]]  # "Delhi, Delhi" -> "Delhi"
     place = ", ".join(parts[:-1]) if parts[-1] == "India" else ", ".join(parts)
     return place, state, round(lat, 4), round(lon, 4), ("state" if typ == 5 else "city")
@@ -403,6 +408,9 @@ def recheck(d: dict) -> dict | None:
     parts = d["place"].split(", ")
     if (parts[0], d.get("state")) in MISRESOLVED:
         return None
+    if (parts[0], d.get("state")) in RELOCATE:
+        d["place"], d["state"], d["lat"], d["lon"] = RELOCATE[(parts[0], d["state"])]
+        parts = d["place"].split(", ")
     if parts[0] == "Telangana":
         d["state"], parts = "Telangana", ["Telangana"]
     d["place"] = ", ".join(p for i, p in enumerate(parts) if i == 0 or p != parts[i - 1])
