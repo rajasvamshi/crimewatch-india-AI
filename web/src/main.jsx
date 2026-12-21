@@ -1,13 +1,5 @@
 import { StrictMode, useEffect, useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import '@fontsource/ibm-plex-sans/400.css';
-import '@fontsource/ibm-plex-sans/500.css';
-import '@fontsource/ibm-plex-sans/600.css';
-import '@fontsource/ibm-plex-sans/700.css';
-import '@fontsource/ibm-plex-mono/400.css';
-import '@fontsource/ibm-plex-mono/600.css';
-import '@fontsource/noto-sans-devanagari/400.css';
-import '@fontsource/noto-sans-devanagari/600.css';
 import './styles.css';
 import { LangContext, makeLang } from './i18n.js';
 import { useJson, timeAgo } from './data.js';
@@ -18,6 +10,7 @@ import About from './pages/About.jsx';
 import Intel from './pages/Intel.jsx';
 import Prevent from './pages/Prevent.jsx';
 import Command from './pages/Command.jsx';
+import Intro from './components/Intro.jsx';
 import { useSpotlight } from './motion.js';
 
 const ROUTES = ['home', 'command', 'map', 'intel', 'prevent', 'trends', 'about'];
@@ -31,6 +24,7 @@ function App() {
   const [lang, setLang] = useState(() => { try { return localStorage.getItem('cw-lang') || 'en'; } catch { return 'en'; } });
   const L = useMemo(() => makeLang(lang), [lang]);
   const [meta] = useJson('meta.json');
+  const [sum] = useJson('summary.json');
   const [scrolled, setScrolled] = useState(false);
   useSpotlight();
   useEffect(() => { const on = () => setScrolled(window.scrollY > 40); on(); window.addEventListener('scroll', on, { passive: true }); return () => window.removeEventListener('scroll', on); }, []);
@@ -43,6 +37,7 @@ function App() {
 
   return (
     <LangContext.Provider value={L}>
+      <Intro meta={meta} summary={sum} lang={lang} />
       <div className="gov-strip">
         <span><span className="flag" aria-hidden="true" />{L.t('gov')}</span>
         <span className="tools" role="group" aria-label="Language">
@@ -51,7 +46,7 @@ function App() {
         </span>
       </div>
       <header className={`header${route === 'home' && !scrolled ? ' clear' : ''}`}>
-        <a className="brand" href="#/home"><span className="dot" aria-hidden="true" />CrimeWatch<b>India</b><span className="proto">{lang === 'hi' ? 'प्रोटोटाइप' : 'Prototype'}</span></a>
+        <a className="brand" href="#/home"><span className="dot" aria-hidden="true" />CRIMEWATCH<b>INDIA</b></a>
         <nav className="nav" aria-label="Main">
           {ROUTES.map((r) => (
             <a key={r} href={`#/${r}`} aria-current={route === r ? 'page' : undefined}>{L.t(`nav_${r}`)}</a>))}

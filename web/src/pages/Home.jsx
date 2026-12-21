@@ -9,7 +9,7 @@ import { useClock, useReveal, useActiveStep, useCountUp } from '../motion.js';
 import { hotspots, spikes, attention } from '../insights.js';
 
 const HOUR = 3600e3;
-const HEX_COLORS = [[222, 235, 247], [198, 219, 239], [158, 202, 225], [107, 174, 214], [49, 130, 189], [8, 81, 156]];
+const HEX_COLORS = [[255, 237, 160], [254, 217, 118], [254, 178, 76], [253, 141, 60], [240, 59, 32], [189, 0, 38]];
 const INDIA = { center: [80.2, 22.4], zoom: 4.1, pitch: 50, bearing: -12 };
 
 function Count({ to, dp = 0 }) {
@@ -83,7 +83,7 @@ export default function Home({ go }) {
     return [
       new ScatterplotLayer({ id: 'story-pts', data: all, getPosition: (d) => [d.plon, d.plat], radiusUnits: 'pixels',
         getRadius: (d) => (inFocus(d) ? 6 : 2.5), getFillColor: (d) => [...colorOf(d.category), inFocus(d) ? 240 : 70],
-        stroked: true, getLineColor: [255, 255, 255, 230], lineWidthUnits: 'pixels', getLineWidth: 1,
+        stroked: true, getLineColor: [7, 9, 13, 200], lineWidthUnits: 'pixels', getLineWidth: 1,
         updateTriggers: { getRadius: active, getFillColor: active }, transitions: { getRadius: 600, getFillColor: 600 } }),
       ringLayer('story-rings', all.filter(inFocus).slice(0, 120), clockT, now),
     ];
