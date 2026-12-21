@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T00:26:32Z",
- "total": 6031,
- "last_24h": 218,
+ "generated_at": "2026-12-21T02:28:39Z",
+ "total": 6033,
+ "last_24h": 216,
  "states_last_24h": 23,
  "by_category": [
   [
@@ -18,7 +18,7 @@
   ],
   [
    "Drug Offense",
-   562
+   563
   ],
   [
    "Sexual violence",
@@ -26,7 +26,7 @@
   ],
   [
    "Cyber Crime",
-   357
+   358
   ],
   [
    "Theft",
@@ -76,7 +76,7 @@
   ],
   [
    "Assault",
-   34
+   33
   ],
   [
    "Fraud",
@@ -87,11 +87,11 @@
    23
   ],
   [
-   "Theft",
-   16
+   "Drug Offense",
+   17
   ],
   [
-   "Drug Offense",
+   "Theft",
    16
   ],
   [
@@ -100,11 +100,11 @@
   ],
   [
    "Robbery",
-   13
+   12
   ],
   [
    "Kidnapping",
-   6
+   5
   ],
   [
    "Burglary",
@@ -134,11 +134,11 @@
   ],
   [
    "Maharashtra",
-   826
+   827
   ],
   [
    "Uttar Pradesh",
-   642
+   643
   ],
   [
    "Madhya Pradesh",
@@ -272,7 +272,7 @@
   ],
   [
    "Pune, Maharashtra",
-   123
+   124
   ],
   [
    "Guwahati, Assam",
@@ -323,12 +323,12 @@
    58
   ],
   [
-   "Jaipur, Rajasthan",
+   "Ghaziabad, Uttar Pradesh",
    57
   ],
   [
-   "Ghaziabad, Uttar Pradesh",
-   56
+   "Jaipur, Rajasthan",
+   57
   ],
   [
    "Chennai, Tamil Nadu",
@@ -823,16 +823,22 @@
    "Other crime": 2,
    "Domestic Violence": 1,
    "total": 219
+  },
+  {
+   "day": "2026-12-21",
+   "Cyber Crime": 1,
+   "Drug Offense": 1,
+   "total": 2
   }
  ],
  "by_origin": [
   [
    "news",
-   4148
+   4149
   ],
   [
    "news-translated",
-   1569
+   1570
   ],
   [
    "police",
