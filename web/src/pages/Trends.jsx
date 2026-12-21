@@ -19,10 +19,10 @@ function Daily({ days }) {
   const path = days.map((d, i) => `${i ? 'L' : 'M'}${x(i)},${y(d.total)}`).join('');
   return (
     <svg viewBox={`0 0 ${W} ${H}`} width="100%" role="img" aria-label="Reported incidents per day">
-      <defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#ff5a36" stopOpacity="0.35" /><stop offset="1" stopColor="#ff5a36" stopOpacity="0" /></linearGradient></defs>
+      <defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#e3a23b" stopOpacity="0.35" /><stop offset="1" stopColor="#e3a23b" stopOpacity="0" /></linearGradient></defs>
       {[0.25, 0.5, 0.75, 1].map((f) => <line key={f} x1={pad} x2={W - pad} y1={y(max * f)} y2={y(max * f)} stroke="rgba(255,255,255,0.07)" />)}
       <path d={`${path}L${x(days.length - 1)},${H - pad}L${pad},${H - pad}Z`} fill="url(#g)" />
-      <path d={path} fill="none" stroke="#ff5a36" strokeWidth="2.5" />
+      <path d={path} fill="none" stroke="#e3a23b" strokeWidth="2.5" />
       {days.map((d, i) => (i % Math.ceil(days.length / 8) === 0 || i === days.length - 1) && (
         <text key={d.day} x={x(i)} y={H - 6} fill="#677184" fontSize="12" textAnchor="middle">{d.day.slice(5)}</text>))}
       <text x={pad} y={y(max) - 8} fill="#9aa4b2" fontSize="12">{max}</text>

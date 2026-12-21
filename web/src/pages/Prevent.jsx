@@ -6,7 +6,7 @@ import { useLang, rgb } from '../i18n.js';
 import { useReveal, useCountUp } from '../motion.js';
 import { HELPLINES, SCAMS, SCAM_HI, AUDIT, playbook } from '../prevent-content.js';
 
-const LEVEL_RGB = { high: [255, 59, 48], elevated: [255, 176, 32], normal: [77, 163, 255] };
+const LEVEL_RGB = { high: [229, 72, 77], elevated: [227, 162, 59], normal: [111, 159, 216] };
 const PREVENT_VIEW = { center: [80.5, 22.5], zoom: 3.9, pitch: 30, bearing: 0 };
 
 const store = {

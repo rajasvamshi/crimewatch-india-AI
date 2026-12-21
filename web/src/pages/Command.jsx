@@ -8,7 +8,24 @@ import { PLANS, GOV_ACTIONS, CMD_STRINGS } from '../command-content.js';
 import { buildCards, planStats, freshness, lastPolice, projector, geoPath } from '../command.js';
 import '../command.css';
 
-const LEVEL = { high: '#ff3b30', elevated: '#ffb020', normal: '#4da3ff' };
+const LEVEL = { high: '#e5484d', elevated: '#e3a23b', normal: '#6f9fd8' };
+
+// Line icons (no emoji): one per protection plan and per card kind.
+const PATHS = {
+  elders: 'M12 4a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 21v-3a6 6 0 0 1 12 0v3M18 13l2 8',
+  women: 'M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z',
+  children: 'M7 8h10l1 13H6zM9 8V6a3 3 0 0 1 6 0v2',
+  visitors: 'M5 8h14v12H5zM9 8V5h6v3M8 20v1M16 20v1',
+  money: 'M7 3h10v18H7zM11 18h2',
+  forecast: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 5a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm0 3.5a.5.5 0 1 0 0 1 .5.5 0 0 0 0-1',
+  scam: 'M7 3h10v18H7zM10 8l4 4m0-4l-4 4',
+  spike: 'M4 18l5-6 4 3 7-9M15 6h5v5',
+  surge: 'M5 20V12M10 20V8M15 20V11M20 20V4',
+  place: 'M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11zm0-13.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5',
+};
+const Icon = ({ k, size = 24 }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={PATHS[k] || PATHS.place} /></svg>
+);
 const ROLES = ['police', 'gov', 'you'];
 const store = {
   get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
@@ -57,7 +74,7 @@ function Stories({ items, onOpen, s }) {
     <section className="cmd-stories" aria-label={s.stories}>
       {items.map((it, n) => (
         <button key={it.id} className={`story-ring lv-${it.level}`} onClick={() => onOpen(n)}>
-          <span className="ring"><span className="face">{it.icon}</span></span>
+          <span className="ring"><span className="face"><Icon k={it.iconKey} size={28} /></span></span>
           <span className="lbl">{it.label}</span>
           {it.badge != null && <span className="badge mono">{it.badge}</span>}
         </button>))}
@@ -104,7 +121,7 @@ function StoryViewer({ items, start, onClose, s, role, lang, cat }) {
         <div className="sv-bars">{slides.map((_, k) => (
           <span key={k}><i className={k < slide ? 'done' : k === slide ? (paused ? 'now paused' : 'now') : ''} key={`${idx}-${slide}`} /></span>))}</div>
         <header className="sv-head">
-          <span className="ring sm"><span className="face">{item.icon}</span></span>
+          <span className="ring sm"><span className="face"><Icon k={item.iconKey} size={18} /></span></span>
           <div><b>{item.label}</b><small>{item.sub}</small></div>
           <button ref={closeRef} className="sv-x" onClick={onClose} aria-label={s.close}>×</button>
         </header>
@@ -171,7 +188,6 @@ function ActionCard({ c, role, s, lang, cat, saved, onSave }) {
   const helpline = c.kind === 'scam' || ['Cyber Crime', 'Fraud'].includes(c.category) ? HELPLINES[1]
     : ['Sexual violence', 'Domestic Violence'].includes(c.category) ? HELPLINES[2]
       : c.category === 'Kidnapping' ? HELPLINES[3] : HELPLINES[0];
-  const icon = c.kind === 'scam' ? SCAMS[c.scam]?.icon || '⚠' : c.kind === 'forecast' ? '◎' : c.kind === 'spike' ? '↗' : '▲';
   const share = async () => {
     const url = `${window.location.origin}${window.location.pathname}#/command`;
     const text = `${title}. ${actions.filter(Boolean)[0] || ''}`;
@@ -183,7 +199,7 @@ function ActionCard({ c, role, s, lang, cat, saved, onSave }) {
   return (
     <article className={`acard lv-${c.level}`}>
       <header>
-        <span className="av" aria-hidden="true">{icon}</span>
+        <span className="av" aria-hidden="true"><Icon k={c.kind} size={20} /></span>
         <div className="who">
           <b>{c.place || (c.kind === 'scam' ? (lang === 'hi' ? 'भारत · ऑनलाइन' : 'India · online') : lang === 'hi' ? 'भारत' : 'India')}</b>
           <small>{s[`k_${c.kind}`]}{c.state && c.place !== c.state ? ` · ${c.state}` : ''}</small>
@@ -233,11 +249,6 @@ function RiskMap({ forecast, onPick, s }) {
       <h3>{s.map}</h3>
       <p className="cap">{s.map_s}</p>
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={s.map}>
-        <defs>
-          <radialGradient id="cm-glow"><stop offset="0" stopColor="#fff" stopOpacity=".9" /><stop offset="1" stopColor="#fff" stopOpacity="0" /></radialGradient>
-          <pattern id="cm-grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="rgba(120,170,255,.07)" /></pattern>
-        </defs>
-        <rect width={W} height={H} fill="url(#cm-grid)" />
         <g className="states">{paths.map((p) => <path key={p.name} d={p.d}><title>{p.name}</title></path>)}</g>
         <g>{dots.map((d) => {
           const [x, y] = project([d.lon, d.lat]);
@@ -247,7 +258,7 @@ function RiskMap({ forecast, onPick, s }) {
               aria-label={`${d.name}: ${d.reports_7d}`} onClick={() => onPick(d)} onKeyDown={(e) => e.key === 'Enter' && onPick(d)}
               onMouseEnter={() => setHover(d)} onMouseLeave={() => setHover(null)}>
               {d.level === 'high' && <circle className="pulse" r={r} fill="none" stroke={LEVEL[d.level]} />}
-              <circle r={r * 2.2} fill={LEVEL[d.level]} opacity=".14" />
+              <circle r={r * 1.9} fill={LEVEL[d.level]} opacity=".12" />
               <circle r={r} fill={LEVEL[d.level]} fillOpacity=".85" stroke="#fff" strokeOpacity=".6" strokeWidth=".8" />
             </g>);
         })}</g>
@@ -307,7 +318,7 @@ export default function Command({ go }) {
       const c = p[L];
       const liveScams = (pv?.scams || []).filter((r) => p.scams.includes(r.type) && r.this_week > 0).map((r) => [r.type, r.this_week]);
       return {
-        id: p.id, icon: p.icon, label: c.name, sub: c.line, badge: st.count, level: st.count >= 40 ? 'high' : st.count >= 10 ? 'elevated' : 'normal',
+        id: p.id, iconKey: p.id, label: c.name, sub: c.line, badge: st.count, level: st.count >= 40 ? 'high' : st.count >= 10 ? 'elevated' : 'normal',
         slides: [
           { kind: 'hero', n: st.count, cap: p.words ? s.plan_words(p.cats.map(cat).join(', ')) : `${s.live7} · ${p.cats.map(cat).join(', ')}`, places: st.places },
           liveScams.length
@@ -321,7 +332,7 @@ export default function Command({ go }) {
     const places = (pv?.forecast || []).filter((f) => f.level !== 'normal').slice(0, 5).map((f) => {
       const pb = playbook(f.top_category, lang);
       return {
-        id: `p-${f.name}`, icon: '◎', label: f.name.split(',')[0], sub: `${s.k_forecast} · ${s[`level_${f.level}`]}`, badge: f.reports_7d, level: f.level,
+        id: `p-${f.name}`, iconKey: 'place', label: f.name.split(',')[0], sub: `${s.k_forecast} · ${s[`level_${f.level}`]}`, badge: f.reports_7d, level: f.level,
         slides: [
           { kind: 'hero', n: f.reports_7d, cap: s.live7, places: [] },
           { kind: 'bars', title: s.watch, rows: f.categories },
@@ -349,7 +360,7 @@ export default function Command({ go }) {
       <div className="cmd-aurora" aria-hidden="true" />
       <section className="cmd-top">
         <div>
-          <p className="cmd-eyebrow"><span className="pulse" aria-hidden="true" />{s.eyebrow}</p>
+          <p className="cmd-eyebrow">{s.eyebrow}</p>
           <h1 className="display">{s.title}</h1>
           <p className="cmd-lead">{s.lead}</p>
         </div>
