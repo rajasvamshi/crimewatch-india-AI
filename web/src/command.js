@@ -133,3 +133,41 @@ export function geoPath(geometry, project) {
   }
   return d;
 }
+
+const STATE_ALIAS = { 'Jammu And Kashmir': 'Jammu & Kashmir', 'Andaman And Nicobar Islands': 'Andaman & Nicobar' };
+/** Incident state names written the way the state map spells them. */
+export const normState = (s) => STATE_ALIAS[s] || s;
+
+/** Per state: reports in the last 7 days, the 7 days before, and the crime mix. */
+export function stateStats(incidents, now = Date.now()) {
+  const out = new Map();
+  for (const i of incidents) {
+    if (!i.state) continue;
+    const age = now - Date.parse(i.ts);
+    if (age >= 14 * DAY || age < 0) continue;
+    const k = normState(i.state);
+    if (!out.has(k)) out.set(k, { state: k, n7: 0, prev7: 0, cats: new Map(), places: new Map() });
+    const r = out.get(k);
+    if (age < 7 * DAY) {
+      r.n7 += 1;
+      r.cats.set(i.category, (r.cats.get(i.category) || 0) + 1);
+      const p = i.place.split(',')[0];
+      if (p !== k) r.places.set(p, (r.places.get(p) || 0) + 1);
+    } else r.prev7 += 1;
+  }
+  for (const r of out.values()) {
+    r.cats = [...r.cats].sort((a, b) => b[1] - a[1]);
+    r.places = [...r.places].sort((a, b) => b[1] - a[1]).slice(0, 3);
+    r.change = r.prev7 ? (r.n7 - r.prev7) / r.prev7 : null;
+    r.trend = r.n7 + r.prev7 < 6 ? 'few' : r.change > 0.2 ? 'up' : r.change < -0.2 ? 'down' : 'flat';
+  }
+  return out;
+}
+
+/** One word for the country today, from the same signals as the cards. */
+export function overallLevel(prevent) {
+  const f = prevent?.forecast || [];
+  if ((prevent?.spikes || []).length || f.filter((r) => r.level === 'high').length >= 3) return 'high';
+  if (f.some((r) => r.level !== 'normal')) return 'elevated';
+  return 'normal';
+}

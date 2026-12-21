@@ -5,7 +5,8 @@ import { useLang, rgb, CATEGORY_HI } from '../i18n.js';
 import { useCountUp, reducedMotion } from '../motion.js';
 import { SCAMS, SCAM_HI, HELPLINES, playbook } from '../prevent-content.js';
 import { PLANS, GOV_ACTIONS, CMD_STRINGS } from '../command-content.js';
-import { buildCards, planStats, freshness, lastPolice, projector, geoPath } from '../command.js';
+import { buildCards, planStats, freshness, lastPolice, stateStats, overallLevel, normState } from '../command.js';
+import { PLUS, Briefing, AreaCheck, StateMap, Palette, Tour, useReveal } from './CommandPlus.jsx';
 import '../command.css';
 
 const LEVEL = { high: '#e5484d', elevated: '#e3a23b', normal: '#6f9fd8' };
@@ -235,44 +236,6 @@ function ActionCard({ c, role, s, lang, cat, saved, onSave }) {
   );
 }
 
-/* ---------------- risk map ---------------- */
-function RiskMap({ forecast, onPick, s }) {
-  const [geo] = useJson('india_states.geojson');
-  const W = 420, H = 470;
-  const project = useMemo(() => projector(W, H), []);
-  const paths = useMemo(() => (geo ? geo.features.map((f) => ({ name: f.properties.name, d: geoPath(f.geometry, project) })) : []), [geo, project]);
-  const dots = (forecast || []).slice(0, 20);
-  const max = Math.max(1, ...dots.map((d) => d.reports_7d));
-  const [hover, setHover] = useState(null);
-  return (
-    <section className="cpanel cmd-map">
-      <h3>{s.map}</h3>
-      <p className="cap">{s.map_s}</p>
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={s.map}>
-        <g className="states">{paths.map((p) => <path key={p.name} d={p.d}><title>{p.name}</title></path>)}</g>
-        <g>{dots.map((d) => {
-          const [x, y] = project([d.lon, d.lat]);
-          const r = 3 + 11 * Math.sqrt(d.reports_7d / max);
-          return (
-            <g key={d.name} className={`dot lv-${d.level}`} transform={`translate(${x},${y})`} tabIndex={0} role="button"
-              aria-label={`${d.name}: ${d.reports_7d}`} onClick={() => onPick(d)} onKeyDown={(e) => e.key === 'Enter' && onPick(d)}
-              onMouseEnter={() => setHover(d)} onMouseLeave={() => setHover(null)}>
-              {d.level === 'high' && <circle className="pulse" r={r} fill="none" stroke={LEVEL[d.level]} />}
-              <circle r={r * 1.9} fill={LEVEL[d.level]} opacity=".12" />
-              <circle r={r} fill={LEVEL[d.level]} fillOpacity=".85" stroke="#fff" strokeOpacity=".6" strokeWidth=".8" />
-            </g>);
-        })}</g>
-        {hover && (() => {
-          const [x, y] = project([hover.lon, hover.lat]);
-          const lx = Math.min(W - 150, Math.max(4, x + 12));
-          return <g className="tip" transform={`translate(${lx},${Math.max(18, y - 30)})`}><rect width="146" height="36" rx="8" /><text x="10" y="15">{hover.name.split(',')[0]}</text><text x="10" y="29" className="m">{hover.reports_7d} · {hover.top_category}</text></g>;
-        })()}
-      </svg>
-      <div className="legend">{['high', 'elevated', 'normal'].map((l) => <span key={l}><i style={{ background: LEVEL[l] }} />{s[`level_${l}`]}</span>)}</div>
-    </section>
-  );
-}
-
 function Scorecard({ acc, s, lang }) {
   const ok = acc?.status === 'ok';
   return (
@@ -303,7 +266,15 @@ export default function Command({ go }) {
   const [saved, setSaved] = useState(() => new Set(store.get('cw-saved', [])));
   const [story, setStory] = useState(null);
   const [all, setAll] = useState(false);
+  const [area, setArea] = useState(() => store.get('cw-area', null));
+  const [chip, setChip] = useState('all');
+  const [pal, setPal] = useState(false);
+  const [tour, setTour] = useState(false);
+  const [ask, setAsk] = useState(() => !store.get('cw-toured', false));
+  const p = PLUS[L];
   useEffect(() => store.set('cw-role', role), [role]);
+  useEffect(() => store.set('cw-area', area), [area]);
+  const endAsk = (start) => { setAsk(false); store.set('cw-toured', true); if (start) setTour(true); };
   const incidents = inc?.incidents || [];
   // Time windows are measured from when the data was generated, the same clock prevent.json used.
   const dataNow = useMemo(() => (inc?.generated_at ? Date.parse(inc.generated_at) : Date.now()), [inc]);
@@ -311,6 +282,28 @@ export default function Command({ go }) {
   const scamWeek = (pv?.scams || []).reduce((a, r) => a + r.this_week, 0);
   const natl = (official?.rows || []).filter((r) => r.level === 'national' && r.crime_rate);
   const rate = natl.length ? natl.reduce((a, r) => (r.year > a.year ? r : a)) : null;
+  const stats = useMemo(() => stateStats(incidents, dataNow), [incidents, dataNow]);
+  const stateList = useMemo(() => [...stats.keys()].sort(), [stats]);
+  const level = overallLevel(pv);
+
+  // Plain-words briefing: built only from numbers already on this page.
+  const lines = useMemo(() => {
+    const out = [];
+    const c24 = sum?.by_category_24h?.[0];
+    if (sum && c24) out.push(p.b1(sum.last_24h, sum.states_last_24h, cat(c24[0]), Math.round((c24[1] / Math.max(1, sum.last_24h)) * 100)));
+    const top = (pv?.forecast || []).find((f) => f.level !== 'normal') || pv?.forecast?.[0];
+    if (top) out.push(p.b2(top.name.split(',')[0], top.reports_7d, cat(top.top_category)));
+    const sc = [...(pv?.scams || [])].sort((a, b) => b.this_week - a.this_week)[0];
+    if (sc?.this_week) out.push(p.b3(lang === 'hi' ? SCAM_HI[sc.type] || sc.type : sc.type, sc.this_week));
+    if (top) out.push(p.b4[role](top.name.split(',')[0]));
+    return out;
+  }, [sum, pv, p, cat, lang, role]);
+
+  const kindOf = (k) => (k === 'spike' || k === 'surge' ? 'rise' : k);
+  const inArea = (c) => !area || c.kind === 'scam' || c.kind === 'surge' || normState(c.state || '') === area;
+  const shown = cards.filter((c) => inArea(c) && (chip === 'all' || kindOf(c.kind) === chip));
+  const chipN = (k) => cards.filter((c) => inArea(c) && (k === 'all' || kindOf(c.kind) === k)).length;
+  useReveal(`${shown.length}-${chip}-${area}-${all}`);
 
   const storyItems = useMemo(() => {
     const plans = PLANS.map((p) => {
@@ -353,6 +346,11 @@ export default function Command({ go }) {
     const n = storyItems.findIndex((x) => x.id === `p-${d.name}`);
     if (n >= 0) setStory(n);
   };
+  const palItems = [
+    ...stateList.map((st) => ({ key: `st-${st}`, kind: p.s_state, label: st, sub: `${stats.get(st).n7} ${p.last7}`, top: stats.get(st).n7 > 80, run: () => { setArea(st); document.querySelector('[data-tour="area"]')?.scrollIntoView({ block: 'center', behavior: 'smooth' }); } })),
+    ...storyItems.map((it, n) => ({ key: `story-${it.id}`, kind: it.id.startsWith('p-') ? p.s_place : p.s_plan, label: it.label, sub: it.sub, top: !it.id.startsWith('p-'), run: () => setStory(n) })),
+    ...['home', 'map', 'intel', 'prevent', 'trends', 'about'].map((r) => ({ key: `pg-${r}`, kind: p.s_page, label: t(`nav_${r}`), run: () => go(r) })),
+  ];
   const clock = new Date(now).toLocaleString(lang === 'hi' ? 'hi-IN' : 'en-IN', { timeZone: 'Asia/Kolkata', weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', second: '2-digit' });
 
   return (
@@ -365,8 +363,18 @@ export default function Command({ go }) {
           <p className="cmd-lead">{s.lead}</p>
         </div>
         <div className="cmd-ctl">
-          <time className="mono cmd-clock">{clock} IST</time>
-          <div className="seg" role="radiogroup" aria-label={s.role}>
+          <div className="cmd-tools">
+            <time className="mono cmd-clock">{clock} IST</time>
+            <button className="tool" onClick={() => setPal(true)} aria-label={p.search}>
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8"><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4.5 4.5" /></svg>
+              {p.search}<kbd>Ctrl K</kbd>
+            </button>
+            <button className="tool" onClick={() => setTour(true)}>
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8"><circle cx="12" cy="12" r="9" /><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h.01" /></svg>
+              {p.tour}
+            </button>
+          </div>
+          <div data-tour="role" className="seg" role="radiogroup" aria-label={s.role}>
             <span className="seg-l">{s.role}</span>
             {ROLES.map((r) => (
               <button key={r} role="radio" aria-checked={role === r} onClick={() => setRole(r)}>{s[`r_${r}`]}</button>))}
@@ -374,8 +382,15 @@ export default function Command({ go }) {
         </div>
       </section>
 
-      <TrustBar meta={meta} incidents={incidents} official={official} s={s} lang={lang} />
-      <Stories items={storyItems} onOpen={setStory} s={s} />
+      {ask && (
+        <div className="tour-ask" role="note">
+          <span>{p.tour_q}</span>
+          <button className="pri" onClick={() => endAsk(true)}>{p.tour_go}</button>
+          <button className="ghost" onClick={() => endAsk(false)}>{p.tour_no}</button>
+        </div>)}
+      <Briefing p={p} lang={lang} level={level} lines={lines} />
+      <div data-tour="trust"><TrustBar meta={meta} incidents={incidents} official={official} s={s} lang={lang} /></div>
+      <div data-tour="stories"><Stories items={storyItems} onOpen={setStory} s={s} /></div>
 
       <section className="cmd-kpis">
         <div className="kpi"><b className="mono"><Count to={sum?.last_24h} /></b><span>{s.k_24h}</span></div>
@@ -385,15 +400,26 @@ export default function Command({ go }) {
       </section>
 
       <div className="cmd-grid">
-        <section className="cmd-feed" aria-labelledby="feed-h">
+        <section className="cmd-feed" aria-labelledby="feed-h" data-tour="feed">
           <div className="feed-head"><h2 id="feed-h">{s.feed}</h2><p className="cap">{s.feed_s}</p></div>
-          {cards.length === 0 && inc && <p className="cap">{s.none}</p>}
-          {(all ? cards : cards.slice(0, 6)).map((c) => <ActionCard key={c.id} c={c} role={role} s={s} lang={lang} cat={cat} saved={saved.has(c.id)} onSave={() => toggleSave(c.id)} />)}
-          {!all && cards.length > 6 && <button className="more-btn" onClick={() => setAll(true)}>{s.more(cards.length - 6)}</button>}
+          <div className="chips" role="tablist" aria-label={s.feed}>
+            {['all', 'forecast', 'scam', 'rise'].map((k) => (
+              <button key={k} role="tab" aria-selected={chip === k} onClick={() => setChip(k)} disabled={k !== 'all' && !chipN(k)}>
+                {p.chips[k]} <span className="mono">{chipN(k)}</span>
+              </button>))}
+            {area && <span className="area-pill">{p.filtering(area)}<button onClick={() => setArea(null)} aria-label={p.clear}>×</button></span>}
+          </div>
+          {shown.length === 0 && inc && <p className="cap">{s.none}</p>}
+          {(all ? shown : shown.slice(0, 6)).map((c, n) => (
+            <div key={c.id} className="reveal" style={{ '--d': `${(n % 3) * 70}ms` }}>
+              <ActionCard c={c} role={role} s={s} lang={lang} cat={cat} saved={saved.has(c.id)} onSave={() => toggleSave(c.id)} />
+            </div>))}
+          {!all && shown.length > 6 && <button className="more-btn" onClick={() => setAll(true)}>{s.more(shown.length - 6)}</button>}
           <p className="cap dim">{s.disclaimer} <a href="#/about">{t('nav_about')}</a></p>
         </section>
         <aside className="cmd-side">
-          <RiskMap forecast={pv?.forecast} onPick={pickPlace} s={s} />
+          <AreaCheck p={p} lang={lang} cat={cat} stats={stats} area={area} setArea={setArea} forecast={pv?.forecast} states={stateList} />
+          <StateMap p={p} s={s} cat={cat} stats={stats} forecast={pv?.forecast} area={area} setArea={setArea} onPickPlace={pickPlace} />
           <Scorecard acc={pv?.accuracy} s={s} lang={lang} />
           <section className="cpanel">
             <h3>{s.help}</h3>
@@ -406,6 +432,8 @@ export default function Command({ go }) {
           </section>
         </aside>
       </div>
+      <Palette p={p} open={pal} setOpen={setPal} items={palItems} />
+      <Tour p={p} on={tour} setOn={setTour} />
       {story != null && <StoryViewer items={storyItems} start={story} onClose={() => setStory(null)} s={s} role={role} lang={lang} cat={cat} />}
     </main>
   );
