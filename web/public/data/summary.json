@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-20T22:07:15Z",
- "total": 6027,
- "last_24h": 225,
+ "generated_at": "2026-12-21T00:26:32Z",
+ "total": 6031,
+ "last_24h": 218,
  "states_last_24h": 23,
  "by_category": [
   [
    "Murder",
-   1696
+   1695
   ],
   [
    "Assault",
-   947
+   949
   ],
   [
    "Fraud",
-   587
+   588
   ],
   [
    "Drug Offense",
@@ -26,11 +26,11 @@
   ],
   [
    "Cyber Crime",
-   356
+   357
   ],
   [
    "Theft",
-   353
+   354
   ],
   [
    "Robbery",
@@ -72,11 +72,11 @@
  "by_category_24h": [
   [
    "Murder",
-   66
+   62
   ],
   [
    "Assault",
-   33
+   34
   ],
   [
    "Fraud",
@@ -87,16 +87,16 @@
    23
   ],
   [
-   "Drug Offense",
-   18
+   "Theft",
+   16
   ],
   [
-   "Theft",
-   15
+   "Drug Offense",
+   16
   ],
   [
    "Sexual violence",
-   15
+   14
   ],
   [
    "Robbery",
@@ -112,18 +112,18 @@
   ],
   [
    "Snatching",
-   3
+   2
   ],
   [
    "Other crime",
    2
   ],
   [
-   "Domestic Violence",
-   2
+   "Arms Act",
+   1
   ],
   [
-   "Arms Act",
+   "Domestic Violence",
    1
   ]
  ],
@@ -134,11 +134,11 @@
   ],
   [
    "Maharashtra",
-   825
+   826
   ],
   [
    "Uttar Pradesh",
-   641
+   642
   ],
   [
    "Madhya Pradesh",
@@ -146,7 +146,7 @@
   ],
   [
    "Karnataka",
-   329
+   330
   ],
   [
    "Haryana",
@@ -158,11 +158,11 @@
   ],
   [
    "Punjab",
-   254
+   255
   ],
   [
    "Gujarat",
-   248
+   249
   ],
   [
    "Bihar",
@@ -182,7 +182,7 @@
   ],
   [
    "Odisha",
-   159
+   158
   ],
   [
    "Rajasthan",
@@ -194,7 +194,7 @@
   ],
   [
    "Jharkhand",
-   116
+   115
   ],
   [
    "Chhattisgarh",
@@ -222,7 +222,7 @@
   ],
   [
    "Manipur",
-   15
+   16
   ],
   [
    "Mizoram",
@@ -272,7 +272,7 @@
   ],
   [
    "Pune, Maharashtra",
-   122
+   123
   ],
   [
    "Guwahati, Assam",
@@ -808,12 +808,12 @@
   },
   {
    "day": "2026-12-20",
-   "Fraud": 24,
-   "Murder": 63,
+   "Cyber Crime": 24,
+   "Murder": 62,
+   "Fraud": 25,
+   "Assault": 34,
+   "Theft": 16,
    "Drug Offense": 16,
-   "Theft": 15,
-   "Assault": 32,
-   "Cyber Crime": 23,
    "Sexual violence": 14,
    "Robbery": 13,
    "Arms Act": 1,
@@ -822,17 +822,17 @@
    "Snatching": 2,
    "Other crime": 2,
    "Domestic Violence": 1,
-   "total": 215
+   "total": 219
   }
  ],
  "by_origin": [
   [
    "news",
-   4143
+   4148
   ],
   [
    "news-translated",
-   1570
+   1569
   ],
   [
    "police",
