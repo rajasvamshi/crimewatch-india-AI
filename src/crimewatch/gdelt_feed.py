@@ -151,7 +151,9 @@ PLACE_FIXES = {"Orissa": "Odisha", "Uttaranchal": "Uttarakhand", "Pondicherry": 
 # GDELT resolves some common city names to a same-named village elsewhere; drop rather than misplace
 MISRESOLVED = {("Udaipur", "Odisha"), ("Shiv", "Rajasthan")}  # "Shiv" = Shiv Sena stories, not the Barmer village
 # ...and some to the wrong state when the real place is unambiguous: move them to it
-RELOCATE = {("Mohali", "Madhya Pradesh"): ("Mohali, Punjab", "Punjab", 30.7046, 76.7179)}
+RELOCATE = {("Mohali", "Madhya Pradesh"): ("Mohali, Punjab", "Punjab", 30.7046, 76.7179),
+            # Gurugram's Farrukhnagar, which the news geocoder puts near Hyderabad
+            ("Farrukhnagar", "Andhra Pradesh"): ("Farrukhnagar, Haryana", "Haryana", 28.4469, 76.8236)}
 TELANGANA_CITIES = {"Telangana", "Hyderabad",
                     "Secunderabad", "Warangal", "Karimnagar", "Nizamabad", "Khammam", "Ranga Reddy",
                     "Medak", "Nalgonda", "Mahbubnagar", "Adilabad", "Siddipet", "Sangareddy"}

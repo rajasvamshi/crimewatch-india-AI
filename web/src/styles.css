@@ -574,3 +574,8 @@ a.badge { text-decoration: none; } a.badge:hover { color: var(--text); border-co
 .spot::after { display: none; }
 .pulse { box-shadow: none; }
 .scam-ic { display: none; }
+
+/* district panel on the live map */
+.district-sheet .d-big { display: flex; align-items: baseline; gap: 10px; margin: 6px 0 4px; }
+.district-sheet .d-big b { font-size: 38px; font-weight: 600; letter-spacing: -.03em; }
+.district-sheet .d-big span { color: var(--muted); font-size: 13px; }

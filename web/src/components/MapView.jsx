@@ -101,6 +101,7 @@ export default function MapView({ layers, view = INDIA_VIEW, interactive = true,
     const fallback = setTimeout(begin, 2500); // the base map may be slow or blocked; animate anyway
     if (onMove) map.on('moveend', () => onMove(map));
     onReady?.(map);
+    if (/[?&]debug\b/.test(window.location.search)) window.__map = map; // for screenshot scripts
     return () => { cancelAnimationFrame(raf); clearTimeout(fallback); map.remove(); };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);

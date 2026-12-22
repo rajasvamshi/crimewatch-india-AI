@@ -11,6 +11,7 @@
   "dependencies": {
     "@deck.gl/aggregation-layers": "9.0.38",
     "@deck.gl/core": "9.0.38",
+    "@deck.gl/extensions": "9.0.38",
     "@deck.gl/layers": "9.0.38",
     "@deck.gl/mapbox": "9.0.38",
     "@fontsource/ibm-plex-mono": "^5.3.2",
