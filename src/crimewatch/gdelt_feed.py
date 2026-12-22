@@ -73,7 +73,7 @@ NOT_INCIDENT = re.compile(
     r"accidents?|collision|plunge\w*|plough\w*|speeding|overturn\w*|skid\w*|derail\w*|capsiz\w*|"
     r"hit by|animals?|crash\w*|rams?|rammed|mishap|drown\w*|electrocut\w*|stampede|landslide|"
     r"flood\w*|blaze|fire broke|terror\w*|naxal\w*|maoist\w*|militant\w*|insurgen\w*|"
-    r"anti-terror|26/11|outage|tiger|leopard|elephant|"
+    r"collid\w*|anti-terror|26/11|outage|tiger|leopard|elephant|"
     # medicines, not narcotics
     r"spurious|adulterat\w*|medicines?|pharma\w*|usfda|generic|drill|swept away|"
     # roundups and opinion columns

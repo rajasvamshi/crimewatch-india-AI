@@ -15,6 +15,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import time
+import traceback
+import urllib.error
 import urllib.request
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
@@ -36,33 +39,45 @@ DELHI_DISTRICTS = {
 }
 
 
-def _load_previous(src: str | None) -> list[dict]:
-    if not src:
-        return []
-    try:
-        if src.startswith("http"):
-            req = urllib.request.Request(src, headers={"User-Agent": gdelt_feed.USER_AGENT})  # noqa: S310
-            with urllib.request.urlopen(req, timeout=60) as r:  # noqa: S310  # nosec B310
-                return json.loads(r.read())["incidents"]
-        p = Path(src)
-        return json.loads(p.read_text())["incidents"] if p.exists() else []
-    except (OSError, ValueError, KeyError):
-        return []
-
-
 def _load_json(src: str | None, default):
-    """A JSON file from the published site (URL) or disk; `default` when missing."""
+    """A JSON file from the published site (URL) or disk; `default` when it does not exist yet.
+
+    Any other download problem raises after three tries: carrying on with an empty history would
+    publish a site that has lost its last 30 days, and the live site is better left as it is.
+    """
     if not src:
         return default
-    try:
-        if src.startswith("http"):
+    if not src.startswith("http"):
+        p = Path(src)
+        return json.loads(p.read_text()) if p.exists() else default
+    for attempt in range(3):
+        try:
             req = urllib.request.Request(src, headers={"User-Agent": gdelt_feed.USER_AGENT})  # noqa: S310
             with urllib.request.urlopen(req, timeout=60) as r:  # noqa: S310  # nosec B310
                 return json.loads(r.read())
-        p = Path(src)
-        return json.loads(p.read_text()) if p.exists() else default
-    except (OSError, ValueError):
-        return default
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return default
+            error: Exception = e
+        except (OSError, ValueError) as e:
+            error = e
+        time.sleep(5 * (attempt + 1))
+    raise RuntimeError(f"could not read {src}: {error}")
+
+
+def _load_previous(src: str | None) -> list[dict]:
+    return _load_json(src, {"incidents": []})["incidents"]
+
+
+def next_day(incidents: list[dict], folder: Path, now: datetime) -> dict:
+    """Tomorrow's predictions. A fault here must not stop the hourly news refresh."""
+    try:
+        from . import nextday  # needs scikit-learn, which the rest of this module does not
+        return nextday.build(incidents, folder, now)
+    except Exception as e:
+        traceback.print_exc()
+        print(f"::error title=Next-day predictions failed::{type(e).__name__}: {e}")
+        return {"status": "error", "generated_at": now.isoformat(timespec="seconds").replace("+00:00", "Z")}
 
 
 def delhi_incidents(days: int) -> list[dict]:
@@ -129,6 +144,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--no-delhi", action="store_true")
     ap.add_argument("--max-hours", type=float, default=48.0, help="cap on catch-up after a gap")
     ap.add_argument("--site", default="https://rajasvamshi.github.io/crimewatch-india-AI/", help="public site URL")
+    ap.add_argument("--predictions", type=Path, default=Path("data/predictions"),
+                    help="folder of locked next-day forecasts and their results (kept in git)")
     a = ap.parse_args(argv)
 
     now = datetime.now(timezone.utc)
@@ -167,6 +184,8 @@ def main(argv: list[str] | None = None) -> int:
     (a.out / "prevent.json").write_text(json.dumps(prev_out, ensure_ascii=False, separators=(",", ":")))
     (a.out / "forecast_history.json").write_text(json.dumps(hist, separators=(",", ":")))
     (a.out / "alerts.xml").write_text(feed)
+    (a.out / "nextday.json").write_text(json.dumps(next_day(incidents, a.predictions, now), ensure_ascii=False,
+                                                   separators=(",", ":")))
     print(f"{len(news)} new news, {len(police)} police, {len(incidents)} incidents kept "
           f"(window {start:%Y-%m-%d %H:%M} to {now:%H:%M} UTC)")
     return 0

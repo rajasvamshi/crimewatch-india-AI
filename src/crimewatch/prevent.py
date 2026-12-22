@@ -158,8 +158,9 @@ def evaluate(history: list[dict], incidents: list[dict], now: datetime) -> dict:
         after = [i for i in incidents if i.get("precision") != "state" and t0 < _ts(i) <= t0 + 7 * DAY]
         if not after:
             continue
-        model = {tuple(x) for x in h["model"]}
-        base = {tuple(x) for x in h["baseline"]}
+        # compare on the same 2-decimal grid as _key: raw coordinates have 4 decimals and never matched
+        model = {(round(a, 2), round(b, 2)) for a, b in h["model"]}
+        base = {(round(a, 2), round(b, 2)) for a, b in h["baseline"]}
         done.append({"made_at": h["made_at"], "reports": len(after),
                      "model_hit": round(sum(_key(i) in model for i in after) / len(after), 3),
                      "baseline_hit": round(sum(_key(i) in base for i in after) / len(after), 3)})

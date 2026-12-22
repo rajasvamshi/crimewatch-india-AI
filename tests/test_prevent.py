@@ -74,3 +74,11 @@ def test_scam_radar_ignores_non_scam_categories():
             inc(1, cat="Fraud", title="Matrimonial site fraud: man cheated of Rs 5 lakh")]
     radar = pv.scam_radar(data, NOW)
     assert [r["this_week"] for r in radar] == [1]
+
+
+def test_accuracy_matches_places_with_four_decimal_coordinates():
+    start = NOW - timedelta(days=8)
+    made = start.isoformat().replace("+00:00", "Z")
+    hist = [{"made_at": made, "model": [[28.6667, 77.2167]], "baseline": [[1.0, 1.0]]}]
+    out = pv.evaluate(hist, [inc(5, "Delhi", 28.6667, 77.2167)], NOW)
+    assert out["model_hit"] == 1.0 and out["baseline_hit"] == 0.0
