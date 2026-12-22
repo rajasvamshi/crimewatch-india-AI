@@ -1,0 +1,55 @@
+/* Predictions page. Uses only the theme variables, so it follows whatever theme styles.css sets. */
+.predict h1 { font-size: clamp(30px, 4vw, 46px); line-height: 1.08; }
+.predict .sub { color: var(--muted); font-size: 18px; max-width: 760px; }
+.predict h2 { font-family: var(--display); font-size: 24px; letter-spacing: -.02em; margin: 0 0 6px; }
+.pd-bar { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; margin: 28px 0 14px; }
+.pd-bar .seg button { padding: 9px 16px; font-size: 14px; white-space: nowrap; }
+.pd-status { font-size: 13.5px; color: var(--muted); margin: 0; }
+.pd-status b { color: var(--text); font-weight: 600; }
+.pd-filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 14px; }
+.pd-filters input, .pd-filters select { font: inherit; font-size: 14px; color: var(--text); background: var(--panel-solid); border: 1px solid var(--line-2); border-radius: 10px; padding: 9px 12px; min-width: 0; }
+.pd-filters input { flex: 1 1 220px; max-width: 340px; }
+.pd-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+.pd-list { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--panel-solid); }
+.pd-list li + li { border-top: 1px solid var(--line); }
+.pd-row { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) 108px 46px; gap: 14px; align-items: center; text-align: left; background: none; border: 0; padding: 11px 16px; cursor: pointer; }
+.pd-row:hover, .pd-row[aria-pressed='true'] { background: rgba(255, 255, 255, .05); }
+.pd-row b { font-weight: 600; font-size: 15px; }
+.pd-row small { display: block; color: var(--muted); font-size: 12.5px; }
+.pd-row .p { text-align: right; font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.pd-track { height: 8px; border-radius: 4px; background: rgba(255, 255, 255, .08); overflow: hidden; }
+.pd-track i { display: block; height: 100%; border-radius: 4px; background: #e3a23b; } /* same amber as the map circles */
+.pd-side { display: grid; gap: 14px; position: sticky; top: 84px; }
+.pd-map { position: relative; height: 340px; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); }
+.pd-map .map-fallback-note { left: 12px; top: 12px; transform: none; padding: 6px 10px; font-size: 12px; }
+.pd-card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel-solid); padding: 20px; }
+.pd-card h3 { margin: 0 0 4px; font-family: var(--display); font-size: 20px; letter-spacing: -.01em; }
+.pd-card dl { margin: 14px 0 0; display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 10px 14px; font-size: 14.5px; }
+.pd-card dt { color: var(--muted); } .pd-card dd { margin: 0; }
+.pd-card ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+.pd-card p { margin: 0; }
+.pd-note { color: var(--muted); font-size: 13.5px; max-width: 760px; margin: 14px 0 0; }
+.pd-out { font-size: 13px; font-weight: 600; white-space: nowrap; }
+.pd-out.yes { color: var(--ok); } .pd-out.no { color: var(--muted); }
+.pd-check { padding: 12px 16px; display: grid; grid-template-columns: minmax(0, 1fr) 60px 116px; gap: 14px; align-items: start; }
+.pd-check b { font-weight: 600; } .pd-check .p { text-align: right; font-variant-numeric: tabular-nums; }
+.pd-check a { display: block; font-size: 13px; color: var(--muted); margin-top: 3px; overflow-wrap: anywhere; }
+.pd-check a:hover { color: var(--text); }
+.pd-check .sm { font-size: 12.5px; color: var(--muted); font-weight: 400; }
+.pd-figs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 20px; }
+.pd-figs > div { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel-solid); padding: 16px 18px; }
+.pd-figs .n { font-size: 30px; font-weight: 600; letter-spacing: -.02em; } .pd-figs .l { font-size: 13.5px; color: var(--muted); }
+.pd-sec { margin-top: 36px; }
+.pd-table { width: 100%; border-collapse: collapse; font-size: 14.5px; max-width: 760px; }
+.pd-table th { text-align: left; font-weight: 500; color: var(--muted); font-size: 13px; }
+.pd-table th, .pd-table td { padding: 9px 14px 9px 0; border-bottom: 1px solid var(--line); }
+.pd-table td { font-variant-numeric: tabular-nums; }
+.pd-scroll { overflow-x: auto; }
+@media (max-width: 900px) {
+  .pd-grid { grid-template-columns: minmax(0, 1fr); }
+  .pd-side { position: static; order: -1; } .pd-map { height: 260px; }
+  .pd-figs { grid-template-columns: 1fr; }
+  .pd-bar .seg { width: 100%; } .pd-bar .seg button { padding: 9px 8px; }
+  .pd-row { grid-template-columns: minmax(0, 1fr) 64px 42px; gap: 10px; padding: 11px 12px; }
+  .pd-check { grid-template-columns: minmax(0, 1fr) 44px; } .pd-check .pd-out { grid-column: 1 / -1; }
+}

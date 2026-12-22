@@ -4,3 +4,4 @@
 data/reference/** -filter -diff -merge text
 data/public/*.csv -filter -diff -merge text
 data/processed/ncrb_official_totals.csv -filter -diff -merge text
+data/predictions/** -filter -diff -merge text

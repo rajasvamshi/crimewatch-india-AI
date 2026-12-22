@@ -5,7 +5,9 @@ name: Website (hourly data refresh + deploy)
 # One-time setup: Settings > Pages > Build and deployment > Source: "GitHub Actions".
 on:
   schedule:
-    - cron: "17 * * * *"
+    # GitHub starts scheduled runs late and drops many of them (one slot an hour gave a run every 4-7 h).
+    # Four slots an hour make an hourly run likely; the "fresh" job skips the ones that are not needed.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       hours:
@@ -28,19 +30,53 @@ env:
   SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
 
 jobs:
+  fresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      needed: ${{ steps.age.outputs.needed }}
+    steps:
+      - id: age
+        run: |
+          needed=true
+          if [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            made=$(curl -fsS --max-time 30 "$SITE_URL/data/meta.json" | jq -r .generated_at) || made=""
+            if [ -n "$made" ]; then
+              age=$(( ( $(date +%s) - $(date -d "$made" +%s) ) / 60 ))
+              echo "The site was refreshed $age minutes ago"
+              if [ "$age" -lt 45 ]; then needed=false; fi
+            fi
+          fi
+          echo "needed=$needed" >> "$GITHUB_OUTPUT"
+
   build:
+    needs: fresh
+    if: needs.fresh.outputs.needed == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}  # the latest saved predictions, even if this run waited in the queue
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install "pandas>=2,<3" "pyarrow>=23.0.1,<24"
+      - run: pip install "pandas>=2,<3" "pyarrow>=23.0.1,<24" "numpy<2" "scikit-learn>=1.3,<2"
       - name: Refresh incident data
         run: |
           python -m src.crimewatch.site_data --out web/public/data \
             --previous "$SITE_URL/data/incidents.json" --hours "${{ inputs.hours || '48' }}"
+      # The commit time is the proof that a forecast was made before its day began.
+      - name: Save predictions and results
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git add data/predictions
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "crimewatch-data-bot"
+          git config user.email "crimewatch-data-bot@users.noreply.github.com"
+          git commit -m "predictions: saved $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
+          exit 1
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -56,7 +92,7 @@ jobs:
       - name: Save preview data (branches only)
         if: github.ref != 'refs/heads/main'
         run: |
-          git add web/public/data/*.json
+          git add web/public/data/*.json data/predictions
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "crimewatch-data-bot"
           git config user.email "crimewatch-data-bot@users.noreply.github.com"
