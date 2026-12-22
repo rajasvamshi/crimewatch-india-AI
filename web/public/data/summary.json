@@ -1,56 +1,56 @@
 {
- "generated_at": "2026-12-21T02:28:39Z",
- "total": 6033,
- "last_24h": 216,
- "states_last_24h": 23,
+ "generated_at": "2026-12-22T06:23:24Z",
+ "total": 6248,
+ "last_24h": 183,
+ "states_last_24h": 21,
  "by_category": [
   [
    "Murder",
-   1695
+   1744
   ],
   [
    "Assault",
-   949
+   991
   ],
   [
    "Fraud",
-   588
+   604
   ],
   [
    "Drug Offense",
-   563
+   586
   ],
   [
    "Sexual violence",
-   537
+   548
   ],
   [
    "Cyber Crime",
-   358
+   382
   ],
   [
    "Theft",
-   354
+   372
   ],
   [
    "Robbery",
-   317
+   332
   ],
   [
    "Kidnapping",
-   306
+   312
   ],
   [
    "Other crime",
-   86
+   90
   ],
   [
    "Snatching",
-   77
+   82
   ],
   [
    "Arms Act",
-   69
+   70
   ],
   [
    "Domestic Violence",
@@ -58,7 +58,7 @@
   ],
   [
    "Burglary",
-   50
+   51
   ],
   [
    "Arson",
@@ -72,129 +72,121 @@
  "by_category_24h": [
   [
    "Murder",
-   62
+   39
   ],
   [
    "Assault",
-   33
-  ],
-  [
-   "Fraud",
-   25
+   37
   ],
   [
    "Cyber Crime",
-   23
+   21
   ],
   [
    "Drug Offense",
-   17
+   20
   ],
   [
-   "Theft",
+   "Fraud",
    16
   ],
   [
-   "Sexual violence",
+   "Robbery",
    14
   ],
   [
-   "Robbery",
-   12
+   "Theft",
+   14
+  ],
+  [
+   "Sexual violence",
+   9
   ],
   [
    "Kidnapping",
    5
   ],
   [
-   "Burglary",
-   3
+   "Other crime",
+   4
   ],
   [
    "Snatching",
-   2
-  ],
-  [
-   "Other crime",
-   2
+   3
   ],
   [
    "Arms Act",
-   1
-  ],
-  [
-   "Domestic Violence",
    1
   ]
  ],
  "by_state": [
   [
    "Delhi",
-   1049
+   1092
   ],
   [
    "Maharashtra",
-   827
+   882
   ],
   [
    "Uttar Pradesh",
-   643
+   657
   ],
   [
    "Madhya Pradesh",
-   369
+   383
   ],
   [
    "Karnataka",
-   330
+   341
   ],
   [
    "Haryana",
-   299
+   306
   ],
   [
    "Tamil Nadu",
-   257
+   264
   ],
   [
    "Punjab",
-   255
+   263
   ],
   [
    "Gujarat",
-   249
+   254
   ],
   [
    "Bihar",
-   211
+   221
   ],
   [
    "Telangana",
-   211
+   216
   ],
   [
    "Kerala",
-   199
+   206
   ],
   [
    "Assam",
-   172
+   174
   ],
   [
    "Odisha",
-   158
+   161
   ],
   [
    "Rajasthan",
-   144
+   152
   ],
   [
    "West Bengal",
-   132
+   133
   ],
   [
    "Jharkhand",
-   115
+   118
   ],
   [
    "Chhattisgarh",
@@ -202,19 +194,19 @@
   ],
   [
    "Jammu And Kashmir",
-   81
+   86
   ],
   [
    "Andhra Pradesh",
-   55
+   58
   ],
   [
    "Uttarakhand",
-   47
+   49
   ],
   [
    "Goa",
-   36
+   38
   ],
   [
    "Himachal Pradesh",
@@ -252,70 +244,74 @@
  "by_place": [
   [
    "Delhi",
-   496
+   513
   ],
   [
    "Mumbai, Maharashtra",
-   429
+   446
   ],
   [
    "New Delhi, Delhi",
-   215
+   223
   ],
   [
    "Hyderabad, Telangana",
-   178
+   181
   ],
   [
    "Bengaluru, Karnataka",
-   144
+   150
   ],
   [
    "Pune, Maharashtra",
-   124
+   147
   ],
   [
    "Guwahati, Assam",
-   112
+   114
   ],
   [
    "Bhopal, Madhya Pradesh",
-   108
+   110
   ],
   [
    "Lucknow, Uttar Pradesh",
-   106
+   109
   ],
   [
    "Indore, Madhya Pradesh",
-   99
+   102
   ],
   [
    "Surat, Gujarat",
-   77
+   78
   ],
   [
    "Ludhiana, Punjab",
-   73
+   74
   ],
   [
    "Uttar Pradesh",
-   72
+   73
   ],
   [
    "Mohali, Punjab",
-   67
+   68
   ],
   [
    "Patna, Bihar",
-   63
+   67
   ],
   [
    "Madhya Pradesh",
-   61
+   66
   ],
   [
    "Haryana",
+   61
+  ],
+  [
+   "Jaipur, Rajasthan",
    60
   ],
   [
@@ -327,28 +323,266 @@
    57
   ],
   [
-   "Jaipur, Rajasthan",
-   57
-  ],
-  [
    "Chennai, Tamil Nadu",
-   54
+   55
   ],
   [
    "Tamil Nadu",
-   48
+   50
   ],
   [
    "Ahmedabad, Gujarat",
-   48
+   50
+  ],
+  [
+   "Kerala",
+   45
   ],
   [
    "Bhubaneswar, Odisha",
    45
+  ]
+ ],
+ "by_district": [
+  [
+   "Mumbai, Maharashtra",
+   449
+  ],
+  [
+   "New Delhi, Delhi",
+   234
+  ],
+  [
+   "Hyderabad, Telangana",
+   182
+  ],
+  [
+   "Pune, Maharashtra",
+   152
+  ],
+  [
+   "Bengaluru Urban, Karnataka",
+   151
+  ],
+  [
+   "Kamrup Metro, Assam",
+   116
+  ],
+  [
+   "Bhopal, Madhya Pradesh",
+   114
+  ],
+  [
+   "Lucknow, Uttar Pradesh",
+   110
+  ],
+  [
+   "Indore, Madhya Pradesh",
+   103
+  ],
+  [
+   "Central, Delhi",
+   94
+  ],
+  [
+   "Navsari, Gujarat",
+   82
+  ],
+  [
+   "Ludhiana, Punjab",
+   79
+  ],
+  [
+   "Patna, Bihar",
+   76
+  ],
+  [
+   "S.A.S Nagar, Punjab",
+   71
+  ],
+  [
+   "Chennai, Tamil Nadu",
+   68
+  ],
+  [
+   "Thane, Maharashtra",
+   67
+  ],
+  [
+   "Kolkata, West Bengal",
+   66
+  ],
+  [
+   "Jaipur, Rajasthan",
+   61
+  ],
+  [
+   "North, Delhi",
+   58
+  ],
+  [
+   "Ghaziabad, Uttar Pradesh",
+   57
+  ],
+  [
+   "Ahmadabad, Gujarat",
+   52
+  ],
+  [
+   "Khordha, Odisha",
+   46
   ],
   [
    "Faridabad, Haryana",
    44
+  ],
+  [
+   "West, Delhi",
+   42
+  ],
+  [
+   "Varanasi, Uttar Pradesh",
+   40
+  ],
+  [
+   "South West, Delhi",
+   39
+  ],
+  [
+   "Raipur, Chhattisgarh",
+   38
+  ],
+  [
+   "Nagpur, Maharashtra",
+   37
+  ],
+  [
+   "Palghar, Maharashtra",
+   36
+  ],
+  [
+   "Shahdara, Delhi",
+   36
+  ],
+  [
+   "Thiruvananthapuram, Kerala",
+   34
+  ],
+  [
+   "Rajkot, Gujarat",
+   34
+  ],
+  [
+   "Jabalpur, Madhya Pradesh",
+   34
+  ],
+  [
+   "Kanpur Nagar, Uttar Pradesh",
+   33
+  ],
+  [
+   "Amritsar, Punjab",
+   32
+  ],
+  [
+   "Gurugram, Haryana",
+   31
+  ],
+  [
+   "Dakshina Kannada, Karnataka",
+   31
+  ],
+  [
+   "Jammu, Jammu & Kashmir",
+   31
+  ],
+  [
+   "Karnal, Haryana",
+   27
+  ],
+  [
+   "South, Delhi",
+   27
+  ],
+  [
+   "South East, Delhi",
+   25
+  ],
+  [
+   "Vadodara, Gujarat",
+   25
+  ],
+  [
+   "Bidar, Karnataka",
+   25
+  ],
+  [
+   "Mainpuri, Uttar Pradesh",
+   24
+  ],
+  [
+   "Ballia, Uttar Pradesh",
+   24
+  ],
+  [
+   "Gurdaspur, Punjab",
+   24
+  ],
+  [
+   "Ranchi, Jharkhand",
+   23
+  ],
+  [
+   "Jhajjar, Haryana",
+   22
+  ],
+  [
+   "Gorakhpur, Uttar Pradesh",
+   22
+  ],
+  [
+   "Rohtak, Haryana",
+   22
+  ],
+  [
+   "North Goa, Goa",
+   21
+  ],
+  [
+   "Meerut, Uttar Pradesh",
+   21
+  ],
+  [
+   "Thrissur, Kerala",
+   21
+  ],
+  [
+   "Dehradun, Uttarakhand",
+   20
+  ],
+  [
+   "Ratnagiri, Maharashtra",
+   19
+  ],
+  [
+   "Jalandhar, Punjab",
+   19
+  ],
+  [
+   "Hazaribagh, Jharkhand",
+   19
+  ],
+  [
+   "Kannur, Kerala",
+   19
+  ],
+  [
+   "Shahjahanpur, Uttar Pradesh",
+   18
+  ],
+  [
+   "Alwar, Rajasthan",
+   17
   ]
  ],
  "by_day": [
@@ -813,36 +1047,58 @@
    "Fraud": 25,
    "Assault": 34,
    "Theft": 16,
-   "Drug Offense": 16,
+   "Drug Offense": 17,
    "Sexual violence": 14,
    "Robbery": 13,
    "Arms Act": 1,
-   "Burglary": 3,
+   "Burglary": 4,
    "Kidnapping": 6,
-   "Snatching": 2,
+   "Snatching": 4,
    "Other crime": 2,
    "Domestic Violence": 1,
-   "total": 219
+   "total": 223
   },
   {
    "day": "2026-12-21",
-   "Cyber Crime": 1,
+   "Drug Offense": 22,
+   "Kidnapping": 5,
+   "Assault": 38,
+   "Theft": 16,
+   "Murder": 41,
+   "Cyber Crime": 21,
+   "Fraud": 15,
+   "Sexual violence": 11,
+   "Robbery": 12,
+   "Snatching": 3,
+   "Other crime": 4,
+   "Arms Act": 1,
+   "total": 189
+  },
+  {
+   "day": "2026-12-22",
+   "Murder": 8,
+   "Assault": 4,
+   "Cyber Crime": 4,
+   "Robbery": 3,
+   "Kidnapping": 1,
+   "Fraud": 1,
+   "Theft": 2,
    "Drug Offense": 1,
-   "total": 2
+   "total": 24
   }
  ],
  "by_origin": [
   [
    "news",
-   4149
+   4279
   ],
   [
    "news-translated",
-   1570
+   1637
   ],
   [
    "police",
-   314
+   332
   ]
  ]
 }
