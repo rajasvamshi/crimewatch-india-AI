@@ -1,48 +1,48 @@
 {
- "generated_at": "2026-12-22T06:29:21Z",
- "total": 6240,
- "last_24h": 184,
- "states_last_24h": 21,
+ "generated_at": "2026-12-22T17:18:12Z",
+ "total": 6383,
+ "last_24h": 200,
+ "states_last_24h": 23,
  "by_category": [
   [
    "Murder",
-   1731
+   1774
   ],
   [
    "Assault",
-   992
+   1021
   ],
   [
    "Fraud",
-   605
+   620
   ],
   [
    "Drug Offense",
-   586
+   593
   ],
   [
    "Sexual violence",
-   548
+   559
   ],
   [
    "Cyber Crime",
-   383
+   389
   ],
   [
    "Theft",
-   374
+   380
   ],
   [
    "Robbery",
-   332
+   344
   ],
   [
    "Kidnapping",
-   312
+   317
   ],
   [
    "Other crime",
-   90
+   94
   ],
   [
    "Snatching",
@@ -50,7 +50,7 @@
   ],
   [
    "Arms Act",
-   70
+   72
   ],
   [
    "Domestic Violence",
@@ -58,131 +58,139 @@
   ],
   [
    "Burglary",
-   51
+   52
   ],
   [
    "Arson",
-   13
+   14
   ],
   [
    "Gambling",
-   8
+   9
   ]
  ],
  "by_category_24h": [
   [
    "Murder",
-   39
+   58
   ],
   [
    "Assault",
-   37
-  ],
-  [
-   "Cyber Crime",
-   21
-  ],
-  [
-   "Drug Offense",
-   20
+   39
   ],
   [
    "Fraud",
-   16
-  ],
-  [
-   "Theft",
-   15
+   21
   ],
   [
    "Robbery",
-   14
+   19
   ],
   [
    "Sexual violence",
-   9
+   12
+  ],
+  [
+   "Cyber Crime",
+   12
+  ],
+  [
+   "Theft",
+   12
+  ],
+  [
+   "Drug Offense",
+   11
   ],
   [
    "Kidnapping",
-   5
+   7
   ],
   [
    "Other crime",
    4
   ],
   [
-   "Snatching",
-   3
+   "Arms Act",
+   2
   ],
   [
-   "Arms Act",
+   "Arson",
+   1
+  ],
+  [
+   "Gambling",
+   1
+  ],
+  [
+   "Burglary",
    1
   ]
  ],
  "by_state": [
   [
    "Delhi",
-   1092
+   1126
   ],
   [
    "Maharashtra",
-   880
+   911
   ],
   [
    "Uttar Pradesh",
-   648
+   655
   ],
   [
    "Madhya Pradesh",
-   448
+   454
   ],
   [
    "Karnataka",
-   334
+   337
   ],
   [
    "Haryana",
-   302
+   308
   ],
   [
    "Tamil Nadu",
-   263
+   269
   ],
   [
    "Gujarat",
-   254
-  ],
-  [
-   "Bihar",
-   218
+   257
   ],
   [
    "Telangana",
-   215
+   224
+  ],
+  [
+   "Bihar",
+   221
   ],
   [
    "Kerala",
-   206
+   208
   ],
   [
    "Punjab",
-   192
+   193
   ],
   [
    "Rajasthan",
-   180
+   185
   ],
   [
    "Assam",
-   173
+   180
   ],
   [
    "Odisha",
-   161
+   163
   ],
   [
    "West Bengal",
-   133
+   136
   ],
   [
    "Jharkhand",
@@ -190,27 +198,27 @@
   ],
   [
    "Chhattisgarh",
-   110
+   111
   ],
   [
    "Jammu And Kashmir",
-   86
+   92
   ],
   [
    "Andhra Pradesh",
-   59
+   61
   ],
   [
    "Uttarakhand",
-   49
+   52
   ],
   [
    "Goa",
-   38
+   39
   ],
   [
    "Himachal Pradesh",
-   20
+   22
   ],
   [
    "Manipur",
@@ -244,35 +252,35 @@
  "by_place": [
   [
    "Delhi",
-   513
+   526
   ],
   [
    "Mumbai, Maharashtra",
-   446
+   459
   ],
   [
    "New Delhi, Delhi",
-   223
+   228
   ],
   [
    "Hyderabad, Telangana",
-   180
-  ],
-  [
-   "Bengaluru, Karnataka",
-   148
+   184
   ],
   [
    "Pune, Maharashtra",
-   147
+   152
+  ],
+  [
+   "Bengaluru, Karnataka",
+   150
   ],
   [
    "Guwahati, Assam",
-   114
+   120
   ],
   [
    "Bhopal, Madhya Pradesh",
-   110
+   111
   ],
   [
    "Lucknow, Uttar Pradesh",
@@ -280,23 +288,23 @@
   ],
   [
    "Indore, Madhya Pradesh",
-   102
+   103
   ],
   [
    "Surat, Gujarat",
    78
   ],
   [
+   "Uttar Pradesh",
+   75
+  ],
+  [
    "Ludhiana, Punjab",
    74
   ],
   [
-   "Uttar Pradesh",
-   73
-  ],
-  [
    "Mohali, Madhya Pradesh",
-   68
+   70
   ],
   [
    "Patna, Bihar",
@@ -312,7 +320,7 @@
   ],
   [
    "Jaipur, Rajasthan",
-   59
+   60
   ],
   [
    "Kolkata, West Bengal",
@@ -324,22 +332,22 @@
   ],
   [
    "Chennai, Tamil Nadu",
-   55
+   56
   ],
   [
    "Tamil Nadu",
-   50
+   52
   ],
   [
    "Ahmedabad, Gujarat",
    50
   ],
   [
-   "Kerala",
-   45
+   "Bhubaneswar, Odisha",
+   47
   ],
   [
-   "Bhubaneswar, Odisha",
+   "Kerala",
    45
   ]
  ],
@@ -834,29 +842,35 @@
   },
   {
    "day": "2026-12-22",
-   "Murder": 8,
-   "Assault": 4,
-   "Cyber Crime": 4,
-   "Robbery": 3,
-   "Kidnapping": 1,
-   "Fraud": 1,
-   "Theft": 2,
-   "Drug Offense": 1,
-   "total": 24
+   "Sexual violence": 11,
+   "Drug Offense": 8,
+   "Robbery": 15,
+   "Murder": 51,
+   "Assault": 33,
+   "Fraud": 16,
+   "Cyber Crime": 10,
+   "Theft": 8,
+   "Arms Act": 2,
+   "Arson": 1,
+   "Kidnapping": 6,
+   "Other crime": 4,
+   "Gambling": 1,
+   "Burglary": 1,
+   "total": 167
   }
  ],
  "by_origin": [
   [
    "news",
-   4265
+   4359
   ],
   [
    "news-translated",
-   1643
+   1677
   ],
   [
    "police",
-   332
+   347
   ]
  ]
 }
