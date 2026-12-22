@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-22T06:29:21Z",
- "total": 6240,
- "last_24h": 184,
+ "generated_at": "2026-12-22T06:34:43Z",
+ "total": 6241,
+ "last_24h": 185,
  "states_last_24h": 21,
  "by_category": [
   [
    "Murder",
-   1731
+   1730
   ],
   [
    "Assault",
-   992
+   993
   ],
   [
    "Fraud",
@@ -34,7 +34,7 @@
   ],
   [
    "Robbery",
-   332
+   333
   ],
   [
    "Kidnapping",
@@ -71,12 +71,12 @@
  ],
  "by_category_24h": [
   [
-   "Murder",
-   39
+   "Assault",
+   38
   ],
   [
-   "Assault",
-   37
+   "Murder",
+   38
   ],
   [
    "Cyber Crime",
@@ -91,12 +91,12 @@
    16
   ],
   [
-   "Theft",
+   "Robbery",
    15
   ],
   [
-   "Robbery",
-   14
+   "Theft",
+   15
   ],
   [
    "Sexual violence",
@@ -138,7 +138,7 @@
   ],
   [
    "Karnataka",
-   334
+   335
   ],
   [
    "Haryana",
@@ -146,7 +146,7 @@
   ],
   [
    "Tamil Nadu",
-   263
+   264
   ],
   [
    "Gujarat",
@@ -178,7 +178,7 @@
   ],
   [
    "Odisha",
-   161
+   160
   ],
   [
    "West Bengal",
@@ -260,7 +260,7 @@
   ],
   [
    "Bengaluru, Karnataka",
-   148
+   149
   ],
   [
    "Pune, Maharashtra",
@@ -328,7 +328,7 @@
   ],
   [
    "Tamil Nadu",
-   50
+   51
   ],
   [
    "Ahmedabad, Gujarat",
@@ -834,21 +834,21 @@
   },
   {
    "day": "2026-12-22",
-   "Murder": 8,
-   "Assault": 4,
+   "Assault": 5,
+   "Murder": 7,
+   "Robbery": 4,
    "Cyber Crime": 4,
-   "Robbery": 3,
    "Kidnapping": 1,
    "Fraud": 1,
    "Theft": 2,
    "Drug Offense": 1,
-   "total": 24
+   "total": 25
   }
  ],
  "by_origin": [
   [
    "news",
-   4265
+   4266
   ],
   [
    "news-translated",
