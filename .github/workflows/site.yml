@@ -67,15 +67,25 @@ jobs:
           python -m src.crimewatch.site_data --out web/public/data \
             --previous "$SITE_URL/data/incidents.json" --hours "${{ inputs.hours || '48' }}"
       # The commit time is the proof that a forecast was made before its day began.
+      # A separate checkout of main keeps the refreshed web/public/data files out of the commit and of any merge.
       - name: Save predictions and results
         if: github.ref == 'refs/heads/main'
         run: |
-          git add data/predictions
-          if git diff --cached --quiet; then exit 0; fi
           git config user.name "crimewatch-data-bot"
           git config user.email "crimewatch-data-bot@users.noreply.github.com"
-          git commit -m "predictions: saved $(date -u +%FT%H:%MZ)"
-          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
+          save="$RUNNER_TEMP/save"
+          for i in 1 2 3; do
+            git fetch --depth=1 origin main
+            git worktree add --force --detach "$save" FETCH_HEAD
+            mkdir -p "$save/data/predictions"
+            cp -r data/predictions/. "$save/data/predictions/"
+            git -C "$save" add data/predictions
+            if git -C "$save" diff --cached --quiet; then exit 0; fi
+            git -C "$save" commit -m "predictions: saved $(date -u +%FT%H:%MZ)"
+            if git -C "$save" push origin HEAD:main; then exit 0; fi
+            git worktree remove --force "$save"
+            sleep 5
+          done
           exit 1
       - uses: actions/setup-node@v4
         with:
