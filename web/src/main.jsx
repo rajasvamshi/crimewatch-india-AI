@@ -1,5 +1,13 @@
 import { StrictMode, useEffect, useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
+import '@fontsource/ibm-plex-sans/400.css';
+import '@fontsource/ibm-plex-sans/500.css';
+import '@fontsource/ibm-plex-sans/600.css';
+import '@fontsource/ibm-plex-sans/700.css';
+import '@fontsource/ibm-plex-mono/400.css';
+import '@fontsource/ibm-plex-mono/600.css';
+import '@fontsource/noto-sans-devanagari/400.css';
+import '@fontsource/noto-sans-devanagari/600.css';
 import './styles.css';
 import { LangContext, makeLang } from './i18n.js';
 import { useJson, timeAgo } from './data.js';
@@ -9,10 +17,11 @@ import Trends from './pages/Trends.jsx';
 import About from './pages/About.jsx';
 import Intel from './pages/Intel.jsx';
 import Prevent from './pages/Prevent.jsx';
+import Command from './pages/Command.jsx';
 import Intro from './components/Intro.jsx';
 import { useSpotlight } from './motion.js';
 
-const ROUTES = ['home', 'map', 'intel', 'prevent', 'trends', 'about'];
+const ROUTES = ['home', 'command', 'map', 'intel', 'prevent', 'trends', 'about'];
 const parse = () => {
   const [r, q] = window.location.hash.replace(/^#\/?/, '').split('?q=');
   return { route: ROUTES.includes(r) ? r : 'home', q: q ? decodeURIComponent(q) : '' };
@@ -55,6 +64,7 @@ function App() {
       {route === 'home' && <main id="main"><Home go={go} /></main>}
       {route === 'map' && <main id="main"><LiveMap key={q} query={q} /></main>}
       {route === 'intel' && <Intel go={go} />}
+      {route === 'command' && <Command go={go} />}
       {route === 'prevent' && <Prevent go={go} />}
       {route === 'trends' && <Trends />}
       {route === 'about' && <About />}

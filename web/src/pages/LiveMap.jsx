@@ -1,11 +1,31 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ScatterplotLayer } from '@deck.gl/layers';
+import { ScatterplotLayer, GeoJsonLayer, TextLayer } from '@deck.gl/layers';
+import { CollisionFilterExtension } from '@deck.gl/extensions';
 import { HexagonLayer, HeatmapLayer } from '@deck.gl/aggregation-layers';
 import MapView, { INDIA_VIEW } from '../components/MapView.jsx';
 import { useJson, spread, timeAgo, fmtIST } from '../data.js';
 import { useLang, colorOf, rgb } from '../i18n.js';
 import { useClock } from '../motion.js';
 import { hotspots } from '../insights.js';
+import { normState } from '../command.js';
+
+// District, city and town layers. Drawn by deck.gl from our own files, so they show even when street tiles can't load.
+const GEO_S = {
+  en: { show: 'Show on map', borders: 'District borders', dnames: 'District names', towns: 'Cities and towns', district: 'District',
+    in_period: 'reports in this period', latest: 'Latest reports', zoom_in: 'Zoom to district', none: 'No reports from this district in this period.',
+    top: 'Most reported', geo_src: 'Districts: Local Government Directory (LGD). Cities: Natural Earth.' },
+  hi: { show: 'नक्शे पर दिखाएँ', borders: 'ज़िले की सीमाएँ', dnames: 'ज़िलों के नाम', towns: 'शहर और कस्बे', district: 'ज़िला',
+    in_period: 'रिपोर्ट, इस अवधि में', latest: 'ताज़ा रिपोर्ट', zoom_in: 'ज़िले पर ज़ूम करें', none: 'इस अवधि में इस ज़िले से कोई रिपोर्ट नहीं।',
+    top: 'सबसे ज़्यादा', geo_src: 'ज़िले: स्थानीय सरकार निर्देशिका (LGD)। शहर: Natural Earth।' },
+};
+const dKey = (name, state) => `${name}|${normState(state || '')}`;
+const collide = new CollisionFilterExtension();
+const LABEL = {
+  fontFamily: '"IBM Plex Sans", system-ui, sans-serif', fontWeight: 600, sizeUnits: 'pixels', billboard: true,
+  getTextAnchor: 'middle', getAlignmentBaseline: 'center', outlineWidth: 4, outlineColor: [7, 9, 13, 240],
+  fontSettings: { sdf: true, fontSize: 64, buffer: 10, cutoff: 0.22 }, characterSet: 'auto', extensions: [collide], collisionGroup: 'labels',
+  parameters: { depthTest: false, depthCompare: 'always' }, // labels sit on top of tilted points, never behind them
+};
 
 const PERIODS = { h24: 24, d7: 24 * 7, d30: 24 * 30 };
 const HOUR = 3600e3;
@@ -26,6 +46,14 @@ export default function LiveMap({ query }) {
   const [feedOpen, setFeedOpen] = useState(() => window.innerWidth > 900);
   const [panelOpen, setPanelOpen] = useState(() => window.innerWidth > 900);
   const [tour, setTour] = useState(-1);
+  const [zoom, setZoom] = useState(window.innerWidth < 700 ? 3.1 : INDIA_VIEW.zoom);
+  const [show, setShow] = useState({ borders: true, dnames: true, towns: true });
+  const [district, setDistrict] = useState(null); // dKey of the selected district
+  const [hoverD, setHoverD] = useState(null);
+  const [dgeo] = useJson('india_districts.geojson');
+  const [dlabels] = useJson('district_labels.json');
+  const [cities] = useJson('india_cities.json');
+  const G = GEO_S[lang === 'hi' ? 'hi' : 'en'];
   const searchRef = useRef(null);
   const clockT = useClock(mode === 'points');
 
@@ -51,7 +79,7 @@ export default function LiveMap({ query }) {
     if (ts < start || ts > end) return false;
     if (cats && !cats.has(i.category)) return false;
     if (!origins[i.origin === 'police' ? 'police' : 'news']) return false;
-    if (needle && !`${i.place} ${i.state || ''}`.toLowerCase().includes(needle)) return false;
+    if (needle && !`${i.place} ${i.state || ''} ${i.district || ''}`.toLowerCase().includes(needle)) return false;
     return true;
   }), [inPeriod, start, end, cats, origins, needle]);
 
@@ -79,6 +107,36 @@ export default function LiveMap({ query }) {
     return out;
   }, [inPeriod, now, span]);
   const maxBin = Math.max(1, ...bins);
+
+  // reports per district, and per city or town, for what is on screen now
+  const dCounts = useMemo(() => {
+    const m = new Map();
+    visible.forEach((i) => { if (i.district) { const k = dKey(i.district, i.district_state || i.state); m.set(k, (m.get(k) || 0) + 1); } });
+    return m;
+  }, [visible]);
+  const maxD = Math.max(1, ...dCounts.values());
+  const towns = useMemo(() => {
+    const m = new Map();
+    visible.forEach((i) => {
+      if (i.precision === 'state') return;
+      const name = i.place.split(',')[0].trim();
+      if (/\b(cell|branch|unit|squad|district)\b/i.test(name)) return;
+      const r = m.get(name) || { name, lon: i.lon, lat: i.lat, n: 0 };
+      r.n += 1; m.set(name, r);
+    });
+    return [...m.values()];
+  }, [visible]);
+  const pickDistrict = (f) => {
+    const k = dKey(f.properties.name, f.properties.state);
+    setSelected(null); setTour(-1); setDistrict(k);
+    const g = f.geometry; const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+    let x0 = 180, y0 = 90, x1 = -180, y1 = -90;
+    polys.forEach((p) => p[0].forEach(([x, y]) => { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }));
+    const z = Math.max(6, Math.min(10.5, Math.log2(360 / Math.max(x1 - x0, (y1 - y0) * 1.2)) - 0.4));
+    setFlyTo({ center: [(x0 + x1) / 2, (y0 + y1) / 2], zoom: z, pitch: 35, bearing: 0, duration: 1800 });
+  };
+  const dFeature = useMemo(() => (district && dgeo ? dgeo.features.find((f) => dKey(f.properties.name, f.properties.state) === district) : null), [district, dgeo]);
+  const dReports = useMemo(() => (dFeature ? visible.filter((i) => i.district && dKey(i.district, i.district_state || i.state) === district).sort((a, b) => b.ts.localeCompare(a.ts)) : []), [dFeature, visible, district]);
 
   const open = (d, zoom) => {
     setSelected(d);
@@ -114,7 +172,64 @@ export default function LiveMap({ query }) {
     return () => window.removeEventListener('keydown', on);
   }, []);
 
-  const layers = useMemo(() => {
+  const geoLayers = useMemo(() => {
+    const out = [];
+    if (dgeo && show.borders) {
+      out.push(new GeoJsonLayer({
+        id: 'districts', data: dgeo, pickable: true, stroked: true, filled: true, lineWidthUnits: 'pixels',
+        getFillColor: (f) => {
+          if (mode !== 'points') return [0, 0, 0, 0];
+          const n = dCounts.get(dKey(f.properties.name, f.properties.state)) || 0;
+          return n ? [227, 162, 59, Math.round(18 + 120 * Math.sqrt(n / maxD))] : [0, 0, 0, 0];
+        },
+        getLineColor: (f) => (dKey(f.properties.name, f.properties.state) === district ? [255, 255, 255, 235] : [150, 160, 176, zoom > 6 ? 120 : 70]),
+        getLineWidth: (f) => (dKey(f.properties.name, f.properties.state) === district ? 2.5 : 0.6),
+        autoHighlight: true, highlightColor: [255, 255, 255, 36],
+        onHover: ({ object, x, y }) => setHoverD(object ? { p: object.properties, x, y } : null),
+        onClick: ({ object }) => object && pickDistrict(object),
+        updateTriggers: { getFillColor: [dCounts, maxD, mode], getLineColor: [district, zoom > 6], getLineWidth: district },
+      }));
+    }
+    return out;
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [dgeo, show.borders, dCounts, maxD, mode, district, zoom > 6]);
+
+  const labelLayers = useMemo(() => {
+    const out = [];
+    // One label per name: a city with reports shows its count; a district named after its main town is not repeated.
+    const byName = new Map(towns.map((t) => [t.name.toLowerCase(), t]));
+    const cityList = show.towns && cities ? cities.places.filter((p) => zoom >= 5.2 || p.capital || p.pop > 2e6) : [];
+    const cityNames = new Set(cityList.map((p) => p.name.toLowerCase()));
+    if (cityList.length) {
+      out.push(new TextLayer({
+        ...LABEL, id: 'cities', data: cityList, getPosition: (d) => [d.lon, d.lat],
+        getText: (d) => { const r = zoom >= 6.2 && byName.get(d.name.toLowerCase()); return r ? `${d.name} · ${r.n}` : d.name; },
+        getSize: (d) => (d.pop > 4e6 ? 14 : d.pop > 1e6 || d.capital ? 13 : 12), getColor: [236, 239, 243, 255],
+        getCollisionPriority: (d) => 600 + Math.min(390, Math.round(Math.log10(Math.max(10, d.pop)) * 50)),
+        updateTriggers: { getText: [towns, zoom >= 6.2] },
+      }));
+    }
+    const townList = show.towns && zoom >= 6.2 ? towns.filter((t) => !cityNames.has(t.name.toLowerCase())) : [];
+    if (townList.length) {
+      out.push(new TextLayer({
+        ...LABEL, id: 'towns', data: townList, getPosition: (d) => [d.lon, d.lat], getText: (d) => `${d.name} · ${d.n}`,
+        getSize: 11.5, getColor: [235, 178, 84, 255],
+        getCollisionPriority: (d) => 300 + Math.min(290, d.n),
+      }));
+    }
+    if (show.dnames && dlabels && zoom >= 5.4) {
+      const shown = new Set([...cityNames, ...townList.map((t) => t.name.toLowerCase())]);
+      out.push(new TextLayer({
+        ...LABEL, id: 'dnames', data: dlabels.filter((d) => !shown.has(d.name.toLowerCase())), getPosition: (d) => [d.lon, d.lat],
+        getText: (d) => d.name.toUpperCase(), getSize: zoom >= 7 ? 10.5 : 9.5, getColor: [150, 162, 178, 230], fontWeight: 500,
+        getCollisionPriority: (d) => Math.min(290, Math.round(d.area * 20)),
+        updateTriggers: { getSize: zoom >= 7 },
+      }));
+    }
+    return out;
+  }, [cities, towns, dlabels, show.towns, show.dnames, zoom]);
+
+  const dataLayers = useMemo(() => {
     const pick = ({ object }) => { if (!object) return; setTour(-1); if (object.points) { const p = object.points[0]?.source || object.points[0]; if (p) open(p, 11); } else open(object); };
     const onHover = ({ object, x, y }) => setHover(object ? { object, x, y } : null);
     if (mode === 'columns') {
@@ -149,6 +264,7 @@ export default function LiveMap({ query }) {
     ];
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [mode, visible, selected, now, clockT]);
+  const layers = useMemo(() => [...geoLayers, ...dataLayers, ...labelLayers], [geoLayers, dataLayers, labelLayers]);
 
   const toggleCat = (c) => setCats((s) => {
     const next = new Set(s || counts.map(([k]) => k));
@@ -162,7 +278,7 @@ export default function LiveMap({ query }) {
 
   return (
     <div className="map-page">
-      <MapView layers={layers} view={window.innerWidth < 700 ? { ...INDIA_VIEW, zoom: 3.1 } : INDIA_VIEW} flyTo={flyTo} />
+      <MapView layers={layers} view={window.innerWidth < 700 ? { ...INDIA_VIEW, zoom: 3.1 } : INDIA_VIEW} flyTo={flyTo} onMove={(m) => setZoom(m.getZoom())} />
 
       <button className="float panel-toggle" onClick={() => setPanelOpen((x) => !x)} aria-expanded={panelOpen} aria-controls="map-controls">
         {panelOpen ? '✕' : '☰'} <span>{t('layers')}</span></button>
@@ -179,6 +295,10 @@ export default function LiveMap({ query }) {
         <div className="group"><h4>{t('layers')}</h4>
           <div className="seg">{['points', 'columns', 'heat'].map((m) => (
             <button key={m} aria-pressed={mode === m} onClick={() => setMode(m)}>{t(m)}</button>))}</div>
+        </div>
+        <div className="group"><h4>{G.show}</h4>
+          <div className="chips">{['borders', 'dnames', 'towns'].map((k) => (
+            <button key={k} className="chip" aria-pressed={show[k]} onClick={() => setShow((s) => ({ ...s, [k]: !s[k] }))}>{G[k]}</button>))}</div>
         </div>
         <div className="group"><h4>{t('period')}</h4>
           <div className="seg">{Object.keys(PERIODS).map((p) => (
@@ -202,6 +322,7 @@ export default function LiveMap({ query }) {
           <button className="btn small ghost" aria-pressed={feedOpen} onClick={() => setFeedOpen((x) => !x)}>{t('feed')}</button>
         </div>
         <p className="keys mono" aria-hidden="true">{t('keys')}: 1 2 3 · / · T · F · Esc</p>
+        <p className="note">{G.geo_src}</p>
         <p className="note">{t('map_note')} {data && <>· {t('updated')} {timeAgo(data.generated_at, lang)}</>}</p>
       </aside>
 
@@ -213,7 +334,35 @@ export default function LiveMap({ query }) {
               <div>{hover.object.title || t('no_title')}</div><small>{hover.object.place} · {timeAgo(hover.object.ts, lang)}</small></>}
         </div>)}
 
-      {!selected && feedOpen && feed.length > 0 && (
+      {!hover && hoverD && !selected && (
+        <div className="tip" style={{ left: hoverD.x + 14, top: hoverD.y + 14 }} role="tooltip">
+          <span className="tag">{G.district}</span>
+          <div><b>{hoverD.p.name}</b> · {hoverD.p.state}</div>
+          <small>{num(dCounts.get(dKey(hoverD.p.name, hoverD.p.state)) || 0)} {G.in_period}</small>
+        </div>)}
+
+      {!selected && dFeature && (
+        <aside className="float sheet district-sheet" aria-label={G.district}>
+          <button className="close" onClick={() => setDistrict(null)} aria-label="Close">✕</button>
+          <div className="cat">{G.district} · {dFeature.properties.state}</div>
+          <h3>{dFeature.properties.name}</h3>
+          <div className="d-big"><b className="mono">{num(dReports.length)}</b><span>{G.in_period}</span></div>
+          {dReports.length > 0 ? (<>
+            <h4 className="group" style={{ margin: '10px 0 6px' }}>{G.top}</h4>
+            <div className="chips">{Object.entries(dReports.reduce((a, i) => ({ ...a, [i.category]: (a[i.category] || 0) + 1 }), {}))
+              .sort((a, b) => b[1] - a[1]).slice(0, 5).map(([k, n]) => (
+                <span key={k} className="chip" aria-pressed="true"><i style={{ background: rgb(k) }} />{cat(k)} <span className="c">{n}</span></span>))}</div>
+            <div className="list"><h4 className="group" style={{ margin: '10px 0 4px' }}>{G.latest}</h4>
+              {dReports.slice(0, 8).map((i) => (
+                <button key={i.id} className="item" onClick={() => open(i)}>
+                  <span style={{ color: rgb(i.category) }}>●</span> {i.title || cat(i.category)}
+                  <small>{i.place.split(',')[0]} · {cat(i.category)} · {timeAgo(i.ts, lang)}</small>
+                </button>))}
+            </div>
+          </>) : <p className="note">{G.none}</p>}
+        </aside>)}
+
+      {!selected && !dFeature && feedOpen && feed.length > 0 && (
         <aside className="float feed" aria-label={t('feed')}>
           <div className="feed-h"><span className="pulse" />{t('feed')} <small>{num(visible.length)}</small>
             <button className="close" onClick={() => setFeedOpen(false)} aria-label="Close">✕</button></div>

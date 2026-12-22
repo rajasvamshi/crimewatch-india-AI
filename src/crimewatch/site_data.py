@@ -20,7 +20,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import gdelt_feed, ncrb_official, prevent
+from . import districts, gdelt_feed, ncrb_official, prevent
 from .delhi_police import NOT_CRIME, PoliteFetcher, classify, crawl
 
 # Approximate centre of each Delhi Police district / unit headquarters (lat, lon).
@@ -105,6 +105,8 @@ def summarise(incidents: list[dict], now: datetime) -> dict:
         "by_category_24h": Counter(i["category"] for i in last24).most_common(),
         "by_state": Counter(i["state"] for i in incidents if i["state"]).most_common(40),
         "by_place": Counter(i["place"] for i in incidents).most_common(25),
+        "by_district": Counter(f'{i["district"]}, {i["district_state"]}' for i in incidents
+                               if i.get("district")).most_common(60),
         "by_day": [{"day": d, **c, "total": sum(c.values())} for d, c in sorted(by_day.items())],
         "by_origin": Counter(i["origin"] for i in incidents).most_common(),
     }
@@ -145,6 +147,8 @@ def main(argv: list[str] | None = None) -> int:
         merged[i["id"]] = i
     cutoff = (now - timedelta(days=a.keep_days)).isoformat()[:19]
     incidents = sorted((i for i in merged.values() if i["ts"] >= cutoff), key=lambda i: i["ts"], reverse=True)
+
+    districts.tag(incidents)
 
     a.out.mkdir(parents=True, exist_ok=True)
     meta = {

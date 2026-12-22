@@ -65,7 +65,7 @@ export const STRINGS = {
     m_att: 'Reports per crore people (30 days) against NCRB cognizable crimes per lakh. Pearson r on raw values, Spearman ρ on ranks.',
     m_class_t: 'Classification', m_class: 'Headline keywords in English and Hindi decide the crime type. Court follow-ups, politics, accidents and business news are filtered out. It is automatic and can be wrong.',
     feed: 'Live feed', tour: 'Tour hotspots', tour_stop: 'Stop tour', keys: 'Keys',
-    nav_prevent: 'Prevent',
+    nav_prevent: 'Prevent', nav_command: 'Command',
     pv_eyebrow: 'Prevent · experimental', pv_title: 'Stop it before it happens.',
     pv_sub: 'Scam waves to watch for, places where reports are likely to rise this week, and what residents and police can do about it. It predicts places and scam types, never people.',
     pv_help_t: 'Help, right now',
@@ -158,7 +158,7 @@ export const STRINGS = {
     m_att: 'प्रति करोड़ लोगों पर रिपोर्टें बनाम NCRB प्रति लाख अपराध। Pearson r और Spearman ρ।',
     m_class_t: 'वर्गीकरण', m_class: 'अंग्रेज़ी और हिंदी शीर्षक के शब्द अपराध का प्रकार तय करते हैं। अदालती, राजनीतिक, दुर्घटना और व्यावसायिक समाचार हटाए जाते हैं। यह स्वचालित है और गलत हो सकता है।',
     feed: 'लाइव फ़ीड', tour: 'हॉटस्पॉट टूर', tour_stop: 'टूर रोकें', keys: 'कुंजियाँ',
-    nav_prevent: 'रोकथाम',
+    nav_prevent: 'रोकथाम', nav_command: 'कमांड',
     pv_eyebrow: 'रोकथाम · प्रायोगिक', pv_title: 'होने से पहले रोकें।',
     pv_sub: 'किन ठगी की लहरों से सावधान रहें, इस हफ़्ते कहाँ रिपोर्टें बढ़ सकती हैं, और निवासी व पुलिस क्या कर सकते हैं। यह जगहों और ठगी के प्रकारों का अनुमान लगाता है, लोगों का कभी नहीं।',
     pv_help_t: 'तुरंत मदद',
@@ -198,10 +198,10 @@ export const CATEGORY_HI = {
 
 // colour per category: violent = warm, property = amber, cyber/fraud = blue/violet, drugs = green
 export const CATEGORY_COLOR = {
-  Murder: [255, 59, 48], 'Sexual violence': [255, 45, 120], Assault: [255, 107, 61], Kidnapping: [255, 149, 0],
-  Robbery: [255, 176, 32], Snatching: [255, 204, 0], Theft: [232, 214, 120], Burglary: [214, 190, 140],
-  Fraud: [94, 92, 230], 'Cyber Crime': [77, 163, 255], 'Drug Offense': [47, 214, 160], 'Domestic Violence': [191, 90, 242],
-  'Arms Act': [255, 120, 120], Arson: [255, 85, 0], Gambling: [160, 160, 170], 'Other crime': [150, 160, 175],
+  Murder: [224, 82, 82], 'Sexual violence': [210, 100, 150], Assault: [228, 128, 78], Kidnapping: [222, 160, 64], Robbery: [212, 184, 84],
+  Snatching: [190, 180, 112], Theft: [172, 166, 140], Burglary: [150, 142, 122], Fraud: [132, 140, 220], 'Cyber Crime': [98, 160, 220],
+  'Drug Offense': [82, 180, 150], 'Domestic Violence': [170, 122, 210], 'Arms Act': [200, 112, 112], Arson: [228, 112, 64],
+  Gambling: [140, 145, 155], 'Other crime': [130, 136, 146],
 };
 export const colorOf = (c) => CATEGORY_COLOR[c] || [150, 160, 175];
 export const rgb = (c, a = 1) => `rgba(${colorOf(c).join(',')},${a})`;
