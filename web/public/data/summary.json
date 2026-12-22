@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T06:20:22Z",
- "total": 6241,
- "last_24h": 185,
+ "generated_at": "2026-12-22T06:29:21Z",
+ "total": 6240,
+ "last_24h": 184,
  "states_last_24h": 21,
  "by_category": [
   [
@@ -34,7 +34,7 @@
   ],
   [
    "Robbery",
-   333
+   332
   ],
   [
    "Kidnapping",
@@ -91,12 +91,12 @@
    16
   ],
   [
-   "Robbery",
+   "Theft",
    15
   ],
   [
-   "Theft",
-   15
+   "Robbery",
+   14
   ],
   [
    "Sexual violence",
@@ -146,7 +146,7 @@
   ],
   [
    "Tamil Nadu",
-   264
+   263
   ],
   [
    "Gujarat",
@@ -328,7 +328,7 @@
   ],
   [
    "Tamil Nadu",
-   51
+   50
   ],
   [
    "Ahmedabad, Gujarat",
@@ -836,13 +836,13 @@
    "day": "2026-12-22",
    "Murder": 8,
    "Assault": 4,
-   "Robbery": 4,
    "Cyber Crime": 4,
+   "Robbery": 3,
    "Kidnapping": 1,
    "Fraud": 1,
    "Theft": 2,
    "Drug Offense": 1,
-   "total": 25
+   "total": 24
   }
  ],
  "by_origin": [
@@ -852,7 +852,7 @@
   ],
   [
    "news-translated",
-   1644
+   1643
   ],
   [
    "police",
