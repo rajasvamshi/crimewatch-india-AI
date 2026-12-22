@@ -6,7 +6,7 @@ name: Website (hourly data refresh + deploy)
 on:
   schedule:
     # GitHub starts scheduled runs late and drops many of them (one slot an hour gave a run every 4-7 h).
-    # Four slots an hour make an hourly run likely; the "fresh" job skips the ones that are not needed.
+    # hourly.yml starts the hourly refresh; these slots are a backup, and "fresh" skips those not needed.
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:

@@ -1,0 +1,43 @@
+name: Hourly timer
+
+# GitHub drops most scheduled runs of this repository (one refresh in 8 hours on 22 December 2026, even with
+# four slots an hour). This timer does not depend on the schedule: each run waits, starts the website refresh,
+# then starts the next timer. The waiting is done by the wait timer of the "hourly-timer" environment, which
+# uses no runner. One-time setup: Settings > Environments > hourly-timer > Wait timer: 55 minutes.
+# The schedule below only restarts the chain if it ever breaks. To stop it, disable this workflow in Actions.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "11,41 * * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/hourly.yml"]
+
+permissions:
+  actions: write
+
+# One timer at a time; at most one more waits its turn, so a restart can never create a second chain.
+concurrency:
+  group: hourly-timer
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    environment: hourly-timer
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Refresh the site, then start the next timer
+        run: |
+          started=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at)
+          waited=$(( ( $(date +%s) - $(date -d "$started" +%s) ) / 60 ))
+          echo "Waited $waited minutes"
+          # Without the wait timer this workflow would restart itself nonstop, so stop here instead.
+          if [ "$waited" -lt 20 ]; then
+            echo "::warning::No wait timer on the hourly-timer environment (Settings > Environments). Stopping."
+            exit 0
+          fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/site.yml/dispatches" -f ref=main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/hourly.yml/dispatches" -f ref=main
