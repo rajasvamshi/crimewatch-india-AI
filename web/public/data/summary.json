@@ -1,60 +1,60 @@
 {
- "generated_at": "2026-12-22T17:18:12Z",
- "total": 6383,
- "last_24h": 200,
- "states_last_24h": 23,
+ "generated_at": "2026-12-23T14:04:10Z",
+ "total": 6585,
+ "last_24h": 244,
+ "states_last_24h": 24,
  "by_category": [
   [
    "Murder",
-   1774
+   1833
   ],
   [
    "Assault",
-   1021
+   1054
   ],
   [
    "Fraud",
-   620
+   645
   ],
   [
    "Drug Offense",
-   593
+   603
   ],
   [
    "Sexual violence",
-   559
+   571
   ],
   [
    "Cyber Crime",
-   389
+   405
   ],
   [
    "Theft",
-   380
+   392
   ],
   [
    "Robbery",
-   344
+   355
   ],
   [
    "Kidnapping",
-   317
+   326
   ],
   [
    "Other crime",
-   94
+   97
   ],
   [
    "Snatching",
-   82
+   87
   ],
   [
    "Arms Act",
-   72
+   74
   ],
   [
    "Domestic Violence",
-   63
+   64
   ],
   [
    "Burglary",
@@ -62,7 +62,7 @@
   ],
   [
    "Arson",
-   14
+   18
   ],
   [
    "Gambling",
@@ -72,149 +72,149 @@
  "by_category_24h": [
   [
    "Murder",
-   58
+   76
   ],
   [
    "Assault",
-   39
+   36
   ],
   [
    "Fraud",
-   21
-  ],
-  [
-   "Robbery",
-   19
-  ],
-  [
-   "Sexual violence",
-   12
+   32
   ],
   [
    "Cyber Crime",
-   12
+   18
   ],
   [
-   "Theft",
-   12
+   "Sexual violence",
+   16
+  ],
+  [
+   "Robbery",
+   14
   ],
   [
    "Drug Offense",
-   11
+   13
+  ],
+  [
+   "Theft",
+   13
   ],
   [
    "Kidnapping",
-   7
+   9
   ],
   [
-   "Other crime",
-   4
-  ],
-  [
-   "Arms Act",
-   2
+   "Snatching",
+   5
   ],
   [
    "Arson",
-   1
+   5
   ],
   [
-   "Gambling",
-   1
+   "Arms Act",
+   3
   ],
   [
-   "Burglary",
+   "Other crime",
+   3
+  ],
+  [
+   "Domestic Violence",
    1
   ]
  ],
  "by_state": [
   [
    "Delhi",
-   1126
+   1162
   ],
   [
    "Maharashtra",
-   911
+   950
   ],
   [
    "Uttar Pradesh",
-   655
+   678
   ],
   [
    "Madhya Pradesh",
-   454
+   477
   ],
   [
    "Karnataka",
-   337
+   338
   ],
   [
    "Haryana",
-   308
+   324
   ],
   [
    "Tamil Nadu",
-   269
+   272
   ],
   [
    "Gujarat",
-   257
-  ],
-  [
-   "Telangana",
-   224
+   260
   ],
   [
    "Bihar",
-   221
+   235
+  ],
+  [
+   "Telangana",
+   228
   ],
   [
    "Kerala",
-   208
+   214
   ],
   [
    "Punjab",
-   193
+   197
   ],
   [
    "Rajasthan",
-   185
+   191
   ],
   [
    "Assam",
-   180
+   184
   ],
   [
    "Odisha",
-   163
+   166
   ],
   [
    "West Bengal",
-   136
+   142
   ],
   [
    "Jharkhand",
-   116
+   118
   ],
   [
    "Chhattisgarh",
-   111
+   114
   ],
   [
    "Jammu And Kashmir",
-   92
+   94
   ],
   [
    "Andhra Pradesh",
-   61
+   62
   ],
   [
    "Uttarakhand",
-   52
+   53
   ],
   [
    "Goa",
-   39
+   40
   ],
   [
    "Himachal Pradesh",
@@ -247,28 +247,32 @@
   [
    "Meghalaya",
    3
+  ],
+  [
+   "Chandigarh",
+   1
   ]
  ],
  "by_place": [
   [
    "Delhi",
-   526
+   540
   ],
   [
    "Mumbai, Maharashtra",
-   459
+   478
   ],
   [
    "New Delhi, Delhi",
-   228
+   234
   ],
   [
    "Hyderabad, Telangana",
-   184
+   186
   ],
   [
    "Pune, Maharashtra",
-   152
+   168
   ],
   [
    "Bengaluru, Karnataka",
@@ -276,59 +280,59 @@
   ],
   [
    "Guwahati, Assam",
-   120
+   122
   ],
   [
    "Bhopal, Madhya Pradesh",
-   111
+   116
   ],
   [
    "Lucknow, Uttar Pradesh",
-   108
+   113
   ],
   [
    "Indore, Madhya Pradesh",
-   103
+   109
+  ],
+  [
+   "Uttar Pradesh",
+   78
   ],
   [
    "Surat, Gujarat",
    78
   ],
   [
-   "Uttar Pradesh",
+   "Ludhiana, Punjab",
    75
   ],
   [
-   "Ludhiana, Punjab",
-   74
-  ],
-  [
    "Mohali, Madhya Pradesh",
-   70
+   73
   ],
   [
    "Patna, Bihar",
-   67
+   70
   ],
   [
    "Madhya Pradesh",
-   64
+   67
   ],
   [
    "Haryana",
-   61
+   64
   ],
   [
    "Jaipur, Rajasthan",
-   60
+   62
   ],
   [
    "Kolkata, West Bengal",
-   58
+   61
   ],
   [
    "Ghaziabad, Uttar Pradesh",
-   57
+   58
   ],
   [
    "Chennai, Tamil Nadu",
@@ -339,16 +343,16 @@
    52
   ],
   [
-   "Ahmedabad, Gujarat",
+   "Kerala",
    50
   ],
   [
    "Bhubaneswar, Odisha",
-   47
+   50
   ],
   [
-   "Kerala",
-   45
+   "Ahmedabad, Gujarat",
+   50
   ]
  ],
  "by_day": [
@@ -842,35 +846,54 @@
   },
   {
    "day": "2026-12-22",
-   "Sexual violence": 11,
-   "Drug Offense": 8,
-   "Robbery": 15,
-   "Murder": 51,
-   "Assault": 33,
-   "Fraud": 16,
-   "Cyber Crime": 10,
+   "Assault": 41,
+   "Drug Offense": 13,
+   "Kidnapping": 8,
+   "Robbery": 18,
+   "Cyber Crime": 18,
+   "Sexual violence": 14,
+   "Fraud": 24,
+   "Arson": 2,
+   "Murder": 55,
+   "Snatching": 1,
    "Theft": 8,
    "Arms Act": 2,
-   "Arson": 1,
-   "Kidnapping": 6,
    "Other crime": 4,
    "Gambling": 1,
    "Burglary": 1,
-   "total": 167
+   "total": 210
+  },
+  {
+   "day": "2026-12-23",
+   "Murder": 55,
+   "Kidnapping": 7,
+   "Cyber Crime": 8,
+   "Fraud": 17,
+   "Assault": 25,
+   "Drug Offense": 5,
+   "Sexual violence": 9,
+   "Theft": 12,
+   "Arms Act": 2,
+   "Other crime": 3,
+   "Snatching": 4,
+   "Robbery": 8,
+   "Arson": 3,
+   "Domestic Violence": 1,
+   "total": 159
   }
  ],
  "by_origin": [
   [
    "news",
-   4359
+   4484
   ],
   [
    "news-translated",
-   1677
+   1738
   ],
   [
    "police",
-   347
+   363
   ]
  ]
 }
