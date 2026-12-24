@@ -9,7 +9,6 @@ t,place,state,category,lat,lon
 20782.5104,"Varanasi, Uttar Pradesh",Uttar Pradesh,Theft,25.3333,83.0
 20782.5208,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20782.5208,Delhi,Delhi,Assault,28.6139,77.209
-20782.5312,"Khoda, Rajasthan",Rajasthan,Murder,29.2167,74.2833
 20782.5312,Chhattisgarh,Chhattisgarh,Drug Offense,21.5,81.75
 20782.5521,"Colva, Goa",Goa,Assault,15.2667,73.9167
 20782.5521,Delhi,Delhi,Sexual violence,28.6139,77.209
@@ -29,7 +28,6 @@ t,place,state,category,lat,lon
 20782.5938,"Guwahati, Assam",Assam,Theft,26.1833,91.7333
 20782.5938,"Surat, Gujarat",Gujarat,Kidnapping,20.9667,72.9
 20782.5938,"Guwahati, Assam",Assam,Drug Offense,26.1833,91.7333
-20782.5938,"Gangapur, Rajasthan",Rajasthan,Murder,26.4833,76.7167
 20782.5938,"Mangaldai, Assam",Assam,Theft,26.4333,92.0333
 20782.5938,"Silchar, Assam",Assam,Sexual violence,24.8167,92.8
 20782.6042,Delhi,Delhi,Sexual violence,28.6139,77.209
@@ -53,7 +51,6 @@ t,place,state,category,lat,lon
 20782.6562,"Siliguri, West Bengal",West Bengal,Robbery,26.7161,88.4236
 20782.6562,"Meerut, Uttar Pradesh",Uttar Pradesh,Sexual violence,28.9833,77.7
 20782.6562,"Hazaribag, Jharkhand",Jharkhand,Murder,23.9833,85.35
-20782.6562,Delhi,Delhi,Drug Offense,28.6139,77.209
 20782.6562,"Dibrugarh, Assam",Assam,Murder,27.4817,94.9028
 20782.6562,"Thrissur, Kerala",Kerala,Murder,10.5167,76.2167
 20782.6667,"Chennai, Tamil Nadu",Tamil Nadu,Kidnapping,13.0833,80.2833
@@ -113,7 +110,6 @@ t,place,state,category,lat,lon
 20782.8438,"Palakkad, Kerala",Kerala,Arms Act,10.7725,76.6514
 20782.8438,"Alandurai, Tamil Nadu",Tamil Nadu,Murder,10.9333,76.8
 20782.8438,"Chiplun, Maharashtra",Maharashtra,Assault,17.5333,73.5167
-20782.8542,"Lucknow, Uttar Pradesh",Uttar Pradesh,Murder,26.85,80.9167
 20782.8542,"Lucknow, Uttar Pradesh",Uttar Pradesh,Cyber Crime,26.85,80.9167
 20782.8646,"Dombivli, Maharashtra",Maharashtra,Fraud,19.2167,73.0833
 20782.8646,"Mumbai, Maharashtra",Maharashtra,Fraud,18.975,72.8258
@@ -148,10 +144,9 @@ t,place,state,category,lat,lon
 20782.9896,Delhi,Delhi,Assault,28.6139,77.209
 20782.9896,Delhi,Delhi,Sexual violence,28.6139,77.209
 20782.9896,"Thrissur, Kerala",Kerala,Murder,10.5167,76.2167
-20782.9896,"Kasaragod, Kerala",Kerala,Kidnapping,12.5,75.0
-20783.0104,"Amritsar, Punjab",Punjab,Kidnapping,31.6331,74.8656
+20782.9896,"Kasaragod, Kerala",Kerala,Drug Offense,12.5,75.0
+20783.0104,"Amritsar, Punjab",Punjab,Drug Offense,31.6331,74.8656
 20783.0104,"Patna, Bihar",Bihar,Cyber Crime,25.6,85.1167
-20783.0104,Haryana,Haryana,Theft,29.6161,76.9806
 20783.0104,"Hisar, Haryana",Haryana,Cyber Crime,29.1667,75.7167
 20783.0104,"Shiv, Rajasthan",Rajasthan,Murder,26.1833,71.25
 20783.0312,"Indore, Madhya Pradesh",Madhya Pradesh,Murder,22.7167,75.8333
@@ -199,7 +194,6 @@ t,place,state,category,lat,lon
 20783.4271,"Kangpokpi, Manipur",Manipur,Drug Offense,25.1333,93.9667
 20783.4375,Delhi,Delhi,Assault,28.6139,77.209
 20783.4479,Delhi,Delhi,Burglary,28.6139,77.209
-20783.4479,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Murder,28.6667,77.4333
 20783.4688,"Rajkot, Gujarat",Gujarat,Robbery,22.3,70.7833
 20783.4688,Delhi,Delhi,Murder,28.6139,77.209
 20783.4688,"Rajkot, Gujarat",Gujarat,Murder,22.3,70.7833
@@ -229,7 +223,6 @@ t,place,state,category,lat,lon
 20783.5521,"Junagadh, Gujarat",Gujarat,Kidnapping,21.5167,70.4667
 20783.5521,"Rampur, Uttar Pradesh",Uttar Pradesh,Sexual violence,28.8167,79.0333
 20783.5521,"Mumbai, Maharashtra",Maharashtra,Robbery,18.975,72.8258
-20783.5729,"Lucknow, Uttar Pradesh",Uttar Pradesh,Murder,26.85,80.9167
 20783.5833,Delhi,Delhi,Assault,28.6139,77.209
 20783.5833,Bihar,Bihar,Murder,25.1833,85.5167
 20783.5833,"Bengaluru, Karnataka",Karnataka,Assault,12.9833,77.5833
@@ -264,11 +257,9 @@ t,place,state,category,lat,lon
 20783.6771,"Shantiniketan, West Bengal",West Bengal,Cyber Crime,23.6833,87.6833
 20783.6875,"Bhopal, Madhya Pradesh",Madhya Pradesh,Fraud,23.2667,77.4
 20783.6875,"Gurugram, Haryana",Haryana,Drug Offense,28.4667,77.0333
-20783.6979,Delhi,Delhi,Murder,28.6139,77.209
 20783.6979,"Banswara, Rajasthan",Rajasthan,Drug Offense,23.55,74.45
 20783.7083,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20783.7292,"Raipur, Chhattisgarh",Chhattisgarh,Murder,21.2333,81.6333
-20783.7292,"Faridabad, Haryana",Haryana,Drug Offense,28.4333,77.3167
 20783.7292,Delhi,Delhi,Theft,28.6139,77.209
 20783.7292,Delhi,Delhi,Robbery,28.6139,77.209
 20783.7292,Delhi,Delhi,Murder,28.6139,77.209
@@ -285,11 +276,11 @@ t,place,state,category,lat,lon
 20783.7500,"Thiruvananthapuram, Kerala",Kerala,Assault,8.5069,76.9569
 20783.7604,"Yercaud, Tamil Nadu",Tamil Nadu,Murder,11.7667,78.2333
 20783.7604,"Hajo, Assam",Assam,Fraud,26.25,91.5333
+20783.7604,Delhi,Delhi,Murder,28.6139,77.209
 20783.7604,"Guwahati, Assam",Assam,Murder,26.1833,91.7333
 20783.7604,"Guwahati, Assam",Assam,Cyber Crime,26.1833,91.7333
 20783.7708,"Chennai, Tamil Nadu",Tamil Nadu,Cyber Crime,13.0833,80.2833
 20783.7708,"Gopalpur, Jharkhand",Jharkhand,Murder,24.8333,87.8
-20783.7708,"Kolkata, West Bengal",West Bengal,Murder,22.5697,88.3697
 20783.7708,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20783.7812,"Kovalam, Tamil Nadu",Tamil Nadu,Sexual violence,12.7878,80.2494
 20783.8021,"Bhubaneswar, Odisha",Odisha,Murder,20.2333,85.8333
@@ -297,7 +288,6 @@ t,place,state,category,lat,lon
 20783.8021,"Thiruvananthapuram, Kerala",Kerala,Murder,8.5069,76.9569
 20783.8125,"Gorakhpur, Uttar Pradesh",Uttar Pradesh,Murder,26.755,83.3739
 20783.8125,"Ahmedabad, Gujarat",Gujarat,Murder,23.0333,72.6167
-20783.8125,"Indore, Madhya Pradesh",Madhya Pradesh,Murder,22.7167,75.8333
 20783.8125,Delhi,Delhi,Sexual violence,28.6139,77.209
 20783.8125,"Shahjahanpur, Uttar Pradesh",Uttar Pradesh,Sexual violence,27.8833,79.9167
 20783.8229,Delhi,Delhi,Murder,28.6139,77.209
@@ -313,7 +303,6 @@ t,place,state,category,lat,lon
 20783.8750,"Dhani, Uttar Pradesh",Uttar Pradesh,Robbery,27.1167,83.1833
 20783.8750,"Karamadai, Tamil Nadu",Tamil Nadu,Cyber Crime,11.2667,76.9667
 20783.8750,Haryana,Haryana,Cyber Crime,29.6161,76.9806
-20783.8854,"Bhilai, Chhattisgarh",Chhattisgarh,Murder,21.2167,81.4333
 20783.8958,"Sasaram, Bihar",Bihar,Theft,24.95,84.0333
 20783.8958,"Bengaluru, Karnataka",Karnataka,Robbery,12.9833,77.5833
 20783.8958,"Bengaluru, Karnataka",Karnataka,Burglary,12.9833,77.5833
@@ -338,7 +327,7 @@ t,place,state,category,lat,lon
 20783.9583,"Vasai, Maharashtra",Maharashtra,Assault,19.35,72.8
 20783.9792,Haryana,Haryana,Cyber Crime,29.6161,76.9806
 20783.9792,"Khatu, Rajasthan",Rajasthan,Theft,27.1333,74.3167
-20783.9896,"Kanpur, Uttar Pradesh",Uttar Pradesh,Robbery,26.4667,80.35
+20783.9896,"Kanpur, Uttar Pradesh",Uttar Pradesh,Theft,26.4667,80.35
 20783.9896,"Adilabad, Telangana",Telangana,Sexual violence,19.6667,78.5333
 20784.0000,"Vasai, Maharashtra",Maharashtra,Assault,19.35,72.8
 20784.0000,"Mumbai, Maharashtra",Maharashtra,Sexual violence,18.975,72.8258
@@ -361,7 +350,6 @@ t,place,state,category,lat,lon
 20784.2292,"Agartala, Tripura",Tripura,Sexual violence,23.8364,91.275
 20784.2604,"Mahim, Maharashtra",Maharashtra,Assault,19.65,72.7333
 20784.2708,"Palanpur, Gujarat",Gujarat,Murder,24.1667,72.4333
-20784.2708,"Rajkot, Gujarat",Gujarat,Assault,22.3,70.7833
 20784.2708,"Bhadar, Uttar Pradesh",Uttar Pradesh,Murder,27.2351,79.8717
 20784.2917,"Rohtak, Haryana",Haryana,Murder,28.9,76.5667
 20784.2917,Delhi,Delhi,Fraud,28.6139,77.209
@@ -379,7 +367,6 @@ t,place,state,category,lat,lon
 20784.3333,"Katraj, Maharashtra",Maharashtra,Murder,18.2833,74.8333
 20784.3542,"Ludhiana, Punjab",Punjab,Murder,30.9,75.85
 20784.3646,Delhi,Delhi,Fraud,28.6139,77.209
-20784.3646,"Bahraich, Uttar Pradesh",Uttar Pradesh,Murder,27.5833,81.6
 20784.3646,Delhi,Delhi,Theft,28.6139,77.209
 20784.3646,Bihar,Bihar,Drug Offense,25.1833,85.5167
 20784.3854,Delhi,Delhi,Sexual violence,28.6139,77.209
@@ -391,7 +378,6 @@ t,place,state,category,lat,lon
 20784.4062,"Guwahati, Assam",Assam,Cyber Crime,26.1833,91.7333
 20784.4167,"Kalyani, Karnataka",Karnataka,Murder,17.8667,76.95
 20784.4167,"Jhajjar, Haryana",Haryana,Assault,28.6167,76.65
-20784.4167,"Jaipur, Rajasthan",Rajasthan,Murder,26.9167,75.8167
 20784.4271,"Surat, Gujarat",Gujarat,Sexual violence,20.9667,72.9
 20784.4271,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20784.4375,"Chincholi, Karnataka",Karnataka,Assault,17.4667,77.4333
@@ -443,11 +429,9 @@ t,place,state,category,lat,lon
 20784.6458,"Indore, Madhya Pradesh",Madhya Pradesh,Domestic Violence,22.7167,75.8333
 20784.6458,"Vadodara, Gujarat",Gujarat,Assault,22.3,73.2
 20784.6458,"Ludhiana, Punjab",Punjab,Robbery,30.9,75.85
-20784.6562,"Mumbai, Maharashtra",Maharashtra,Robbery,18.975,72.8258
-20784.6562,Delhi,Delhi,Cyber Crime,28.6139,77.209
+20784.6562,"Mumbai, Maharashtra",Maharashtra,Sexual violence,18.975,72.8258
 20784.6667,Haryana,Haryana,Cyber Crime,29.6161,76.9806
 20784.6667,"Dhani, Uttar Pradesh",Uttar Pradesh,Robbery,27.1167,83.1833
-20784.6667,"Gurugram, Haryana",Haryana,Theft,28.4667,77.0333
 20784.6771,"Bengaluru, Karnataka",Karnataka,Murder,12.9833,77.5833
 20784.6875,"Hirapur, Madhya Pradesh",Madhya Pradesh,Assault,21.5333,79.7667
 20784.6875,"Faridabad, Haryana",Haryana,Sexual violence,28.4333,77.3167
@@ -457,7 +441,6 @@ t,place,state,category,lat,lon
 20784.6979,"Hyderabad, Telangana",Telangana,Drug Offense,17.3753,78.4744
 20784.6979,"Jaipur, Rajasthan",Rajasthan,Murder,26.9167,75.8167
 20784.7083,Delhi,Delhi,Assault,28.6139,77.209
-20784.7083,"Faridabad, Haryana",Haryana,Murder,28.4333,77.3167
 20784.7083,"Hyderabad, Telangana",Telangana,Assault,17.3753,78.4744
 20784.7292,Delhi,Delhi,Assault,28.6139,77.209
 20784.7292,Delhi,Delhi,Robbery,28.6139,77.209
@@ -479,28 +462,27 @@ t,place,state,category,lat,lon
 20784.7604,"Mehsana, Gujarat",Gujarat,Kidnapping,23.6,72.4
 20784.7604,"Guwahati, Assam",Assam,Murder,26.1833,91.7333
 20784.7604,"Chatra, West Bengal",West Bengal,Murder,24.3833,87.85
+20784.7708,"Faridabad, Haryana",Haryana,Murder,28.4333,77.3167
 20784.7708,"Mumbai, Maharashtra",Maharashtra,Sexual violence,18.975,72.8258
 20784.7812,"Attur, Tamil Nadu",Tamil Nadu,Robbery,12.7333,79.95
 20784.7812,"Bengaluru, Karnataka",Karnataka,Murder,12.9833,77.5833
-20784.7917,"Palamu, Jharkhand",Jharkhand,Assault,23.9167,84.0833
 20784.7917,"Daltonganj, Jharkhand",Jharkhand,Murder,24.0333,84.0667
 20784.8021,"Surat, Gujarat",Gujarat,Burglary,20.9667,72.9
 20784.8021,"Eraniel, Tamil Nadu",Tamil Nadu,Murder,8.2,77.3
 20784.8125,"Jaipur, Rajasthan",Rajasthan,Fraud,26.9167,75.8167
 20784.8229,"Anantnag, Jammu And Kashmir",Jammu And Kashmir,Drug Offense,33.7333,75.15
-20784.8229,"Gokul, Uttar Pradesh",Uttar Pradesh,Murder,27.45,77.7167
 20784.8542,"Ludhiana, Punjab",Punjab,Murder,30.9,75.85
 20784.8542,Delhi,Delhi,Robbery,28.6139,77.209
 20784.8542,"Manipur, Uttar Pradesh",Uttar Pradesh,Kidnapping,27.0529,79.3583
 20784.8542,"Faridabad, Haryana",Haryana,Sexual violence,28.4333,77.3167
 20784.8542,Delhi,Delhi,Assault,28.6139,77.209
-20784.8542,"Ahmedabad, Gujarat",Gujarat,Kidnapping,23.0333,72.6167
+20784.8542,"Ahmedabad, Gujarat",Gujarat,Drug Offense,23.0333,72.6167
 20784.8542,"Shamli, Uttar Pradesh",Uttar Pradesh,Murder,29.45,77.3167
 20784.8646,"Mumbai, Maharashtra",Maharashtra,Cyber Crime,18.975,72.8258
 20784.8646,"Ramanathapuram, Tamil Nadu",Tamil Nadu,Drug Offense,9.3833,78.8333
 20784.8646,"Hyderabad, Telangana",Telangana,Drug Offense,17.3753,78.4744
 20784.8646,Delhi,Delhi,Drug Offense,28.6139,77.209
-20784.8646,"Anantnag, Jammu And Kashmir",Jammu And Kashmir,Kidnapping,33.7333,75.15
+20784.8646,"Anantnag, Jammu And Kashmir",Jammu And Kashmir,Drug Offense,33.7333,75.15
 20784.8750,"Hyderabad, Telangana",Telangana,Theft,17.3753,78.4744
 20784.8750,"Rohtak, Haryana",Haryana,Murder,28.9,76.5667
 20784.8854,"Rourkela, Odisha",Odisha,Murder,22.2,84.8833
@@ -522,7 +504,6 @@ t,place,state,category,lat,lon
 20784.9688,Delhi,Delhi,Murder,28.6139,77.209
 20784.9792,"Bethamangala, Karnataka",Karnataka,Murder,13.0167,78.3333
 20784.9792,Chhattisgarh,Chhattisgarh,Fraud,21.5,81.75
-20784.9792,Haryana,Haryana,Cyber Crime,29.6161,76.9806
 20784.9896,"Mumbai, Maharashtra",Maharashtra,Robbery,18.975,72.8258
 20785.0104,"Hyderabad, Telangana",Telangana,Drug Offense,17.3753,78.4744
 20785.0208,"Ludhiana, Punjab",Punjab,Murder,30.9,75.85
@@ -561,14 +542,12 @@ t,place,state,category,lat,lon
 20785.2708,"Rajkot, Gujarat",Gujarat,Theft,22.3,70.7833
 20785.2917,Delhi,Delhi,Kidnapping,28.6139,77.209
 20785.3021,"Guwahati, Assam",Assam,Fraud,26.1833,91.7333
-20785.3021,"Indore, Madhya Pradesh",Madhya Pradesh,Theft,22.7167,75.8333
 20785.3021,"Agartala, Tripura",Tripura,Assault,23.8364,91.275
 20785.3229,"Guwahati, Assam",Assam,Fraud,26.1833,91.7333
 20785.3333,"Karnal, Haryana",Haryana,Assault,29.6833,76.9833
 20785.3333,"Rohtak, Haryana",Haryana,Murder,28.9,76.5667
 20785.3333,"Ludhiana, Punjab",Punjab,Murder,30.9,75.85
 20785.3333,Delhi,Delhi,Kidnapping,28.6139,77.209
-20785.3438,"Kanpur, Uttar Pradesh",Uttar Pradesh,Murder,26.4667,80.35
 20785.3646,"Indore, Madhya Pradesh",Madhya Pradesh,Sexual violence,22.7167,75.8333
 20785.3646,"Bhubaneswar, Odisha",Odisha,Murder,20.2333,85.8333
 20785.3854,"Varanasi, Uttar Pradesh",Uttar Pradesh,Assault,25.3333,83.0
@@ -582,7 +561,6 @@ t,place,state,category,lat,lon
 20785.4375,"Surat, Gujarat",Gujarat,Drug Offense,20.9667,72.9
 20785.4479,"Patel Nagar, Uttar Pradesh",Uttar Pradesh,Kidnapping,26.0048,79.446
 20785.4479,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
-20785.4479,"Bengaluru, Karnataka",Karnataka,Murder,12.9833,77.5833
 20785.4688,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20785.4688,"Lucknow, Uttar Pradesh",Uttar Pradesh,Murder,26.85,80.9167
 20785.4688,Haryana,Haryana,Cyber Crime,29.6161,76.9806
@@ -609,7 +587,6 @@ t,place,state,category,lat,lon
 20785.5729,"Jalandhar, Punjab",Punjab,Sexual violence,31.3256,75.5792
 20785.5729,"Jabalpur, Madhya Pradesh",Madhya Pradesh,Murder,23.1667,79.95
 20785.5833,"Palakkad, Kerala",Kerala,Fraud,10.7725,76.6514
-20785.5833,"Lucknow, Uttar Pradesh",Uttar Pradesh,Murder,26.85,80.9167
 20785.5833,"Raipur, Chhattisgarh",Chhattisgarh,Fraud,21.2333,81.6333
 20785.5833,"Nagpur, Maharashtra",Maharashtra,Robbery,21.15,79.1
 20785.6042,"Rohtak, Haryana",Haryana,Murder,28.9,76.5667
@@ -678,7 +655,6 @@ t,place,state,category,lat,lon
 20785.8854,Telangana,Telangana,Drug Offense,18.0,79.5
 20785.8854,"Guwahati, Assam",Assam,Robbery,26.1833,91.7333
 20785.8958,Delhi,Delhi,Murder,28.6139,77.209
-20785.8958,"Palwal, Haryana",Haryana,Theft,28.15,77.3333
 20785.8958,"Jabalpur, Madhya Pradesh",Madhya Pradesh,Fraud,23.1667,79.95
 20785.8958,"Ludhiana, Punjab",Punjab,Assault,30.9,75.85
 20785.8958,"Koraput, Odisha",Odisha,Sexual violence,18.8167,82.7167
@@ -705,7 +681,6 @@ t,place,state,category,lat,lon
 20786.0104,Haryana,Haryana,Assault,29.6161,76.9806
 20786.0208,"Jammu, Jammu And Kashmir",Jammu And Kashmir,Fraud,32.7333,74.8667
 20786.0208,"Ponduru, Andhra Pradesh",Andhra Pradesh,Theft,15.4167,79.9333
-20786.0208,"Muzaffarnagar, Uttar Pradesh",Uttar Pradesh,Murder,29.4667,77.6833
 20786.0208,"Mysuru, Karnataka",Karnataka,Theft,12.3072,76.6497
 20786.0208,"Hyderabad, Telangana",Telangana,Murder,17.3753,78.4744
 20786.0625,"Indore, Madhya Pradesh",Madhya Pradesh,Theft,22.7167,75.8333
@@ -717,9 +692,7 @@ t,place,state,category,lat,lon
 20786.0938,"Guwahati, Assam",Assam,Murder,26.1833,91.7333
 20786.0938,"Dhubri, Assam",Assam,Murder,26.0333,89.9667
 20786.1042,"Kannur, Kerala",Kerala,Assault,11.8667,75.3653
-20786.1042,Delhi,Delhi,Murder,28.6139,77.209
 20786.1250,"Patna, Bihar",Bihar,Kidnapping,25.6,85.1167
-20786.1250,"Bhopal, Madhya Pradesh",Madhya Pradesh,Murder,23.2667,77.4
 20786.1562,Delhi,Delhi,Theft,28.6139,77.209
 20786.1771,"Sant Nagar, Jammu And Kashmir",Jammu And Kashmir,Assault,34.0375,74.8
 20786.1771,"Ludhiana, Punjab",Punjab,Assault,30.9,75.85
@@ -733,7 +706,6 @@ t,place,state,category,lat,lon
 20786.3125,"Patna, Bihar",Bihar,Fraud,25.6,85.1167
 20786.3125,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20786.3229,"Surat, Gujarat",Gujarat,Drug Offense,20.9667,72.9
-20786.3333,Chhattisgarh,Chhattisgarh,Theft,21.5,81.75
 20786.3333,"Baramulla, Jammu And Kashmir",Jammu And Kashmir,Murder,34.5667,74.75
 20786.3542,"Faridabad, Haryana",Haryana,Murder,28.4333,77.3167
 20786.3542,"Indore, Madhya Pradesh",Madhya Pradesh,Assault,22.7167,75.8333
@@ -768,7 +740,6 @@ t,place,state,category,lat,lon
 20786.5000,"Bikaner, Rajasthan",Rajasthan,Murder,28.0167,73.3
 20786.5104,"Jabalpur, Madhya Pradesh",Madhya Pradesh,Drug Offense,23.1667,79.95
 20786.5208,"Bhopal, Madhya Pradesh",Madhya Pradesh,Fraud,23.2667,77.4
-20786.5312,Delhi,Delhi,Murder,28.6139,77.209
 20786.5312,Chhattisgarh,Chhattisgarh,Theft,21.5,81.75
 20786.5312,"Ponmudi, Kerala",Kerala,Murder,8.7333,77.0667
 20786.5312,Delhi,Delhi,Cyber Crime,28.6139,77.209
@@ -823,7 +794,6 @@ t,place,state,category,lat,lon
 20786.7500,"Kalyan, Maharashtra",Maharashtra,Sexual violence,19.25,73.15
 20786.7604,"Panipat, Haryana",Haryana,Sexual violence,29.3889,76.9681
 20786.7604,"Ramgarh, Rajasthan",Rajasthan,Murder,27.6,76.8167
-20786.7708,"Triplicane, Tamil Nadu",Tamil Nadu,Assault,13.055,80.2767
 20786.7812,Haryana,Haryana,Murder,29.6161,76.9806
 20786.7812,"Bhopal, Madhya Pradesh",Madhya Pradesh,Murder,23.2667,77.4
 20786.7917,"Faridabad, Haryana",Haryana,Assault,28.4333,77.3167
@@ -838,7 +808,7 @@ t,place,state,category,lat,lon
 20786.8229,"Madaripur, Uttar Pradesh",Uttar Pradesh,Assault,26.3153,79.3977
 20786.8333,"Pudur, Tamil Nadu",Tamil Nadu,Fraud,9.3167,78.15
 20786.8333,"Kozhikode, Kerala",Kerala,Kidnapping,11.25,75.7667
-20786.8333,"Hyderabad, Telangana",Telangana,Kidnapping,17.3753,78.4744
+20786.8333,"Hyderabad, Telangana",Telangana,Drug Offense,17.3753,78.4744
 20786.8542,"Palwal, Haryana",Haryana,Assault,28.15,77.3333
 20786.8646,"Chennai, Tamil Nadu",Tamil Nadu,Cyber Crime,13.0833,80.2833
 20786.8646,"Palghar, Maharashtra",Maharashtra,Assault,19.6833,72.75
@@ -906,7 +876,6 @@ t,place,state,category,lat,lon
 20787.4271,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20787.4271,"Bhadohi, Uttar Pradesh",Uttar Pradesh,Sexual violence,25.4167,82.5667
 20787.4271,"Rajkot, Gujarat",Gujarat,Murder,22.3,70.7833
-20787.4271,Delhi,Delhi,Robbery,28.6139,77.209
 20787.4375,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Snatching,28.6667,77.4333
 20787.4375,"Hisar, Haryana",Haryana,Assault,29.1667,75.7167
 20787.4375,"Gyanpur, Uttar Pradesh",Uttar Pradesh,Sexual violence,25.35,82.4667
@@ -914,14 +883,12 @@ t,place,state,category,lat,lon
 20787.4375,"Salipur, Odisha",Odisha,Murder,20.4833,86.1
 20787.4479,Delhi,Delhi,Murder,28.6139,77.209
 20787.4479,Bihar,Bihar,Assault,25.1833,85.5167
-20787.4479,"Aizawl, Mizoram",Mizoram,Murder,23.7244,92.7175
 20787.4688,"Damdama, West Bengal",West Bengal,Fraud,22.0975,88.5203
 20787.4792,"Ludhiana, Punjab",Punjab,Murder,30.9,75.85
 20787.4896,"Shahjahanpur, Uttar Pradesh",Uttar Pradesh,Assault,27.8833,79.9167
 20787.4896,"Bhopal, Madhya Pradesh",Madhya Pradesh,Sexual violence,23.2667,77.4
 20787.5000,"Faridabad, Haryana",Haryana,Murder,28.4333,77.3167
 20787.5104,"Lucknow, Uttar Pradesh",Uttar Pradesh,Sexual violence,26.85,80.9167
-20787.5104,"Raipur, Chhattisgarh",Chhattisgarh,Murder,21.2333,81.6333
 20787.5104,"Dwarka, Gujarat",Gujarat,Assault,22.2394,68.9678
 20787.5104,"Lucknow, Uttar Pradesh",Uttar Pradesh,Assault,26.85,80.9167
 20787.5208,"Latur, Maharashtra",Maharashtra,Fraud,18.4,76.5833
@@ -1080,7 +1047,6 @@ t,place,state,category,lat,lon
 20788.5729,"Bengaluru, Karnataka",Karnataka,Fraud,12.9833,77.5833
 20788.5833,"Mustafabad, Haryana",Haryana,Drug Offense,30.2,77.15
 20788.5833,Delhi,Delhi,Fraud,28.6139,77.209
-20788.5833,"Bhopal, Madhya Pradesh",Madhya Pradesh,Murder,23.2667,77.4
 20788.5833,"Ballia, Bihar",Bihar,Sexual violence,25.75,84.1667
 20788.5833,"Pratapgarh, Uttar Pradesh",Uttar Pradesh,Murder,25.9333,81.9833
 20788.5938,"Bengaluru, Karnataka",Karnataka,Cyber Crime,12.9833,77.5833
@@ -1101,7 +1067,7 @@ t,place,state,category,lat,lon
 20788.6458,"Raigarh, Chhattisgarh",Chhattisgarh,Murder,21.9,83.4
 20788.6667,"Gorakhpur, Uttar Pradesh",Uttar Pradesh,Fraud,26.755,83.3739
 20788.6875,"Hamirpur, Uttar Pradesh",Uttar Pradesh,Murder,25.95,80.15
-20788.6979,Delhi,Delhi,Kidnapping,28.6139,77.209
+20788.6979,Delhi,Delhi,Drug Offense,28.6139,77.209
 20788.6979,"Karnal, Haryana",Haryana,Assault,29.6833,76.9833
 20788.7188,"Patna, Bihar",Bihar,Drug Offense,25.6,85.1167
 20788.7188,"Sultanpur, Uttar Pradesh",Uttar Pradesh,Fraud,26.2667,82.0667
@@ -1116,8 +1082,6 @@ t,place,state,category,lat,lon
 20788.7292,Delhi,Delhi,Arms Act,28.6139,77.209
 20788.7292,Delhi,Delhi,Arms Act,28.6139,77.209
 20788.7396,"Pune, Maharashtra",Maharashtra,Assault,18.5333,73.8667
-20788.7396,"Rishikesh, Uttarakhand",Uttarakhand,Assault,30.1167,78.3167
-20788.7500,Delhi,Delhi,Assault,28.6139,77.209
 20788.7604,"Anantapur, Andhra Pradesh",Andhra Pradesh,Assault,14.6833,77.6
 20788.7604,"Samastipur, Bihar",Bihar,Kidnapping,25.85,85.7833
 20788.7604,"Panipat, Haryana",Haryana,Murder,29.3889,76.9681
@@ -1143,7 +1107,6 @@ t,place,state,category,lat,lon
 20788.8542,"Hamirpur, Uttar Pradesh",Uttar Pradesh,Murder,25.95,80.15
 20788.8646,"Hyderabad, Telangana",Telangana,Fraud,17.3753,78.4744
 20788.8646,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
-20788.8750,"Ramgarh, Rajasthan",Rajasthan,Assault,27.6,76.8167
 20788.9062,Delhi,Delhi,Sexual violence,28.6139,77.209
 20788.9062,"Amrapara, Jharkhand",Jharkhand,Assault,24.5333,87.5667
 20788.9062,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
@@ -1158,7 +1121,6 @@ t,place,state,category,lat,lon
 20788.9479,"Baripada, Odisha",Odisha,Assault,21.935,86.7214
 20788.9479,"Ratlam, Madhya Pradesh",Madhya Pradesh,Theft,23.3167,75.0667
 20788.9583,"Mumbai, Maharashtra",Maharashtra,Fraud,18.975,72.8258
-20788.9583,"Keonjhar, Odisha",Odisha,Assault,21.6333,85.5833
 20788.9792,"Gandhinagar, Gujarat",Gujarat,Assault,23.2167,72.6833
 20788.9792,Delhi,Delhi,Murder,28.6139,77.209
 20788.9792,"Singhbhum, Jharkhand",Jharkhand,Drug Offense,22.5,85.5
@@ -1182,7 +1144,6 @@ t,place,state,category,lat,lon
 20789.0938,"Cachar, Assam",Assam,Sexual violence,25.0833,92.9167
 20789.1250,"Mumbai, Maharashtra",Maharashtra,Drug Offense,18.975,72.8258
 20789.1771,"Chhola, Uttar Pradesh",Uttar Pradesh,Murder,26.7631,79.2442
-20789.1771,Delhi,Delhi,Drug Offense,28.6139,77.209
 20789.2500,"Jalandhar, Punjab",Punjab,Murder,31.3256,75.5792
 20789.2604,"Shahjahanpur, Uttar Pradesh",Uttar Pradesh,Murder,27.8833,79.9167
 20789.2604,Delhi,Delhi,Drug Offense,28.6139,77.209
@@ -1225,8 +1186,6 @@ t,place,state,category,lat,lon
 20789.5521,"Indore, Madhya Pradesh",Madhya Pradesh,Fraud,22.7167,75.8333
 20789.5938,"Bengaluru, Karnataka",Karnataka,Murder,12.9833,77.5833
 20789.6146,"Gohana, Haryana",Haryana,Murder,29.1333,76.7
-20789.6146,"Lakhisarai, Bihar",Bihar,Robbery,25.1833,86.0833
-20789.6146,Delhi,Delhi,Drug Offense,28.6139,77.209
 20789.6250,"Manendragarh, Madhya Pradesh",Madhya Pradesh,Murder,23.2167,82.2167
 20789.6250,"Pune, Maharashtra",Maharashtra,Drug Offense,18.5333,73.8667
 20789.6250,"Amritsar, Punjab",Punjab,Murder,31.6331,74.8656
@@ -1267,11 +1226,11 @@ t,place,state,category,lat,lon
 20789.7708,"Jodhpur, Rajasthan",Rajasthan,Drug Offense,26.2867,73.03
 20789.7708,"Naupada, Andhra Pradesh",Andhra Pradesh,Drug Offense,18.5667,84.3
 20789.7812,"Hyderabad, Telangana",Telangana,Fraud,17.3753,78.4744
+20789.8021,Delhi,Delhi,Assault,28.6139,77.209
 20789.8021,"Bengaluru, Karnataka",Karnataka,Assault,12.9833,77.5833
 20789.8021,Delhi,Delhi,Fraud,28.6139,77.209
 20789.8021,"Raichur, Karnataka",Karnataka,Snatching,16.2,77.3667
 20789.8021,"Serchhip, Mizoram",Mizoram,Drug Offense,23.3,92.8333
-20789.8021,"Dumri, Jharkhand",Jharkhand,Robbery,23.9833,86.0167
 20789.8021,"Muzaffarnagar, Uttar Pradesh",Uttar Pradesh,Murder,29.4667,77.6833
 20789.8125,"Gorakhpur, Uttar Pradesh",Uttar Pradesh,Fraud,26.755,83.3739
 20789.8125,"Cuttack, Odisha",Odisha,Murder,20.5,85.8333
@@ -1280,14 +1239,12 @@ t,place,state,category,lat,lon
 20789.8333,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Murder,28.6667,77.4333
 20789.8438,"Koraput, Odisha",Odisha,Robbery,18.8167,82.7167
 20789.8438,"Jodhpur, Rajasthan",Rajasthan,Drug Offense,26.2867,73.03
-20789.8646,"Gandhinagar, Gujarat",Gujarat,Drug Offense,23.2167,72.6833
-20789.8646,"Deoghar, Jharkhand",Jharkhand,Robbery,24.4833,86.7
+20789.8646,"Deoghar, Jharkhand",Jharkhand,Murder,24.4833,86.7
 20789.8646,"Nizampura, Rajasthan",Rajasthan,Fraud,28.0208,75.6103
 20789.8750,"Pernem, Goa",Goa,Drug Offense,15.7167,73.8
 20789.8750,"Kozhikode, Kerala",Kerala,Assault,11.25,75.7667
 20789.8750,"Aizawl, Mizoram",Mizoram,Drug Offense,23.7244,92.7175
 20789.8750,"Chapora, Goa",Goa,Murder,15.6,73.7333
-20789.8854,Haryana,Haryana,Fraud,29.6161,76.9806
 20789.8854,Delhi,Delhi,Kidnapping,28.6139,77.209
 20789.8854,Delhi,Delhi,Murder,28.6139,77.209
 20789.8854,"Bhubaneswar, Odisha",Odisha,Sexual violence,20.2333,85.8333
@@ -1320,7 +1277,7 @@ t,place,state,category,lat,lon
 20789.9792,"Bhopal, Madhya Pradesh",Madhya Pradesh,Sexual violence,23.2667,77.4
 20789.9896,"Hyderabad, Telangana",Telangana,Drug Offense,17.3753,78.4744
 20789.9896,"Rudraprayag, Uttarakhand",Uttarakhand,Murder,30.2833,78.9833
-20789.9896,"Ahmedabad, Gujarat",Gujarat,Kidnapping,23.0333,72.6167
+20789.9896,"Ahmedabad, Gujarat",Gujarat,Drug Offense,23.0333,72.6167
 20789.9896,"Aurad, Karnataka",Karnataka,Murder,18.25,77.4333
 20789.9896,"Madhapur, Andhra Pradesh",Andhra Pradesh,Fraud,17.4419,78.3883
 20790.0000,"Bhopal, Madhya Pradesh",Madhya Pradesh,Fraud,23.2667,77.4
@@ -1345,7 +1302,6 @@ t,place,state,category,lat,lon
 20790.1146,"Hyderabad, Telangana",Telangana,Cyber Crime,17.3753,78.4744
 20790.1146,"Indore, Madhya Pradesh",Madhya Pradesh,Assault,22.7167,75.8333
 20790.1250,"Bidar, Karnataka",Karnataka,Murder,17.9,77.55
-20790.1354,"Nagpur, Maharashtra",Maharashtra,Murder,21.15,79.1
 20790.1667,"Ludhiana, Punjab",Punjab,Snatching,30.9,75.85
 20790.1667,"Jagraon, Punjab",Punjab,Assault,30.7833,75.4833
 20790.2083,"Panaji, Goa",Goa,Cyber Crime,15.4833,73.8333
@@ -1359,7 +1315,6 @@ t,place,state,category,lat,lon
 20790.3125,"Kozhikode, Kerala",Kerala,Kidnapping,11.25,75.7667
 20790.3229,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Murder,28.6667,77.4333
 20790.3438,"Shahbazar, West Bengal",West Bengal,Drug Offense,22.9578,88.0328
-20790.3438,"Jhunjhunu, Rajasthan",Rajasthan,Murder,28.1307,75.4014
 20790.3542,"Patna, Bihar",Bihar,Robbery,25.6,85.1167
 20790.3542,"Bengaluru, Karnataka",Karnataka,Sexual violence,12.9833,77.5833
 20790.3646,Delhi,Delhi,Arms Act,28.6139,77.209
@@ -1370,7 +1325,7 @@ t,place,state,category,lat,lon
 20790.3854,"Shrirampur, West Bengal",West Bengal,Murder,22.7528,88.3422
 20790.3958,"Bidar, Karnataka",Karnataka,Murder,17.9,77.55
 20790.3958,"Kulgam, Jammu And Kashmir",Jammu And Kashmir,Murder,33.65,75.0167
-20790.3958,"Raipur, Chhattisgarh",Chhattisgarh,Murder,21.2333,81.6333
+20790.3958,"Raipur, Chhattisgarh",Chhattisgarh,Robbery,21.2333,81.6333
 20790.3958,"Madhapur, Andhra Pradesh",Andhra Pradesh,Fraud,17.4419,78.3883
 20790.4062,Bihar,Bihar,Sexual violence,25.1833,85.5167
 20790.4062,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Murder,28.6667,77.4333
@@ -1412,7 +1367,6 @@ t,place,state,category,lat,lon
 20790.5833,"Indore, Madhya Pradesh",Madhya Pradesh,Theft,22.7167,75.8333
 20790.5833,Delhi,Delhi,Assault,28.6139,77.209
 20790.5938,"Hyderabad, Telangana",Telangana,Fraud,17.3753,78.4744
-20790.6042,"Jaitapur, Maharashtra",Maharashtra,Murder,16.6167,73.35
 20790.6042,"Dehradun, Uttarakhand",Uttarakhand,Assault,30.3167,78.0333
 20790.6042,"Batala, Punjab",Punjab,Murder,31.8186,75.2028
 20790.6042,"Amritsar, Punjab",Punjab,Murder,31.6331,74.8656
@@ -1525,10 +1479,10 @@ t,place,state,category,lat,lon
 20791.0104,"Meerut, Uttar Pradesh",Uttar Pradesh,Sexual violence,28.9833,77.7
 20791.0104,"Chhindwara, Madhya Pradesh",Madhya Pradesh,Fraud,22.0667,78.9333
 20791.0312,Delhi,Delhi,Murder,28.6139,77.209
-20791.0417,"Kotkhai, Himachal Pradesh",Himachal Pradesh,Kidnapping,31.1167,77.5333
+20791.0417,"Kotkhai, Himachal Pradesh",Himachal Pradesh,Drug Offense,31.1167,77.5333
 20791.0521,"Indore, Madhya Pradesh",Madhya Pradesh,Fraud,22.7167,75.8333
 20791.0625,"Bengaluru, Karnataka",Karnataka,Sexual violence,12.9833,77.5833
-20791.0729,"Kishanganj, Bihar",Bihar,Murder,25.7,86.95
+20791.0729,"Kishanganj, Bihar",Bihar,Fraud,25.7,86.95
 20791.0729,"Gurugram, Haryana",Haryana,Assault,28.4667,77.0333
 20791.0729,"Gurugram, Haryana",Haryana,Domestic Violence,28.4667,77.0333
 20791.0729,"Chennai, Tamil Nadu",Tamil Nadu,Fraud,13.0833,80.2833
@@ -1581,7 +1535,6 @@ t,place,state,category,lat,lon
 20791.4688,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20791.4688,"Mancherial, Andhra Pradesh",Andhra Pradesh,Theft,18.8667,79.4333
 20791.4792,Delhi,Delhi,Murder,28.6139,77.209
-20791.4792,Delhi,Delhi,Murder,28.6139,77.209
 20791.5000,"Ahmedabad, Gujarat",Gujarat,Kidnapping,23.0333,72.6167
 20791.5104,"Sonipat, Haryana",Haryana,Murder,28.9833,77.0167
 20791.5208,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Murder,28.6667,77.4333
@@ -1613,7 +1566,7 @@ t,place,state,category,lat,lon
 20791.6771,"Pune, Maharashtra",Maharashtra,Robbery,18.5333,73.8667
 20791.6875,"Trichy, Tamil Nadu",Tamil Nadu,Sexual violence,10.805,78.6856
 20791.6979,"Bhopal, Madhya Pradesh",Madhya Pradesh,Murder,23.2667,77.4
-20791.7188,Delhi,Delhi,Kidnapping,28.6139,77.209
+20791.7188,Delhi,Delhi,Drug Offense,28.6139,77.209
 20791.7292,"Bhopal, Madhya Pradesh",Madhya Pradesh,Murder,23.2667,77.4
 20791.7292,Delhi,Delhi,Robbery,28.6139,77.209
 20791.7292,Delhi,Delhi,Robbery,28.6139,77.209
@@ -1647,7 +1600,6 @@ t,place,state,category,lat,lon
 20791.8229,"Jaipur, Rajasthan",Rajasthan,Murder,26.9167,75.8167
 20791.8229,"Jind, Haryana",Haryana,Domestic Violence,29.3167,76.3167
 20791.8438,"Lucknow, Uttar Pradesh",Uttar Pradesh,Robbery,26.85,80.9167
-20791.8542,"Amravati, Maharashtra",Maharashtra,Murder,20.9333,77.75
 20791.8542,"Panipat, Haryana",Haryana,Murder,29.3889,76.9681
 20791.8750,Delhi,Delhi,Murder,28.6139,77.209
 20791.8750,"Ulhasnagar, Maharashtra",Maharashtra,Theft,19.2167,73.15
@@ -1665,7 +1617,6 @@ t,place,state,category,lat,lon
 20791.9062,Delhi,Delhi,Sexual violence,28.6139,77.209
 20791.9062,Delhi,Delhi,Assault,28.6139,77.209
 20791.9167,"Kolkata, West Bengal",West Bengal,Kidnapping,22.5697,88.3697
-20791.9167,"Mumbai, Maharashtra",Maharashtra,Cyber Crime,18.975,72.8258
 20791.9167,"Cochin, Kerala",Kerala,Fraud,9.9667,76.2333
 20791.9271,"Avadi, Tamil Nadu",Tamil Nadu,Cyber Crime,13.1156,80.1017
 20791.9271,"Balia, Odisha",Odisha,Theft,21.7833,84.6667
@@ -1700,7 +1651,7 @@ t,place,state,category,lat,lon
 20792.0729,"Ranchi, Jharkhand",Jharkhand,Assault,23.35,85.3333
 20792.0833,Delhi,Delhi,Assault,28.6139,77.209
 20792.1042,"Gurugram, Haryana",Haryana,Assault,28.4667,77.0333
-20792.1458,"Kangra, Himachal Pradesh",Himachal Pradesh,Kidnapping,32.1,76.2667
+20792.1458,"Kangra, Himachal Pradesh",Himachal Pradesh,Drug Offense,32.1,76.2667
 20792.1771,"Chennai, Tamil Nadu",Tamil Nadu,Assault,13.0833,80.2833
 20792.1771,"Silchar, Assam",Assam,Kidnapping,24.8167,92.8
 20792.1979,"Patna, Bihar",Bihar,Robbery,25.6,85.1167
@@ -1719,10 +1670,8 @@ t,place,state,category,lat,lon
 20792.3750,"Shiv, Rajasthan",Rajasthan,Murder,26.1833,71.25
 20792.3854,Delhi,Delhi,Assault,28.6139,77.209
 20792.3854,"Agartala, Tripura",Tripura,Drug Offense,23.8364,91.275
-20792.3958,"Lucknow, Uttar Pradesh",Uttar Pradesh,Drug Offense,26.85,80.9167
 20792.3958,"Meerut, Uttar Pradesh",Uttar Pradesh,Murder,28.9833,77.7
 20792.4062,"Shiv, Rajasthan",Rajasthan,Murder,26.1833,71.25
-20792.4167,Haryana,Haryana,Theft,29.6161,76.9806
 20792.4271,"Amritsar, Punjab",Punjab,Drug Offense,31.6331,74.8656
 20792.4479,"Jamtara, Jharkhand",Jharkhand,Cyber Crime,23.95,86.8
 20792.4479,"Marcaim, Goa",Goa,Snatching,15.4167,73.95
@@ -1730,7 +1679,6 @@ t,place,state,category,lat,lon
 20792.4688,Delhi,Delhi,Assault,28.6139,77.209
 20792.4688,"Chennai, Tamil Nadu",Tamil Nadu,Murder,13.0833,80.2833
 20792.4688,"Darbhanga, Bihar",Bihar,Assault,26.1667,85.9
-20792.4688,"Rohtak, Haryana",Haryana,Murder,28.9,76.5667
 20792.4792,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
 20792.4792,"Surat, Gujarat",Gujarat,Fraud,20.9667,72.9
 20792.4792,"Bhiwandi, Maharashtra",Maharashtra,Murder,19.3,73.0667
@@ -1739,7 +1687,6 @@ t,place,state,category,lat,lon
 20792.5000,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
 20792.5000,"Gandhinagar, Gujarat",Gujarat,Drug Offense,23.2167,72.6833
 20792.5000,"Rajnandgaon, Chhattisgarh",Chhattisgarh,Cyber Crime,21.1,81.0333
-20792.5104,"Dhenkanal, Odisha",Odisha,Assault,20.6667,85.6
 20792.5104,"Surat, Gujarat",Gujarat,Assault,20.9667,72.9
 20792.5208,Delhi,Delhi,Assault,28.6139,77.209
 20792.5208,"Chennai, Tamil Nadu",Tamil Nadu,Murder,13.0833,80.2833
@@ -1764,6 +1711,7 @@ t,place,state,category,lat,lon
 20792.6250,"Jalna, Maharashtra",Maharashtra,Drug Offense,19.8333,75.8833
 20792.6250,"Pratapgarh, Uttar Pradesh",Uttar Pradesh,Murder,25.9333,81.9833
 20792.6250,Delhi,Delhi,Murder,28.6139,77.209
+20792.6458,Delhi,Delhi,Assault,28.6139,77.209
 20792.6458,"Chhatarpur, Madhya Pradesh",Madhya Pradesh,Murder,24.9,79.6
 20792.6562,"Indore, Madhya Pradesh",Madhya Pradesh,Cyber Crime,22.7167,75.8333
 20792.6562,"Bhopal, Madhya Pradesh",Madhya Pradesh,Assault,23.2667,77.4
@@ -1807,7 +1755,6 @@ t,place,state,category,lat,lon
 20792.7917,"Singha, Uttar Pradesh",Uttar Pradesh,Assault,27.6319,79.6017
 20792.7917,Delhi,Delhi,Robbery,28.6139,77.209
 20792.7917,Delhi,Delhi,Murder,28.6139,77.209
-20792.8021,"Kanpur, Uttar Pradesh",Uttar Pradesh,Drug Offense,26.4667,80.35
 20792.8021,"Patna, Bihar",Bihar,Assault,25.6,85.1167
 20792.8021,"Hyderabad, Telangana",Telangana,Drug Offense,17.3753,78.4744
 20792.8125,"Danapur, Bihar",Bihar,Fraud,25.6333,85.05
@@ -1817,12 +1764,11 @@ t,place,state,category,lat,lon
 20792.8333,"Lucknow, Uttar Pradesh",Uttar Pradesh,Cyber Crime,26.85,80.9167
 20792.8438,"Nagpur, Maharashtra",Maharashtra,Fraud,21.15,79.1
 20792.8438,"Hoshiarpur, Punjab",Punjab,Assault,31.5322,75.9172
-20792.8438,Delhi,Delhi,Kidnapping,28.6139,77.209
+20792.8438,Delhi,Delhi,Drug Offense,28.6139,77.209
 20792.8438,"Sambhal, Uttar Pradesh",Uttar Pradesh,Murder,28.5833,78.55
 20792.8438,"Mumbai, Maharashtra",Maharashtra,Drug Offense,18.975,72.8258
 20792.8438,"Ahmedabad, Gujarat",Gujarat,Sexual violence,23.0333,72.6167
 20792.8542,"Buxar, Bihar",Bihar,Assault,25.5833,83.9833
-20792.8542,"Ahmedabad, Gujarat",Gujarat,Drug Offense,23.0333,72.6167
 20792.8542,"Guwahati, Assam",Assam,Drug Offense,26.1833,91.7333
 20792.8542,"Bokaro, Jharkhand",Jharkhand,Assault,23.7833,85.9667
 20792.8542,"Guwahati, Assam",Assam,Theft,26.1833,91.7333
@@ -1833,17 +1779,15 @@ t,place,state,category,lat,lon
 20792.8750,Delhi,Delhi,Theft,28.6139,77.209
 20792.8854,"Mannur, Tamil Nadu",Tamil Nadu,Theft,13.0239,79.9594
 20792.9062,"Kaushambi, Uttar Pradesh",Uttar Pradesh,Murder,25.35,81.4
-20792.9062,"Aurangabad, Maharashtra",Maharashtra,Murder,19.8833,75.3333
 20792.9167,"Kannur, Kerala",Kerala,Drug Offense,11.8667,75.3653
 20792.9167,"Bhubaneswar, Odisha",Odisha,Fraud,20.2333,85.8333
-20792.9167,"Kozhikode, Kerala",Kerala,Kidnapping,11.25,75.7667
+20792.9167,"Kozhikode, Kerala",Kerala,Drug Offense,11.25,75.7667
 20792.9479,"East Khasi Hills, Meghalaya",Meghalaya,Sexual violence,25.5,91.5
 20792.9479,"Pune, Maharashtra",Maharashtra,Drug Offense,18.5333,73.8667
 20792.9479,Delhi,Delhi,Murder,28.6139,77.209
 20792.9583,"Mumbai, Maharashtra",Maharashtra,Fraud,18.975,72.8258
 20792.9583,"Lucknow, Uttar Pradesh",Uttar Pradesh,Murder,26.85,80.9167
 20792.9583,"Bhongir, Andhra Pradesh",Andhra Pradesh,Drug Offense,17.5108,78.8889
-20792.9792,"Tirupati, Andhra Pradesh",Andhra Pradesh,Murder,13.65,79.4167
 20792.9792,"Chhat, Punjab",Punjab,Assault,30.6111,76.7918
 20792.9896,"Rampurhat, West Bengal",West Bengal,Sexual violence,24.1667,87.7833
 20792.9896,"Bilaspur, Chhattisgarh",Chhattisgarh,Drug Offense,22.0833,82.15
@@ -1865,7 +1809,6 @@ t,place,state,category,lat,lon
 20793.1250,"Hyderabad, Telangana",Telangana,Assault,17.3753,78.4744
 20793.1562,"Jabalpur, Madhya Pradesh",Madhya Pradesh,Fraud,23.1667,79.95
 20793.2292,"Hazaribag, Jharkhand",Jharkhand,Murder,23.9833,85.35
-20793.2396,"Hyderabad, Telangana",Telangana,Cyber Crime,17.3753,78.4744
 20793.2500,Delhi,Delhi,Kidnapping,28.6139,77.209
 20793.2708,"Indore, Madhya Pradesh",Madhya Pradesh,Fraud,22.7167,75.8333
 20793.3021,"Bengaluru, Karnataka",Karnataka,Theft,12.9833,77.5833
@@ -1946,7 +1889,6 @@ t,place,state,category,lat,lon
 20793.8229,"Mauli, Rajasthan",Rajasthan,Robbery,24.7833,73.9833
 20793.8229,"Hyderabad, Telangana",Telangana,Drug Offense,17.3753,78.4744
 20793.8229,"Karnal, Haryana",Haryana,Burglary,29.6833,76.9833
-20793.8229,Haryana,Haryana,Theft,29.6161,76.9806
 20793.8333,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20793.8333,"Bhubaneswar, Odisha",Odisha,Sexual violence,20.2333,85.8333
 20793.8333,"Pune, Maharashtra",Maharashtra,Cyber Crime,18.5333,73.8667
@@ -1955,7 +1897,6 @@ t,place,state,category,lat,lon
 20793.8438,"Pune, Maharashtra",Maharashtra,Fraud,18.5333,73.8667
 20793.8438,"Palghar, Maharashtra",Maharashtra,Murder,19.6833,72.75
 20793.8438,"Sonarpur, West Bengal",West Bengal,Murder,22.4333,88.4167
-20793.8438,"Ayodhya, Uttar Pradesh",Uttar Pradesh,Robbery,26.8,82.2
 20793.8438,Delhi,Delhi,Murder,28.6139,77.209
 20793.8542,"Ahmedabad, Gujarat",Gujarat,Murder,23.0333,72.6167
 20793.8542,"Ludhiana, Punjab",Punjab,Murder,30.9,75.85
@@ -1985,7 +1926,6 @@ t,place,state,category,lat,lon
 20793.9167,"Pimpri, Maharashtra",Maharashtra,Murder,17.4833,75.0
 20793.9167,"Hyderabad, Telangana",Telangana,Assault,17.3753,78.4744
 20793.9167,"Mangaluru, Karnataka",Karnataka,Sexual violence,12.8639,74.8353
-20793.9167,"Ahmedabad, Gujarat",Gujarat,Drug Offense,23.0333,72.6167
 20793.9271,"Tirupati, Andhra Pradesh",Andhra Pradesh,Theft,13.65,79.4167
 20793.9375,Delhi,Delhi,Assault,28.6139,77.209
 20793.9375,"Surat, Gujarat",Gujarat,Murder,20.9667,72.9
@@ -2002,7 +1942,6 @@ t,place,state,category,lat,lon
 20793.9896,"Pratapgarh, Uttar Pradesh",Uttar Pradesh,Murder,25.9333,81.9833
 20794.0000,"Lucknow, Uttar Pradesh",Uttar Pradesh,Robbery,26.85,80.9167
 20794.0104,Delhi,Delhi,Fraud,28.6139,77.209
-20794.0312,"Pune, Maharashtra",Maharashtra,Domestic Violence,18.5333,73.8667
 20794.0312,"Mumbai, Maharashtra",Maharashtra,Drug Offense,18.975,72.8258
 20794.0312,Bihar,Bihar,Drug Offense,25.1833,85.5167
 20794.1042,Haryana,Haryana,Fraud,29.6161,76.9806
@@ -2011,7 +1950,6 @@ t,place,state,category,lat,lon
 20794.1146,"Mangaluru, Karnataka",Karnataka,Cyber Crime,12.8639,74.8353
 20794.1146,"Mangaluru, Karnataka",Karnataka,Snatching,12.8639,74.8353
 20794.1458,"Bhubaneswar, Odisha",Odisha,Theft,20.2333,85.8333
-20794.1458,Delhi,Delhi,Drug Offense,28.6139,77.209
 20794.1562,Telangana,Telangana,Kidnapping,18.0,79.5
 20794.1562,"Dhubri, Assam",Assam,Assault,26.0333,89.9667
 20794.1875,"Shivamogga, Karnataka",Karnataka,Fraud,13.9222,75.5736
@@ -2035,7 +1973,6 @@ t,place,state,category,lat,lon
 20794.3958,"Lucknow, Uttar Pradesh",Uttar Pradesh,Theft,26.85,80.9167
 20794.3958,"Lucknow, Uttar Pradesh",Uttar Pradesh,Assault,26.85,80.9167
 20794.4062,"Ludhiana, Punjab",Punjab,Cyber Crime,30.9,75.85
-20794.4167,"Bijnor, Uttar Pradesh",Uttar Pradesh,Robbery,29.15,78.2667
 20794.4167,Delhi,Delhi,Sexual violence,28.6139,77.209
 20794.4167,"Jabalpur, Madhya Pradesh",Madhya Pradesh,Theft,23.1667,79.95
 20794.4167,"Surat, Gujarat",Gujarat,Drug Offense,20.9667,72.9
@@ -2044,10 +1981,8 @@ t,place,state,category,lat,lon
 20794.4271,"Kaitha, Madhya Pradesh",Madhya Pradesh,Murder,23.2333,76.0167
 20794.4375,Haryana,Haryana,Assault,29.6161,76.9806
 20794.4479,"Mumbai, Maharashtra",Maharashtra,Fraud,18.975,72.8258
-20794.4583,"Baripada, Odisha",Odisha,Murder,21.935,86.7214
 20794.4688,"Daringbadi, Odisha",Odisha,Kidnapping,19.9,84.1333
 20794.4688,"Tirupati, Andhra Pradesh",Andhra Pradesh,Assault,13.65,79.4167
-20794.4792,Delhi,Delhi,Murder,28.6139,77.209
 20794.4792,"Surat, Gujarat",Gujarat,Murder,20.9667,72.9
 20794.4792,"Mumbai, Maharashtra",Maharashtra,Fraud,18.975,72.8258
 20794.4896,"Hyderabad, Telangana",Telangana,Murder,17.3753,78.4744
@@ -2059,7 +1994,7 @@ t,place,state,category,lat,lon
 20794.4896,"Surendranagar, Gujarat",Gujarat,Murder,22.7,71.6833
 20794.5000,"Paralakhemundi, Andhra Pradesh",Andhra Pradesh,Fraud,18.7833,84.1
 20794.5104,Delhi,Delhi,Kidnapping,28.6139,77.209
-20794.5104,"Kopaganj, Uttar Pradesh",Uttar Pradesh,Murder,26.0233,83.5658
+20794.5104,"Kopaganj, Uttar Pradesh",Uttar Pradesh,Assault,26.0233,83.5658
 20794.5208,"Himachal, Uttarakhand",Uttarakhand,Fraud,30.0,80.0
 20794.5312,"Panaji, Goa",Goa,Sexual violence,15.4833,73.8333
 20794.5312,"Aurad, Karnataka",Karnataka,Murder,18.25,77.4333
@@ -2086,7 +2021,6 @@ t,place,state,category,lat,lon
 20794.6146,"Manchar, Maharashtra",Maharashtra,Kidnapping,19.0,73.9333
 20794.6250,"Ahmedabad, Gujarat",Gujarat,Drug Offense,23.0333,72.6167
 20794.6250,"Surgana, Maharashtra",Maharashtra,Murder,20.5667,73.6167
-20794.6354,"Vadodara, Gujarat",Gujarat,Kidnapping,22.3,73.2
 20794.6458,"Bengaluru, Karnataka",Karnataka,Murder,12.9833,77.5833
 20794.6458,"Mumbai, Maharashtra",Maharashtra,Arms Act,18.975,72.8258
 20794.6562,Chhattisgarh,Chhattisgarh,Cyber Crime,21.5,81.75
@@ -2158,7 +2092,6 @@ t,place,state,category,lat,lon
 20794.8542,"Bengaluru, Karnataka",Karnataka,Fraud,12.9833,77.5833
 20794.8542,"Raipur, Chhattisgarh",Chhattisgarh,Sexual violence,21.2333,81.6333
 20794.8542,"Hyderabad, Telangana",Telangana,Assault,17.3753,78.4744
-20794.8646,"Hyderabad, Telangana",Telangana,Murder,17.3753,78.4744
 20794.8646,"Lucknow, Uttar Pradesh",Uttar Pradesh,Robbery,26.85,80.9167
 20794.8646,"Amritsar, Punjab",Punjab,Murder,31.6331,74.8656
 20794.8854,"Tumakuru, Karnataka",Karnataka,Cyber Crime,13.3422,77.1017
@@ -2170,7 +2103,6 @@ t,place,state,category,lat,lon
 20794.9062,"Patna, Bihar",Bihar,Burglary,25.6,85.1167
 20794.9167,"Jalandhar, Punjab",Punjab,Drug Offense,31.3256,75.5792
 20794.9167,Delhi,Delhi,Murder,28.6139,77.209
-20794.9167,Haryana,Haryana,Assault,29.6161,76.9806
 20794.9271,"Nigohan, Uttar Pradesh",Uttar Pradesh,Kidnapping,26.5667,81.0167
 20794.9271,"Hyderabad, Telangana",Telangana,Assault,17.3753,78.4744
 20794.9583,"Rourkela, Odisha",Odisha,Sexual violence,22.2,84.8833
@@ -2204,12 +2136,10 @@ t,place,state,category,lat,lon
 20795.0833,"Varanasi, Uttar Pradesh",Uttar Pradesh,Murder,25.3333,83.0
 20795.0833,"Patiala, Punjab",Punjab,Robbery,30.3267,76.4003
 20795.0833,"Ropar, Punjab",Punjab,Murder,30.9664,76.5331
-20795.0938,"Jalgaon, Maharashtra",Maharashtra,Murder,17.75,73.1833
 20795.1042,"Lohgarh, Punjab",Punjab,Murder,30.6432,76.8155
 20795.1042,Delhi,Delhi,Theft,28.6139,77.209
 20795.1146,"Mumbai, Maharashtra",Maharashtra,Arms Act,18.975,72.8258
 20795.1250,"Satara, Maharashtra",Maharashtra,Robbery,17.6833,73.9833
-20795.1354,Delhi,Delhi,Theft,28.6139,77.209
 20795.1354,"Dhanwar, Jharkhand",Jharkhand,Robbery,24.4167,85.9833
 20795.1562,"Hyderabad, Telangana",Telangana,Fraud,17.3753,78.4744
 20795.1562,"Pune, Maharashtra",Maharashtra,Cyber Crime,18.5333,73.8667
@@ -2237,9 +2167,7 @@ t,place,state,category,lat,lon
 20795.3854,"Hyderabad, Telangana",Telangana,Assault,17.3753,78.4744
 20795.3854,"Samastipur, Bihar",Bihar,Robbery,25.85,85.7833
 20795.3854,"Indore, Madhya Pradesh",Madhya Pradesh,Assault,22.7167,75.8333
-20795.3958,"Bengaluru, Karnataka",Karnataka,Murder,12.9833,77.5833
 20795.3958,"Mohali, Madhya Pradesh",Madhya Pradesh,Assault,24.1492,78.9817
-20795.3958,Delhi,Delhi,Robbery,28.6139,77.209
 20795.3958,"Bhubaneswar, Odisha",Odisha,Sexual violence,20.2333,85.8333
 20795.4062,"Bengaluru, Karnataka",Karnataka,Murder,12.9833,77.5833
 20795.4167,"Dera Bassi, Punjab",Punjab,Theft,30.5888,76.8456
@@ -2265,14 +2193,12 @@ t,place,state,category,lat,lon
 20795.4896,"Hyderabad, Telangana",Telangana,Assault,17.3753,78.4744
 20795.5000,Delhi,Delhi,Fraud,28.6139,77.209
 20795.5000,"Aluva, Kerala",Kerala,Sexual violence,10.1092,76.3644
-20795.5104,"Indore, Madhya Pradesh",Madhya Pradesh,Assault,22.7167,75.8333
 20795.5208,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20795.5208,"Bhavani, Tamil Nadu",Tamil Nadu,Murder,11.45,77.6833
 20795.5208,"Kannauj, Uttar Pradesh",Uttar Pradesh,Murder,27.0546,79.922
 20795.5312,"Indore, Madhya Pradesh",Madhya Pradesh,Sexual violence,22.7167,75.8333
 20795.5312,"Kannur, Kerala",Kerala,Sexual violence,11.8667,75.3653
 20795.5417,"Margao, Goa",Goa,Sexual violence,15.3,73.95
-20795.5417,"Mohali, Madhya Pradesh",Madhya Pradesh,Drug Offense,24.1492,78.9817
 20795.5521,Delhi,Delhi,Sexual violence,28.6139,77.209
 20795.5521,"Indore, Madhya Pradesh",Madhya Pradesh,Sexual violence,22.7167,75.8333
 20795.5625,"Pune, Maharashtra",Maharashtra,Sexual violence,18.5333,73.8667
@@ -2284,14 +2210,13 @@ t,place,state,category,lat,lon
 20795.5625,"Ballia, Bihar",Bihar,Murder,25.75,84.1667
 20795.5729,"Guwahati, Assam",Assam,Murder,26.1833,91.7333
 20795.5833,Delhi,Delhi,Murder,28.6139,77.209
-20795.5938,"Bengaluru, Karnataka",Karnataka,Assault,12.9833,77.5833
 20795.5938,"Kolkata, West Bengal",West Bengal,Sexual violence,22.5697,88.3697
 20795.5938,Delhi,Delhi,Fraud,28.6139,77.209
 20795.5938,"Indore, Madhya Pradesh",Madhya Pradesh,Sexual violence,22.7167,75.8333
 20795.5938,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20795.5938,"Kolkata, West Bengal",West Bengal,Sexual violence,22.5697,88.3697
 20795.5938,"Nagpur, Maharashtra",Maharashtra,Fraud,21.15,79.1
-20795.6042,"Mohali, Madhya Pradesh",Madhya Pradesh,Kidnapping,24.1492,78.9817
+20795.6042,"Mohali, Madhya Pradesh",Madhya Pradesh,Drug Offense,24.1492,78.9817
 20795.6042,"Dehradun, Uttarakhand",Uttarakhand,Murder,30.3167,78.0333
 20795.6042,Delhi,Delhi,Theft,28.6139,77.209
 20795.6146,"Vadodara, Gujarat",Gujarat,Fraud,22.3,73.2
@@ -2303,7 +2228,6 @@ t,place,state,category,lat,lon
 20795.6562,Delhi,Delhi,Robbery,28.6139,77.209
 20795.6562,Delhi,Delhi,Arms Act,28.6139,77.209
 20795.6562,"Sonegaon, Maharashtra",Maharashtra,Sexual violence,18.5667,75.4167
-20795.6667,Delhi,Delhi,Robbery,28.6139,77.209
 20795.6667,"Kulgam, Jammu And Kashmir",Jammu And Kashmir,Drug Offense,33.65,75.0167
 20795.6771,Delhi,Delhi,Drug Offense,28.6139,77.209
 20795.6979,"Bengaluru, Karnataka",Karnataka,Drug Offense,12.9833,77.5833
@@ -2315,7 +2239,7 @@ t,place,state,category,lat,lon
 20795.7083,"Muzaffarpur, Bihar",Bihar,Murder,26.1167,85.4
 20795.7188,"North Tripura, Tripura",Tripura,Sexual violence,24.0,92.0
 20795.7188,"Mumbai, Maharashtra",Maharashtra,Fraud,18.975,72.8258
-20795.7188,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
+20795.7188,"Mumbai, Maharashtra",Maharashtra,Kidnapping,18.975,72.8258
 20795.7188,"Benaulim, Goa",Goa,Robbery,15.25,73.9167
 20795.7292,"Chittorgarh, Rajasthan",Rajasthan,Murder,24.5,74.5
 20795.7292,Delhi,Delhi,Theft,28.6139,77.209
@@ -2390,7 +2314,6 @@ t,place,state,category,lat,lon
 20795.9688,"Bhubaneswar, Odisha",Odisha,Fraud,20.2333,85.8333
 20795.9688,"Chennai, Tamil Nadu",Tamil Nadu,Fraud,13.0833,80.2833
 20795.9688,"Vyara, Gujarat",Gujarat,Assault,21.1167,73.4
-20795.9688,"Kolhapur, Maharashtra",Maharashtra,Murder,16.7,74.2167
 20795.9688,Delhi,Delhi,Assault,28.6139,77.209
 20795.9688,Delhi,Delhi,Murder,28.6139,77.209
 20795.9792,"Varanasi, Uttar Pradesh",Uttar Pradesh,Fraud,25.3333,83.0
@@ -2404,7 +2327,7 @@ t,place,state,category,lat,lon
 20796.0208,"Hyderabad, Telangana",Telangana,Drug Offense,17.3753,78.4744
 20796.0312,"Mangaluru, Karnataka",Karnataka,Theft,12.8639,74.8353
 20796.0312,"Avadi, Tamil Nadu",Tamil Nadu,Fraud,13.1156,80.1017
-20796.0625,Delhi,Delhi,Murder,28.6139,77.209
+20796.0625,Delhi,Delhi,Assault,28.6139,77.209
 20796.0729,"Mysuru, Karnataka",Karnataka,Assault,12.3072,76.6497
 20796.0833,"Machhrauli, Haryana",Haryana,Murder,28.4667,76.65
 20796.0833,"Ludhiana, Punjab",Punjab,Fraud,30.9,75.85
@@ -2415,12 +2338,10 @@ t,place,state,category,lat,lon
 20796.1250,"Nagri, Jharkhand",Jharkhand,Murder,23.3333,85.1833
 20796.1250,"Ghatampur, Uttar Pradesh",Uttar Pradesh,Murder,26.1667,80.1667
 20796.1250,"Jaipur, Rajasthan",Rajasthan,Murder,26.9167,75.8167
-20796.1354,Delhi,Delhi,Drug Offense,28.6139,77.209
 20796.1562,Delhi,Delhi,Sexual violence,28.6139,77.209
 20796.1562,Delhi,Delhi,Assault,28.6139,77.209
 20796.1667,Delhi,Delhi,Murder,28.6139,77.209
 20796.1667,"Ludhiana, Punjab",Punjab,Murder,30.9,75.85
-20796.2083,Delhi,Delhi,Drug Offense,28.6139,77.209
 20796.2188,"Chalisgaon, Maharashtra",Maharashtra,Murder,20.4667,75.0167
 20796.2188,"Patna, Bihar",Bihar,Murder,25.6,85.1167
 20796.2292,"Sopore, Jammu And Kashmir",Jammu And Kashmir,Assault,34.3,74.4667
@@ -2461,7 +2382,6 @@ t,place,state,category,lat,lon
 20796.4688,"Shahpur, Uttar Pradesh",Uttar Pradesh,Murder,29.35,77.55
 20796.4792,"Kanpur, Uttar Pradesh",Uttar Pradesh,Theft,26.4667,80.35
 20796.4792,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
-20796.4792,Delhi,Delhi,Murder,28.6139,77.209
 20796.4792,"Kolkata, West Bengal",West Bengal,Sexual violence,22.5697,88.3697
 20796.4792,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20796.4896,"Jabalpur, Madhya Pradesh",Madhya Pradesh,Cyber Crime,23.1667,79.95
@@ -2471,7 +2391,7 @@ t,place,state,category,lat,lon
 20796.4896,"Ernakulam, Kerala",Kerala,Sexual violence,9.9833,76.2833
 20796.4896,"Digboi, Assam",Assam,Theft,27.3833,95.6181
 20796.4896,"Bettiah, Bihar",Bihar,Sexual violence,26.8,84.5
-20796.5000,"Ahmedabad, Gujarat",Gujarat,Kidnapping,23.0333,72.6167
+20796.5000,"Ahmedabad, Gujarat",Gujarat,Drug Offense,23.0333,72.6167
 20796.5208,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20796.5208,Delhi,Delhi,Sexual violence,28.6139,77.209
 20796.5208,"Jalandhar, Punjab",Punjab,Murder,31.3256,75.5792
@@ -2515,8 +2435,6 @@ t,place,state,category,lat,lon
 20796.6771,"Majalgaon, Maharashtra",Maharashtra,Assault,19.15,76.2333
 20796.6771,"Mumbai, Maharashtra",Maharashtra,Sexual violence,18.975,72.8258
 20796.6771,Delhi,Delhi,Murder,28.6139,77.209
-20796.6771,"Assagao, Goa",Goa,Assault,15.6,73.75
-20796.6979,"Ludhiana, Punjab",Punjab,Assault,30.9,75.85
 20796.6979,"Ahmedabad, Gujarat",Gujarat,Drug Offense,23.0333,72.6167
 20796.6979,Delhi,Delhi,Sexual violence,28.6139,77.209
 20796.6979,"Raipur, Chhattisgarh",Chhattisgarh,Fraud,21.2333,81.6333
@@ -2567,22 +2485,20 @@ t,place,state,category,lat,lon
 20796.8229,"Ludhiana, Punjab",Punjab,Assault,30.9,75.85
 20796.8333,"Rohtak, Haryana",Haryana,Murder,28.9,76.5667
 20796.8333,"Jaipur, Rajasthan",Rajasthan,Assault,26.9167,75.8167
-20796.8438,"Aizawl, Mizoram",Mizoram,Assault,23.7244,92.7175
 20796.8438,"Lucknow, Uttar Pradesh",Uttar Pradesh,Domestic Violence,26.85,80.9167
 20796.8542,Bihar,Bihar,Sexual violence,25.1833,85.5167
 20796.8542,"Kottayam, Kerala",Kerala,Murder,11.8333,75.5667
 20796.8646,Delhi,Delhi,Robbery,28.6139,77.209
-20796.8646,"Hazaribag, Jharkhand",Jharkhand,Murder,23.9833,85.35
 20796.8646,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20796.8646,"Kittur, Karnataka",Karnataka,Murder,15.6,74.8
 20796.8958,"Kolkata, West Bengal",West Bengal,Murder,22.5697,88.3697
 20796.8958,"Prem Nagar, Uttar Pradesh",Uttar Pradesh,Theft,27.0381,79.3461
 20796.8958,"Deoghar, Jharkhand",Jharkhand,Kidnapping,24.4833,86.7
 20796.8958,"Belagavi, Karnataka",Karnataka,Fraud,15.8667,74.5
-20796.9062,"Safakadal, Jammu And Kashmir",Jammu And Kashmir,Kidnapping,34.0917,74.7861
+20796.9062,"Safakadal, Jammu And Kashmir",Jammu And Kashmir,Drug Offense,34.0917,74.7861
 20796.9167,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Murder,28.6667,77.4333
 20796.9167,"Mumbai, Maharashtra",Maharashtra,Arms Act,18.975,72.8258
-20796.9167,"Sulur, Tamil Nadu",Tamil Nadu,Kidnapping,11.0333,77.1333
+20796.9167,"Sulur, Tamil Nadu",Tamil Nadu,Drug Offense,11.0333,77.1333
 20796.9167,"Fatehabad, Uttar Pradesh",Uttar Pradesh,Assault,27.0167,78.3167
 20796.9167,"Varanasi, Uttar Pradesh",Uttar Pradesh,Fraud,25.3333,83.0
 20796.9167,"Shahjahanpur, Uttar Pradesh",Uttar Pradesh,Sexual violence,27.8833,79.9167
@@ -2628,7 +2544,6 @@ t,place,state,category,lat,lon
 20797.1458,"Jagalur, Karnataka",Karnataka,Fraud,14.5333,76.35
 20797.1667,"Chatra, West Bengal",West Bengal,Drug Offense,24.3833,87.85
 20797.1875,"Margao, Goa",Goa,Burglary,15.3,73.95
-20797.1875,"Anjuna, Goa",Goa,Assault,15.5833,73.7333
 20797.1979,"Patna, Bihar",Bihar,Murder,25.6,85.1167
 20797.2292,"Mumbai, Maharashtra",Maharashtra,Kidnapping,18.975,72.8258
 20797.2604,"Guwahati, Assam",Assam,Assault,26.1833,91.7333
@@ -2653,7 +2568,6 @@ t,place,state,category,lat,lon
 20797.4062,"Belgaum, Karnataka",Karnataka,Assault,15.8667,74.5
 20797.4062,Bihar,Bihar,Murder,25.1833,85.5167
 20797.4375,"Anandapur, West Bengal",West Bengal,Murder,26.3689,89.8592
-20797.4375,"Jabalpur, Madhya Pradesh",Madhya Pradesh,Theft,23.1667,79.95
 20797.4375,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20797.4375,"Kanpur, Uttar Pradesh",Uttar Pradesh,Murder,26.4667,80.35
 20797.4375,"Indore, Madhya Pradesh",Madhya Pradesh,Sexual violence,22.7167,75.8333
@@ -2663,7 +2577,7 @@ t,place,state,category,lat,lon
 20797.4479,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Murder,28.6667,77.4333
 20797.4583,"Bhubaneswar, Odisha",Odisha,Cyber Crime,20.2333,85.8333
 20797.4583,"Indore, Madhya Pradesh",Madhya Pradesh,Sexual violence,22.7167,75.8333
-20797.4583,"Habibganj, Madhya Pradesh",Madhya Pradesh,Kidnapping,23.2333,77.45
+20797.4583,"Habibganj, Madhya Pradesh",Madhya Pradesh,Drug Offense,23.2333,77.45
 20797.4583,"Mumbai, Maharashtra",Maharashtra,Kidnapping,18.975,72.8258
 20797.4688,"Lucknow, Uttar Pradesh",Uttar Pradesh,Kidnapping,26.85,80.9167
 20797.4688,"Anantnag, Jammu And Kashmir",Jammu And Kashmir,Murder,33.7333,75.15
@@ -2691,7 +2605,6 @@ t,place,state,category,lat,lon
 20797.5833,"Hyderabad, Telangana",Telangana,Fraud,17.3753,78.4744
 20797.5938,"Dhule, Maharashtra",Maharashtra,Fraud,20.9,74.7833
 20797.5938,"Lucknow, Uttar Pradesh",Uttar Pradesh,Assault,26.85,80.9167
-20797.5938,"Amritsar, Punjab",Punjab,Murder,31.6331,74.8656
 20797.6042,"Jaipur, Rajasthan",Rajasthan,Fraud,26.9167,75.8167
 20797.6042,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20797.6042,Delhi,Delhi,Cyber Crime,28.6139,77.209
@@ -2716,7 +2629,6 @@ t,place,state,category,lat,lon
 20797.7083,Bihar,Bihar,Cyber Crime,25.1833,85.5167
 20797.7083,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20797.7188,Delhi,Delhi,Assault,28.6139,77.209
-20797.7188,"Amritsar, Punjab",Punjab,Murder,31.6331,74.8656
 20797.7188,"Hardoi, Uttar Pradesh",Uttar Pradesh,Murder,27.4167,80.1167
 20797.7188,"Jagdalpur, Chhattisgarh",Chhattisgarh,Fraud,19.0667,82.0333
 20797.7188,Delhi,Delhi,Cyber Crime,28.6139,77.209
@@ -2776,7 +2688,6 @@ t,place,state,category,lat,lon
 20797.8750,"Mumbai, Maharashtra",Maharashtra,Fraud,18.975,72.8258
 20797.8750,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20797.8750,"Bhopal, Madhya Pradesh",Madhya Pradesh,Fraud,23.2667,77.4
-20797.8750,"Patna, Bihar",Bihar,Robbery,25.6,85.1167
 20797.8854,"Ramgarh, Rajasthan",Rajasthan,Murder,27.6,76.8167
 20797.8854,"Mimisal, Tamil Nadu",Tamil Nadu,Murder,9.9333,79.1667
 20797.8854,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
@@ -2808,16 +2719,15 @@ t,place,state,category,lat,lon
 20797.9792,"Mohali, Madhya Pradesh",Madhya Pradesh,Assault,24.1492,78.9817
 20797.9792,"Bhopal, Madhya Pradesh",Madhya Pradesh,Sexual violence,23.2667,77.4
 20797.9896,"Palghar, Maharashtra",Maharashtra,Assault,19.6833,72.75
-20797.9896,"Bhopal, Madhya Pradesh",Madhya Pradesh,Kidnapping,23.2667,77.4
+20797.9896,"Bhopal, Madhya Pradesh",Madhya Pradesh,Drug Offense,23.2667,77.4
 20797.9896,"Mumbai, Maharashtra",Maharashtra,Cyber Crime,18.975,72.8258
-20798.0000,"Allahabad, Uttar Pradesh",Uttar Pradesh,Robbery,25.45,81.85
 20798.0208,Puducherry,Puducherry,Sexual violence,11.93,79.83
 20798.0312,"Palani, Tamil Nadu",Tamil Nadu,Burglary,10.4667,77.5333
 20798.0417,"Chennai, Tamil Nadu",Tamil Nadu,Fraud,13.0833,80.2833
-20798.0417,"Chintadripet, Tamil Nadu",Tamil Nadu,Kidnapping,13.0744,80.2714
+20798.0417,"Chintadripet, Tamil Nadu",Tamil Nadu,Drug Offense,13.0744,80.2714
 20798.0521,"Chennai, Tamil Nadu",Tamil Nadu,Fraud,13.0833,80.2833
 20798.0625,"Khunti, Jharkhand",Jharkhand,Sexual violence,23.0833,85.2833
-20798.0729,"Bengaluru, Karnataka",Karnataka,Kidnapping,12.9833,77.5833
+20798.0729,"Bengaluru, Karnataka",Karnataka,Drug Offense,12.9833,77.5833
 20798.0729,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20798.0833,"Mumbai, Maharashtra",Maharashtra,Fraud,18.975,72.8258
 20798.0938,Delhi,Delhi,Assault,28.6139,77.209
@@ -2852,8 +2762,7 @@ t,place,state,category,lat,lon
 20798.3958,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20798.4062,"Taj Mahal, Uttar Pradesh",Uttar Pradesh,Robbery,27.1667,78.05
 20798.4167,"Indore, Madhya Pradesh",Madhya Pradesh,Murder,22.7167,75.8333
-20798.4271,Delhi,Delhi,Drug Offense,28.6139,77.209
-20798.4271,Delhi,Delhi,Murder,28.6139,77.209
+20798.4271,Delhi,Delhi,Assault,28.6139,77.209
 20798.4271,"Hardoi, Uttar Pradesh",Uttar Pradesh,Murder,27.4167,80.1167
 20798.4271,"Malappuram, Andaman And Nicobar Islands",Andaman And Nicobar Islands,Sexual violence,11.7833,92.7167
 20798.4271,"Bulandshahr, Uttar Pradesh",Uttar Pradesh,Murder,28.4,77.85
@@ -2883,7 +2792,7 @@ t,place,state,category,lat,lon
 20798.5833,"Guwahati, Assam",Assam,Assault,26.1833,91.7333
 20798.5833,"Mumbai, Maharashtra",Maharashtra,Fraud,18.975,72.8258
 20798.5833,"Guwahati, Assam",Assam,Assault,26.1833,91.7333
-20798.5833,Delhi,Delhi,Kidnapping,28.6139,77.209
+20798.5833,Delhi,Delhi,Drug Offense,28.6139,77.209
 20798.5833,"Pune, Maharashtra",Maharashtra,Assault,18.5333,73.8667
 20798.6042,"Govindpura, Rajasthan",Rajasthan,Murder,26.9501,75.7022
 20798.6042,"Alwar, Rajasthan",Rajasthan,Murder,27.5667,76.6
@@ -2906,6 +2815,7 @@ t,place,state,category,lat,lon
 20798.6875,"Pune, Maharashtra",Maharashtra,Murder,18.5333,73.8667
 20798.6979,"Pune, Maharashtra",Maharashtra,Sexual violence,18.5333,73.8667
 20798.7083,"Pune, Maharashtra",Maharashtra,Sexual violence,18.5333,73.8667
+20798.7083,Delhi,Delhi,Murder,28.6139,77.209
 20798.7083,Delhi,Delhi,Theft,28.6139,77.209
 20798.7083,"Faridabad, Haryana",Haryana,Murder,28.4333,77.3167
 20798.7083,"Ballia, Bihar",Bihar,Murder,25.75,84.1667
@@ -2929,7 +2839,6 @@ t,place,state,category,lat,lon
 20798.7292,Delhi,Delhi,Arms Act,28.6139,77.209
 20798.7292,Delhi,Delhi,Drug Offense,28.6139,77.209
 20798.7500,"Pratapgarh, Uttar Pradesh",Uttar Pradesh,Murder,25.9333,81.9833
-20798.7500,"Koraput, Odisha",Odisha,Assault,18.8167,82.7167
 20798.7604,"Mumbai, Maharashtra",Maharashtra,Drug Offense,18.975,72.8258
 20798.7708,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20798.7708,"Shahapur, Maharashtra",Maharashtra,Murder,19.45,73.3333
@@ -2950,16 +2859,14 @@ t,place,state,category,lat,lon
 20798.8229,"Yercaud, Tamil Nadu",Tamil Nadu,Murder,11.7667,78.2333
 20798.8229,"Hyderabad, Telangana",Telangana,Fraud,17.3753,78.4744
 20798.8333,"Ambattur, Tamil Nadu",Tamil Nadu,Murder,13.0983,80.1622
-20798.8333,"Secunderabad, Telangana",Telangana,Assault,17.45,78.5
 20798.8333,"Pune, Maharashtra",Maharashtra,Assault,18.5333,73.8667
 20798.8438,"Kolkata, West Bengal",West Bengal,Assault,22.5697,88.3697
 20798.8542,"Jaipur, Rajasthan",Rajasthan,Murder,26.9167,75.8167
-20798.8646,"Raipur, Chhattisgarh",Chhattisgarh,Murder,21.2333,81.6333
 20798.8646,"Mumbai, Maharashtra",Maharashtra,Cyber Crime,18.975,72.8258
 20798.8646,"Hyderabad, Telangana",Telangana,Cyber Crime,17.3753,78.4744
 20798.8646,"Rourkela, Odisha",Odisha,Theft,22.2,84.8833
 20798.8750,"Maharajganj, Bihar",Bihar,Sexual violence,26.1167,84.4833
-20798.8750,"Ahmedabad, Gujarat",Gujarat,Kidnapping,23.0333,72.6167
+20798.8750,"Ahmedabad, Gujarat",Gujarat,Drug Offense,23.0333,72.6167
 20798.8750,"Jodhpur, Rajasthan",Rajasthan,Murder,26.2867,73.03
 20798.8750,"Indira Nagar, Tamil Nadu",Tamil Nadu,Murder,12.9967,80.2531
 20798.8750,"Shiv, Rajasthan",Rajasthan,Murder,26.1833,71.25
@@ -2996,7 +2903,6 @@ t,place,state,category,lat,lon
 20798.9896,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Assault,28.6667,77.4333
 20798.9896,Delhi,Delhi,Kidnapping,28.6139,77.209
 20798.9896,Delhi,Delhi,Drug Offense,28.6139,77.209
-20799.0000,Delhi,Delhi,Theft,28.6139,77.209
 20799.0000,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
 20799.0000,"Pune, Maharashtra",Maharashtra,Drug Offense,18.5333,73.8667
 20799.0104,"Jalandhar, Punjab",Punjab,Sexual violence,31.3256,75.5792
@@ -3020,7 +2926,7 @@ t,place,state,category,lat,lon
 20799.1771,"Mangaluru, Karnataka",Karnataka,Fraud,12.8639,74.8353
 20799.2188,"Lucknow, Uttar Pradesh",Uttar Pradesh,Murder,26.85,80.9167
 20799.2188,"Guwahati, Assam",Assam,Fraud,26.1833,91.7333
-20799.2396,"Meerut, Uttar Pradesh",Uttar Pradesh,Murder,28.9833,77.7
+20799.2396,"Meerut, Uttar Pradesh",Uttar Pradesh,Fraud,28.9833,77.7
 20799.2396,"Channagiri, Karnataka",Karnataka,Cyber Crime,14.0333,75.9333
 20799.2396,"Hubballi, Karnataka",Karnataka,Murder,15.35,75.1667
 20799.2708,"Ludhiana, Punjab",Punjab,Theft,30.9,75.85
@@ -3060,7 +2966,6 @@ t,place,state,category,lat,lon
 20799.4792,"Jalandhar, Punjab",Punjab,Assault,31.3256,75.5792
 20799.4792,"Surat, Gujarat",Gujarat,Kidnapping,20.9667,72.9
 20799.4896,"Dombivli, Maharashtra",Maharashtra,Sexual violence,19.2167,73.0833
-20799.4896,Delhi,Delhi,Murder,28.6139,77.209
 20799.4896,"Bhubaneswar, Odisha",Odisha,Fraud,20.2333,85.8333
 20799.4896,"Kozhikode, Kerala",Kerala,Sexual violence,11.25,75.7667
 20799.5000,"Dombivli, Maharashtra",Maharashtra,Sexual violence,19.2167,73.0833
@@ -3108,12 +3013,10 @@ t,place,state,category,lat,lon
 20799.6667,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20799.6771,"Bicholim, Goa",Goa,Robbery,15.6,73.95
 20799.6875,"Dombivli, Maharashtra",Maharashtra,Sexual violence,19.2167,73.0833
-20799.6875,"Bengaluru, Karnataka",Karnataka,Assault,12.9833,77.5833
 20799.6875,"Chennai, Tamil Nadu",Tamil Nadu,Assault,13.0833,80.2833
 20799.6979,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20799.6979,"Jammu, Jammu And Kashmir",Jammu And Kashmir,Drug Offense,32.7333,74.8667
 20799.6979,"Amethi, Uttar Pradesh",Uttar Pradesh,Assault,28.0167,81.05
-20799.6979,Delhi,Delhi,Robbery,28.6139,77.209
 20799.6979,"Kolkata, West Bengal",West Bengal,Theft,22.5697,88.3697
 20799.6979,"Ernakulam, Kerala",Kerala,Drug Offense,9.9833,76.2833
 20799.7083,"Poonamallee, Tamil Nadu",Tamil Nadu,Drug Offense,13.0483,80.1075
@@ -3155,14 +3058,12 @@ t,place,state,category,lat,lon
 20799.8333,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20799.8333,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20799.8438,"Jharia, Jharkhand",Jharkhand,Sexual violence,23.75,86.4
-20799.8438,"Raipur, Chhattisgarh",Chhattisgarh,Assault,21.2333,81.6333
-20799.8542,"Ramachandi, Odisha",Odisha,Assault,20.05,85.5833
 20799.8542,"Bhangar, Maharashtra",Maharashtra,Sexual violence,17.8333,73.25
 20799.8542,"Faridabad, Haryana",Haryana,Murder,28.4333,77.3167
+20799.8646,"Hazaribag, Jharkhand",Jharkhand,Murder,23.9833,85.35
 20799.8646,"Hazaribag, Jharkhand",Jharkhand,Assault,23.9833,85.35
 20799.8854,"Faridabad, Haryana",Haryana,Murder,28.4333,77.3167
 20799.8854,"Patiala, Punjab",Punjab,Robbery,30.3267,76.4003
-20799.8958,"Ballia, Bihar",Bihar,Domestic Violence,25.75,84.1667
 20799.8958,"Dehradun, Uttarakhand",Uttarakhand,Murder,30.3167,78.0333
 20799.9062,"Patna, Bihar",Bihar,Robbery,25.6,85.1167
 20799.9062,"Hyderabad, Telangana",Telangana,Drug Offense,17.3753,78.4744
@@ -3212,17 +3113,14 @@ t,place,state,category,lat,lon
 20800.1354,"Varanasi, Uttar Pradesh",Uttar Pradesh,Snatching,25.3333,83.0
 20800.1354,"Varanasi, Uttar Pradesh",Uttar Pradesh,Murder,25.3333,83.0
 20800.1458,"Bhopal, Madhya Pradesh",Madhya Pradesh,Sexual violence,23.2667,77.4
-20800.1458,Delhi,Delhi,Robbery,28.6139,77.209
 20800.1458,"Ludhiana, Punjab",Punjab,Murder,30.9,75.85
-20800.1458,Delhi,Delhi,Robbery,28.6139,77.209
-20800.1979,Delhi,Delhi,Drug Offense,28.6139,77.209
+20800.1458,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20800.1979,Delhi,Delhi,Drug Offense,28.6139,77.209
 20800.3021,"Palanpur, Gujarat",Gujarat,Drug Offense,24.1667,72.4333
 20800.3021,"Guwahati, Assam",Assam,Assault,26.1833,91.7333
 20800.3021,"Rajkot, Gujarat",Gujarat,Cyber Crime,22.3,70.7833
 20800.3021,"Bengaluru, Karnataka",Karnataka,Cyber Crime,12.9833,77.5833
 20800.3021,"Guwahati, Assam",Assam,Theft,26.1833,91.7333
-20800.3125,"Ahmedabad, Gujarat",Gujarat,Kidnapping,23.0333,72.6167
 20800.3542,"Faridabad, Haryana",Haryana,Assault,28.4333,77.3167
 20800.3542,"Rewari, Haryana",Haryana,Kidnapping,28.1833,76.6167
 20800.3542,"Patna, Bihar",Bihar,Cyber Crime,25.6,85.1167
@@ -3230,7 +3128,6 @@ t,place,state,category,lat,lon
 20800.3646,"Indore, Madhya Pradesh",Madhya Pradesh,Sexual violence,22.7167,75.8333
 20800.3646,"Satara, Maharashtra",Maharashtra,Cyber Crime,17.6833,73.9833
 20800.3854,"Guwahati, Assam",Assam,Drug Offense,26.1833,91.7333
-20800.3958,Delhi,Delhi,Robbery,28.6139,77.209
 20800.3958,"Bhopal, Madhya Pradesh",Madhya Pradesh,Sexual violence,23.2667,77.4
 20800.3958,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Theft,28.6667,77.4333
 20800.4062,Bihar,Bihar,Murder,25.1833,85.5167
@@ -3238,9 +3135,7 @@ t,place,state,category,lat,lon
 20800.4375,"Bali, Goa",Goa,Murder,15.1667,74.0333
 20800.4479,"Ludhiana, Punjab",Punjab,Robbery,30.9,75.85
 20800.4583,"Baliapal, Odisha",Odisha,Murder,21.6667,87.2833
-20800.4688,"Sonipat, Haryana",Haryana,Murder,28.9833,77.0167
 20800.4792,"Chennai, Tamil Nadu",Tamil Nadu,Sexual violence,13.0833,80.2833
-20800.4792,Delhi,Delhi,Assault,28.6139,77.209
 20800.4896,Bihar,Bihar,Murder,25.1833,85.5167
 20800.4896,"Mirzapur, Uttar Pradesh",Uttar Pradesh,Robbery,27.2494,79.3139
 20800.4896,"Kanpur, Uttar Pradesh",Uttar Pradesh,Murder,26.4667,80.35
@@ -3269,7 +3164,7 @@ t,place,state,category,lat,lon
 20800.6146,"Faridabad, Haryana",Haryana,Domestic Violence,28.4333,77.3167
 20800.6146,"Raipur, Chhattisgarh",Chhattisgarh,Robbery,21.2333,81.6333
 20800.6146,"Jodhpur, Rajasthan",Rajasthan,Murder,26.2867,73.03
-20800.6146,"Chaubepur, Uttar Pradesh",Uttar Pradesh,Robbery,26.6993,79.8662
+20800.6146,"Chaubepur, Uttar Pradesh",Uttar Pradesh,Theft,26.6993,79.8662
 20800.6250,"Dhule, Maharashtra",Maharashtra,Drug Offense,20.9,74.7833
 20800.6250,"Solapur, Maharashtra",Maharashtra,Murder,17.6833,75.9167
 20800.6354,"Kolkata, West Bengal",West Bengal,Assault,22.5697,88.3697
@@ -3305,7 +3200,6 @@ t,place,state,category,lat,lon
 20800.7604,"Mambakkam, Tamil Nadu",Tamil Nadu,Murder,12.8364,80.1689
 20800.7604,"Patna, Bihar",Bihar,Kidnapping,25.6,85.1167
 20800.7604,"Fatehpur, Uttar Pradesh",Uttar Pradesh,Kidnapping,25.9333,80.8
-20800.7604,"Jaipur, Rajasthan",Rajasthan,Drug Offense,26.9167,75.8167
 20800.7604,"Lucknow, Uttar Pradesh",Uttar Pradesh,Drug Offense,26.85,80.9167
 20800.7604,Haryana,Haryana,Murder,29.6161,76.9806
 20800.7812,"Jabalpur, Madhya Pradesh",Madhya Pradesh,Murder,23.1667,79.95
@@ -3343,7 +3237,6 @@ t,place,state,category,lat,lon
 20800.8750,"Devakottai, Tamil Nadu",Tamil Nadu,Kidnapping,9.95,78.8167
 20800.8854,"Jharia, Jharkhand",Jharkhand,Sexual violence,23.75,86.4
 20800.8854,Delhi,Delhi,Fraud,28.6139,77.209
-20800.9062,"Sohna, Haryana",Haryana,Drug Offense,28.25,77.0667
 20800.9062,Delhi,Delhi,Fraud,28.6139,77.209
 20800.9062,Delhi,Delhi,Murder,28.6139,77.209
 20800.9167,"Vijayapura, Karnataka",Karnataka,Murder,13.2936,77.8017
@@ -3359,7 +3252,6 @@ t,place,state,category,lat,lon
 20800.9688,Delhi,Delhi,Murder,28.6139,77.209
 20800.9688,"Ratlam, Madhya Pradesh",Madhya Pradesh,Drug Offense,23.3167,75.0667
 20800.9792,"Dharmasthala, Karnataka",Karnataka,Sexual violence,12.95,75.3833
-20800.9792,"Jaipur, Rajasthan",Rajasthan,Murder,26.9167,75.8167
 20800.9792,"Chauraha, Uttar Pradesh",Uttar Pradesh,Murder,27.3167,83.5833
 20800.9896,"Kurukshetra, Haryana",Haryana,Fraud,30.0,76.75
 20800.9896,"Khargone, Madhya Pradesh",Madhya Pradesh,Murder,21.8167,75.6
@@ -3370,7 +3262,6 @@ t,place,state,category,lat,lon
 20801.0000,"Jhansi, Uttar Pradesh",Uttar Pradesh,Murder,25.4333,78.5833
 20801.0000,"Chauraha, Uttar Pradesh",Uttar Pradesh,Assault,27.3167,83.5833
 20801.0521,"Bengaluru, Karnataka",Karnataka,Fraud,12.9833,77.5833
-20801.0521,"Shahjahanpur, Uttar Pradesh",Uttar Pradesh,Drug Offense,27.8833,79.9167
 20801.0521,"Bhopal, Madhya Pradesh",Madhya Pradesh,Sexual violence,23.2667,77.4
 20801.0521,"Maheshpur, West Bengal",West Bengal,Murder,24.4667,87.7667
 20801.0833,Delhi,Delhi,Murder,28.6139,77.209
@@ -3385,9 +3276,8 @@ t,place,state,category,lat,lon
 20801.1979,Bihar,Bihar,Sexual violence,25.1833,85.5167
 20801.1979,"Dugri, Punjab",Punjab,Assault,30.564,76.0007
 20801.2083,"Dharwad, Karnataka",Karnataka,Theft,15.4667,75.0167
-20801.2188,"Nawada, Bihar",Bihar,Drug Offense,24.8833,85.5333
 20801.2188,"Jaipur, Rajasthan",Rajasthan,Murder,26.9167,75.8167
-20801.2292,Delhi,Delhi,Kidnapping,28.6139,77.209
+20801.2292,Delhi,Delhi,Drug Offense,28.6139,77.209
 20801.2396,"Chennai, Tamil Nadu",Tamil Nadu,Sexual violence,13.0833,80.2833
 20801.2812,"Vadodara, Gujarat",Gujarat,Fraud,22.3,73.2
 20801.3021,"Chittorgarh, Rajasthan",Rajasthan,Murder,24.5,74.5
@@ -3412,10 +3302,8 @@ t,place,state,category,lat,lon
 20801.4479,"Pratap Nagar, Madhya Pradesh",Madhya Pradesh,Arson,24.6289,78.8599
 20801.4583,"Indore, Madhya Pradesh",Madhya Pradesh,Murder,22.7167,75.8333
 20801.4583,"Deoria, Uttar Pradesh",Uttar Pradesh,Drug Offense,27.8318,79.201
-20801.4688,Delhi,Delhi,Murder,28.6139,77.209
 20801.4896,"Dharmapuri, Tamil Nadu",Tamil Nadu,Drug Offense,12.1333,78.1667
 20801.4896,"Thiruvananthapuram, Kerala",Kerala,Assault,8.5069,76.9569
-20801.5104,Delhi,Delhi,Assault,28.6139,77.209
 20801.5208,Bihar,Bihar,Burglary,25.1833,85.5167
 20801.5312,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20801.5312,"Hyderabad, Telangana",Telangana,Assault,17.3753,78.4744
@@ -3435,7 +3323,6 @@ t,place,state,category,lat,lon
 20801.6250,"Bahadurgarh, Haryana",Haryana,Murder,28.6833,76.9167
 20801.6250,"Panipat, Haryana",Haryana,Murder,29.3889,76.9681
 20801.6250,"Hyderabad, Telangana",Telangana,Murder,17.3753,78.4744
-20801.6354,"Sitamarhi, Bihar",Bihar,Murder,26.6,85.4833
 20801.6458,Delhi,Delhi,Snatching,28.6139,77.209
 20801.6458,"Chhatarpur, Madhya Pradesh",Madhya Pradesh,Assault,24.9,79.6
 20801.6458,"Faridabad, Haryana",Haryana,Domestic Violence,28.4333,77.3167
@@ -3467,8 +3354,7 @@ t,place,state,category,lat,lon
 20801.7396,"Hingoli, Maharashtra",Maharashtra,Theft,19.7167,77.15
 20801.7396,"Hyderabad, Telangana",Telangana,Robbery,17.3753,78.4744
 20801.7396,"Hyderabad, Telangana",Telangana,Fraud,17.3753,78.4744
-20801.7396,"Kohima, Nagaland",Nagaland,Kidnapping,25.6667,94.1167
-20801.7396,"Hyderabad, Telangana",Telangana,Assault,17.3753,78.4744
+20801.7396,"Kohima, Nagaland",Nagaland,Drug Offense,25.6667,94.1167
 20801.7396,Delhi,Delhi,Assault,28.6139,77.209
 20801.7396,"Mansa, Punjab",Punjab,Murder,29.9833,75.3833
 20801.7396,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
@@ -3486,6 +3372,7 @@ t,place,state,category,lat,lon
 20801.7917,"Dhubri, Assam",Assam,Drug Offense,26.0333,89.9667
 20801.7917,"Thiruvananthapuram, Kerala",Kerala,Drug Offense,8.5069,76.9569
 20801.7917,"Kozhikode, Kerala",Kerala,Sexual violence,11.25,75.7667
+20801.7917,"Shahjahanpur, Uttar Pradesh",Uttar Pradesh,Cyber Crime,27.8833,79.9167
 20801.7917,"Karbi Anglong, Assam",Assam,Drug Offense,26.0,93.5
 20801.7917,"Anantnag, Jammu And Kashmir",Jammu And Kashmir,Drug Offense,33.7333,75.15
 20801.7917,"Budaun, Uttar Pradesh",Uttar Pradesh,Sexual violence,28.05,79.1167
@@ -3500,14 +3387,14 @@ t,place,state,category,lat,lon
 20801.7917,"Latur, Maharashtra",Maharashtra,Fraud,18.4,76.5833
 20801.7917,Chhattisgarh,Chhattisgarh,Domestic Violence,21.5,81.75
 20801.7917,"Meerut, Uttar Pradesh",Uttar Pradesh,Murder,28.9833,77.7
-20801.7917,Delhi,Delhi,Kidnapping,28.6139,77.209
+20801.7917,Delhi,Delhi,Drug Offense,28.6139,77.209
 20801.7917,Haryana,Haryana,Drug Offense,29.6161,76.9806
 20801.7917,Delhi,Delhi,Murder,28.6139,77.209
 20801.8021,"Ranchi, Jharkhand",Jharkhand,Murder,23.35,85.3333
 20801.8125,"Tumakuru, Karnataka",Karnataka,Theft,13.3422,77.1017
 20801.8125,"Bhiwandi, Maharashtra",Maharashtra,Murder,19.3,73.0667
 20801.8125,"Gadag, Karnataka",Karnataka,Burglary,15.4167,75.6167
-20801.8229,"Thiruvananthapuram, Kerala",Kerala,Murder,8.5069,76.9569
+20801.8229,"Thiruvananthapuram, Kerala",Kerala,Assault,8.5069,76.9569
 20801.8229,"Jaipur, Rajasthan",Rajasthan,Murder,26.9167,75.8167
 20801.8229,Haryana,Haryana,Murder,29.6161,76.9806
 20801.8333,"Rohtak, Haryana",Haryana,Assault,28.9,76.5667
@@ -3531,7 +3418,6 @@ t,place,state,category,lat,lon
 20801.8750,"Thiruvananthapuram, Kerala",Kerala,Assault,8.5069,76.9569
 20801.8750,"Shahjahanpur, Uttar Pradesh",Uttar Pradesh,Sexual violence,27.8833,79.9167
 20801.8750,Bihar,Bihar,Fraud,25.1833,85.5167
-20801.8854,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
 20801.8958,"Mumbai, Maharashtra",Maharashtra,Fraud,18.975,72.8258
 20801.8958,"Aurangabad, Maharashtra",Maharashtra,Murder,19.8833,75.3333
 20801.8958,"Varanasi, Uttar Pradesh",Uttar Pradesh,Fraud,25.3333,83.0
@@ -3542,7 +3428,7 @@ t,place,state,category,lat,lon
 20801.9271,"Guwahati, Assam",Assam,Robbery,26.1833,91.7333
 20801.9271,"Nalbari, Assam",Assam,Fraud,26.4167,91.4333
 20801.9375,"Hazaribag, Jharkhand",Jharkhand,Robbery,23.9833,85.35
-20801.9583,"Imphal, Manipur",Manipur,Kidnapping,24.8167,93.95
+20801.9583,"Imphal, Manipur",Manipur,Drug Offense,24.8167,93.95
 20801.9583,"Dhamtari, Chhattisgarh",Chhattisgarh,Cyber Crime,20.7072,81.5497
 20801.9688,"Manjhanpur, Uttar Pradesh",Uttar Pradesh,Murder,25.5333,81.3833
 20801.9792,Delhi,Delhi,Drug Offense,28.6139,77.209
@@ -3557,13 +3443,12 @@ t,place,state,category,lat,lon
 20802.0000,"Jammu, Jammu And Kashmir",Jammu And Kashmir,Drug Offense,32.7333,74.8667
 20802.0000,Delhi,Delhi,Assault,28.6139,77.209
 20802.0000,"Indore, Madhya Pradesh",Madhya Pradesh,Theft,22.7167,75.8333
-20802.0000,"Kolkata, West Bengal",West Bengal,Kidnapping,22.5697,88.3697
+20802.0000,"Kolkata, West Bengal",West Bengal,Drug Offense,22.5697,88.3697
 20802.0000,"Lucknow, Uttar Pradesh",Uttar Pradesh,Murder,26.85,80.9167
 20802.0000,"Indore, Madhya Pradesh",Madhya Pradesh,Drug Offense,22.7167,75.8333
 20802.0000,"Ambarnath, Maharashtra",Maharashtra,Murder,19.2,73.1667
 20802.0000,"Kottayam, Kerala",Kerala,Sexual violence,11.8333,75.5667
 20802.0000,"Etawah, Uttar Pradesh",Uttar Pradesh,Assault,26.4667,79.5167
-20802.0208,Haryana,Haryana,Robbery,29.6161,76.9806
 20802.0208,"Gurugram, Haryana",Haryana,Assault,28.4667,77.0333
 20802.0417,Bihar,Bihar,Robbery,25.1833,85.5167
 20802.0521,"Chennai, Tamil Nadu",Tamil Nadu,Assault,13.0833,80.2833
@@ -3578,7 +3463,7 @@ t,place,state,category,lat,lon
 20802.0833,Delhi,Delhi,Murder,28.6139,77.209
 20802.0833,"Thiruvananthapuram, Kerala",Kerala,Drug Offense,8.5069,76.9569
 20802.0833,"Nagpur, Maharashtra",Maharashtra,Murder,21.15,79.1
-20802.0833,"Ranchi, Jharkhand",Jharkhand,Drug Offense,23.35,85.3333
+20802.0833,"Ranchi, Jharkhand",Jharkhand,Kidnapping,23.35,85.3333
 20802.0833,"Palakkad, Kerala",Kerala,Murder,10.7725,76.6514
 20802.1042,"Hoskote, Karnataka",Karnataka,Robbery,13.0669,77.7983
 20802.1146,"Gurdaspur, Punjab",Punjab,Drug Offense,32.0333,75.5167
@@ -3603,7 +3488,6 @@ t,place,state,category,lat,lon
 20802.3646,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Fraud,28.6667,77.4333
 20802.3646,"Deoria, Uttar Pradesh",Uttar Pradesh,Assault,27.8318,79.201
 20802.3646,"Chetan, Rajasthan",Rajasthan,Murder,25.5431,75.5658
-20802.3854,"Gumla, Chhattisgarh",Chhattisgarh,Murder,23.05,84.55
 20802.3854,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20802.4062,"Vellore, Tamil Nadu",Tamil Nadu,Assault,12.9333,79.1333
 20802.4062,"Jaipur, Rajasthan",Rajasthan,Murder,26.9167,75.8167
@@ -3613,7 +3497,7 @@ t,place,state,category,lat,lon
 20802.4583,"Guwahati, Assam",Assam,Murder,26.1833,91.7333
 20802.4583,"Guwahati, Assam",Assam,Theft,26.1833,91.7333
 20802.4583,"Guwahati, Assam",Assam,Fraud,26.1833,91.7333
-20802.4688,"Bulandshahr, Uttar Pradesh",Uttar Pradesh,Drug Offense,28.4,77.85
+20802.4688,"Bulandshahr, Uttar Pradesh",Uttar Pradesh,Murder,28.4,77.85
 20802.4896,"Mumbai, Maharashtra",Maharashtra,Drug Offense,18.975,72.8258
 20802.4896,"Kottayam, Kerala",Kerala,Drug Offense,11.8333,75.5667
 20802.5208,"Kolkata, West Bengal",West Bengal,Assault,22.5697,88.3697
@@ -3644,7 +3528,6 @@ t,place,state,category,lat,lon
 20802.6250,"Pratapgarh, Uttar Pradesh",Uttar Pradesh,Murder,25.9333,81.9833
 20802.6458,"Ashti, Maharashtra",Maharashtra,Sexual violence,17.85,75.4
 20802.6562,"Bengaluru, Karnataka",Karnataka,Murder,12.9833,77.5833
-20802.6875,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20802.6875,"Bhiwandi, Maharashtra",Maharashtra,Cyber Crime,19.3,73.0667
 20802.6875,"Balanagar, Andhra Pradesh",Andhra Pradesh,Murder,16.9667,78.1667
 20802.6979,"Solapur, Maharashtra",Maharashtra,Murder,17.6833,75.9167
@@ -3715,7 +3598,6 @@ t,place,state,category,lat,lon
 20802.9583,"Faridabad, Haryana",Haryana,Fraud,28.4333,77.3167
 20802.9583,Delhi,Delhi,Assault,28.6139,77.209
 20802.9583,Delhi,Delhi,Drug Offense,28.6139,77.209
-20802.9583,Chhattisgarh,Chhattisgarh,Drug Offense,21.5,81.75
 20802.9688,"Roorkee, Uttarakhand",Uttarakhand,Murder,29.8667,77.8833
 20802.9688,"Trichy, Tamil Nadu",Tamil Nadu,Murder,10.805,78.6856
 20802.9688,"Perambalur, Tamil Nadu",Tamil Nadu,Drug Offense,11.2333,78.8833
@@ -3735,13 +3617,12 @@ t,place,state,category,lat,lon
 20803.0625,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20803.0729,Delhi,Delhi,Sexual violence,28.6139,77.209
 20803.0833,Delhi,Delhi,Assault,28.6139,77.209
-20803.0833,"Lucknow, Uttar Pradesh",Uttar Pradesh,Murder,26.85,80.9167
+20803.0833,"Lucknow, Uttar Pradesh",Uttar Pradesh,Assault,26.85,80.9167
 20803.0833,"Ludhiana, Punjab",Punjab,Arms Act,30.9,75.85
 20803.0938,"Bhubaneswar, Odisha",Odisha,Cyber Crime,20.2333,85.8333
 20803.0938,"Mumbai, Maharashtra",Maharashtra,Kidnapping,18.975,72.8258
 20803.1146,"Varanasi, Uttar Pradesh",Uttar Pradesh,Sexual violence,25.3333,83.0
 20803.1667,"Amritsar, Punjab",Punjab,Drug Offense,31.6331,74.8656
-20803.2292,Delhi,Delhi,Drug Offense,28.6139,77.209
 20803.2292,Delhi,Delhi,Drug Offense,28.6139,77.209
 20803.2604,Haryana,Haryana,Murder,29.6161,76.9806
 20803.2708,"Vadodara, Gujarat",Gujarat,Theft,22.3,73.2
@@ -3757,7 +3638,7 @@ t,place,state,category,lat,lon
 20803.3438,Delhi,Delhi,Fraud,28.6139,77.209
 20803.3542,"Sohar, Madhya Pradesh",Madhya Pradesh,Assault,24.3,82.3
 20803.3750,"Kundli, Gujarat",Gujarat,Murder,22.2833,71.6833
-20803.3750,"Bhopal, Madhya Pradesh",Madhya Pradesh,Kidnapping,23.2667,77.4
+20803.3750,"Bhopal, Madhya Pradesh",Madhya Pradesh,Drug Offense,23.2667,77.4
 20803.3854,Haryana,Haryana,Murder,29.6161,76.9806
 20803.3958,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20803.3958,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
@@ -3789,7 +3670,6 @@ t,place,state,category,lat,lon
 20803.5312,"Chandauli, Uttar Pradesh",Uttar Pradesh,Kidnapping,25.2667,83.2667
 20803.5312,"Gokalpur, Uttar Pradesh",Uttar Pradesh,Theft,27.0562,79.2671
 20803.5417,Bihar,Bihar,Robbery,25.1833,85.5167
-20803.5417,"Jammu, Jammu And Kashmir",Jammu And Kashmir,Assault,32.7333,74.8667
 20803.5521,Delhi,Delhi,Theft,28.6139,77.209
 20803.5521,"Mewat, Haryana",Haryana,Murder,27.75,76.9167
 20803.5625,"Mumbai, Maharashtra",Maharashtra,Drug Offense,18.975,72.8258
@@ -3839,6 +3719,7 @@ t,place,state,category,lat,lon
 20803.7083,"Shamli, Uttar Pradesh",Uttar Pradesh,Murder,29.45,77.3167
 20803.7188,"Mohali, Madhya Pradesh",Madhya Pradesh,Murder,24.1492,78.9817
 20803.7188,"Meerut, Uttar Pradesh",Uttar Pradesh,Murder,28.9833,77.7
+20803.7188,"Kundli, Gujarat",Gujarat,Murder,22.2833,71.6833
 20803.7292,Delhi,Delhi,Murder,28.6139,77.209
 20803.7292,Delhi,Delhi,Theft,28.6139,77.209
 20803.7292,Delhi,Delhi,Robbery,28.6139,77.209
@@ -3851,11 +3732,11 @@ t,place,state,category,lat,lon
 20803.7292,Delhi,Delhi,Snatching,28.6139,77.209
 20803.7292,Delhi,Delhi,Arms Act,28.6139,77.209
 20803.7396,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
+20803.7396,"Andheri, Maharashtra",Maharashtra,Assault,19.1167,72.8333
 20803.7396,"Mohali, Madhya Pradesh",Madhya Pradesh,Murder,24.1492,78.9817
 20803.7500,"Bhubaneswar, Odisha",Odisha,Assault,20.2333,85.8333
 20803.7500,"Lucknow, Uttar Pradesh",Uttar Pradesh,Theft,26.85,80.9167
 20803.7500,Delhi,Delhi,Sexual violence,28.6139,77.209
-20803.7604,Chhattisgarh,Chhattisgarh,Theft,21.5,81.75
 20803.7708,"Bhopal, Madhya Pradesh",Madhya Pradesh,Assault,23.2667,77.4
 20803.7708,"Mangaluru, Karnataka",Karnataka,Murder,12.8639,74.8353
 20803.7708,"Nurpur, Uttar Pradesh",Uttar Pradesh,Drug Offense,29.15,78.4167
@@ -3869,7 +3750,6 @@ t,place,state,category,lat,lon
 20803.8021,"Shiv, Rajasthan",Rajasthan,Assault,26.1833,71.25
 20803.8021,"Margao, Goa",Goa,Robbery,15.3,73.95
 20803.8021,"Firozabad, Uttar Pradesh",Uttar Pradesh,Murder,27.15,78.4167
-20803.8021,"Khandwa, Madhya Pradesh",Madhya Pradesh,Murder,21.8333,76.3333
 20803.8021,"Sangli, Maharashtra",Maharashtra,Murder,16.8667,74.5667
 20803.8125,"Palamu, Jharkhand",Jharkhand,Drug Offense,23.9167,84.0833
 20803.8125,"Lucknow, Uttar Pradesh",Uttar Pradesh,Fraud,26.85,80.9167
@@ -3908,7 +3788,7 @@ t,place,state,category,lat,lon
 20803.8958,"Bilaspur, Chhattisgarh",Chhattisgarh,Assault,22.0833,82.15
 20803.8958,"Palghar, Maharashtra",Maharashtra,Murder,19.6833,72.75
 20803.8958,Bihar,Bihar,Fraud,25.1833,85.5167
-20803.8958,"Ahmedabad, Gujarat",Gujarat,Kidnapping,23.0333,72.6167
+20803.8958,"Ahmedabad, Gujarat",Gujarat,Drug Offense,23.0333,72.6167
 20803.8958,"Bhadohi, Uttar Pradesh",Uttar Pradesh,Assault,25.4167,82.5667
 20803.8958,"Gorakhpur, Uttar Pradesh",Uttar Pradesh,Murder,26.755,83.3739
 20803.8958,"Shivpuri, Uttarakhand",Uttarakhand,Theft,30.15,78.3833
@@ -3918,7 +3798,7 @@ t,place,state,category,lat,lon
 20803.8958,"Ulhasnagar, Maharashtra",Maharashtra,Assault,19.2167,73.15
 20803.9062,"Udupi, Karnataka",Karnataka,Assault,13.35,74.75
 20803.9062,"Puliyangudi, Tamil Nadu",Tamil Nadu,Sexual violence,9.1667,77.4167
-20803.9062,"Hanamkonda, Andhra Pradesh",Andhra Pradesh,Kidnapping,18.0167,79.6333
+20803.9062,"Hanamkonda, Andhra Pradesh",Andhra Pradesh,Drug Offense,18.0167,79.6333
 20803.9062,"Tirunelveli, Tamil Nadu",Tamil Nadu,Theft,8.7333,77.7
 20803.9167,"Polavaram, Andhra Pradesh",Andhra Pradesh,Assault,17.25,81.6333
 20803.9167,"Bhavnagar, Gujarat",Gujarat,Sexual violence,21.7667,72.15
@@ -3942,7 +3822,6 @@ t,place,state,category,lat,lon
 20804.0312,"Bhopal, Madhya Pradesh",Madhya Pradesh,Drug Offense,23.2667,77.4
 20804.0417,"Bhopal, Madhya Pradesh",Madhya Pradesh,Assault,23.2667,77.4
 20804.0417,"Gondia, Odisha",Odisha,Theft,20.7833,85.8
-20804.0625,"Kapurthala, Punjab",Punjab,Assault,31.3794,75.3847
 20804.0625,"Sirsa, Haryana",Haryana,Assault,29.5333,75.0167
 20804.0625,"Phillaur, Punjab",Punjab,Assault,31.0292,75.7842
 20804.0729,"Gorakhpur, Uttar Pradesh",Uttar Pradesh,Murder,26.755,83.3739
@@ -3981,7 +3860,7 @@ t,place,state,category,lat,lon
 20804.3438,"Jodhpur, Rajasthan",Rajasthan,Murder,26.2867,73.03
 20804.3542,"Khuldabad, Maharashtra",Maharashtra,Snatching,20.05,75.1833
 20804.3542,"Mohali, Madhya Pradesh",Madhya Pradesh,Murder,24.1492,78.9817
-20804.3750,"Patna, Bihar",Bihar,Robbery,25.6,85.1167
+20804.3750,"Patna, Bihar",Bihar,Theft,25.6,85.1167
 20804.3750,"Kanpur, Uttar Pradesh",Uttar Pradesh,Assault,26.4667,80.35
 20804.3750,"Narnaul, Haryana",Haryana,Murder,28.0444,76.1083
 20804.3750,"Bhopal, Madhya Pradesh",Madhya Pradesh,Murder,23.2667,77.4
@@ -4014,6 +3893,7 @@ t,place,state,category,lat,lon
 20804.5104,"Mohali, Madhya Pradesh",Madhya Pradesh,Murder,24.1492,78.9817
 20804.5104,"Mohali, Madhya Pradesh",Madhya Pradesh,Murder,24.1492,78.9817
 20804.5417,"Mohali, Madhya Pradesh",Madhya Pradesh,Murder,24.1492,78.9817
+20804.5417,"Nayagaon, Madhya Pradesh",Madhya Pradesh,Murder,23.0333,79.2833
 20804.5521,"Guwahati, Assam",Assam,Theft,26.1833,91.7333
 20804.5521,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20804.5625,"Jaipur, Rajasthan",Rajasthan,Assault,26.9167,75.8167
@@ -4068,7 +3948,7 @@ t,place,state,category,lat,lon
 20804.7500,"Bhubaneswar, Odisha",Odisha,Fraud,20.2333,85.8333
 20804.7500,"Ernakulam, Kerala",Kerala,Kidnapping,9.9833,76.2833
 20804.7500,"Sabarmati, Gujarat",Gujarat,Sexual violence,23.0833,72.6667
-20804.7604,"Chatra, West Bengal",West Bengal,Kidnapping,24.3833,87.85
+20804.7604,"Chatra, West Bengal",West Bengal,Drug Offense,24.3833,87.85
 20804.7708,"Azamgarh, Uttar Pradesh",Uttar Pradesh,Burglary,26.09,83.2922
 20804.7812,"Hyderabad, Telangana",Telangana,Murder,17.3753,78.4744
 20804.7812,"Hyderabad, Telangana",Telangana,Fraud,17.3753,78.4744
@@ -4076,7 +3956,6 @@ t,place,state,category,lat,lon
 20804.7812,"Hyderabad, Telangana",Telangana,Drug Offense,17.3753,78.4744
 20804.7917,"Nagpur, Maharashtra",Maharashtra,Assault,21.15,79.1
 20804.7917,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
-20804.7917,"Mohali, Madhya Pradesh",Madhya Pradesh,Drug Offense,24.1492,78.9817
 20804.8021,"Meerut, Uttar Pradesh",Uttar Pradesh,Sexual violence,28.9833,77.7
 20804.8021,"Guwahati, Assam",Assam,Theft,26.1833,91.7333
 20804.8021,"Shiv, Rajasthan",Rajasthan,Cyber Crime,26.1833,71.25
@@ -4116,7 +3995,6 @@ t,place,state,category,lat,lon
 20804.9271,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20804.9375,"Muzaffarpur, Bihar",Bihar,Kidnapping,26.1167,85.4
 20804.9375,"Manjha, Uttar Pradesh",Uttar Pradesh,Cyber Crime,27.5884,79.5287
-20804.9375,"Bengaluru, Karnataka",Karnataka,Fraud,12.9833,77.5833
 20804.9479,"Gurugram, Haryana",Haryana,Murder,28.4667,77.0333
 20804.9479,"Thiruvananthapuram, Kerala",Kerala,Sexual violence,8.5069,76.9569
 20804.9479,"Lucknow, Uttar Pradesh",Uttar Pradesh,Murder,26.85,80.9167
@@ -4129,7 +4007,7 @@ t,place,state,category,lat,lon
 20804.9688,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20804.9792,"Tiruvallur, Tamil Nadu",Tamil Nadu,Arson,13.15,79.9167
 20804.9792,Delhi,Delhi,Murder,28.6139,77.209
-20804.9896,"Indore, Madhya Pradesh",Madhya Pradesh,Kidnapping,22.7167,75.8333
+20804.9896,"Indore, Madhya Pradesh",Madhya Pradesh,Drug Offense,22.7167,75.8333
 20804.9896,"Hyderabad, Telangana",Telangana,Drug Offense,17.3753,78.4744
 20805.0104,"Dhaba, Rajasthan",Rajasthan,Murder,29.0156,73.3033
 20805.0104,Delhi,Delhi,Drug Offense,28.6139,77.209
@@ -4137,14 +4015,12 @@ t,place,state,category,lat,lon
 20805.0208,"Indore, Madhya Pradesh",Madhya Pradesh,Fraud,22.7167,75.8333
 20805.0312,Delhi,Delhi,Murder,28.6139,77.209
 20805.0312,"Mumbai, Maharashtra",Maharashtra,Drug Offense,18.975,72.8258
-20805.0417,Delhi,Delhi,Robbery,28.6139,77.209
 20805.0417,"Lucknow, Uttar Pradesh",Uttar Pradesh,Theft,26.85,80.9167
 20805.0521,Delhi,Delhi,Murder,28.6139,77.209
 20805.0521,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
+20805.0521,"Bengaluru, Karnataka",Karnataka,Murder,12.9833,77.5833
 20805.0521,"Jalgaon, Maharashtra",Maharashtra,Murder,17.75,73.1833
-20805.0521,"Shiv, Rajasthan",Rajasthan,Fraud,26.1833,71.25
 20805.0521,"Jashpur, Chhattisgarh",Chhattisgarh,Drug Offense,22.9,84.15
-20805.0521,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
 20805.0521,"Paonta Sahib, Himachal Pradesh",Himachal Pradesh,Fraud,30.45,77.6167
 20805.0521,"Bhadohi, Uttar Pradesh",Uttar Pradesh,Domestic Violence,25.4167,82.5667
 20805.0521,"Wardha, Maharashtra",Maharashtra,Murder,20.3333,80.1
@@ -4164,8 +4040,6 @@ t,place,state,category,lat,lon
 20805.2396,"Hyderabad, Telangana",Telangana,Sexual violence,17.3753,78.4744
 20805.2396,"Bhopal, Madhya Pradesh",Madhya Pradesh,Sexual violence,23.2667,77.4
 20805.2396,"Hyderabad, Telangana",Telangana,Murder,17.3753,78.4744
-20805.2396,"Allahabad, Uttar Pradesh",Uttar Pradesh,Murder,25.45,81.85
-20805.2396,"Lucknow, Uttar Pradesh",Uttar Pradesh,Robbery,26.85,80.9167
 20805.2396,"Indore, Madhya Pradesh",Madhya Pradesh,Fraud,22.7167,75.8333
 20805.2500,"Indore, Madhya Pradesh",Madhya Pradesh,Drug Offense,22.7167,75.8333
 20805.2500,"Rajkot, Gujarat",Gujarat,Assault,22.3,70.7833
@@ -4174,13 +4048,13 @@ t,place,state,category,lat,lon
 20805.2500,"Bhadohi, Uttar Pradesh",Uttar Pradesh,Domestic Violence,25.4167,82.5667
 20805.2917,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20805.2917,"Darbhanga, Bihar",Bihar,Murder,26.1667,85.9
-20805.3438,Delhi,Delhi,Kidnapping,28.6139,77.209
+20805.3438,Delhi,Delhi,Drug Offense,28.6139,77.209
 20805.3646,"Guwahati, Assam",Assam,Theft,26.1833,91.7333
 20805.3646,Delhi,Delhi,Fraud,28.6139,77.209
 20805.3854,"Surat, Gujarat",Gujarat,Theft,20.9667,72.9
 20805.3854,"Surat, Gujarat",Gujarat,Drug Offense,20.9667,72.9
 20805.3854,"Kanpur, Uttar Pradesh",Uttar Pradesh,Assault,26.4667,80.35
-20805.4062,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Murder,28.6667,77.4333
+20805.4062,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Robbery,28.6667,77.4333
 20805.4062,"Sultanpur, Uttar Pradesh",Uttar Pradesh,Murder,26.2667,82.0667
 20805.4167,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20805.4271,"Bulandshahr, Uttar Pradesh",Uttar Pradesh,Assault,28.4,77.85
@@ -4194,7 +4068,6 @@ t,place,state,category,lat,lon
 20805.4583,"Indore, Madhya Pradesh",Madhya Pradesh,Murder,22.7167,75.8333
 20805.4583,Delhi,Delhi,Assault,28.6139,77.209
 20805.4583,"Berhampur, Odisha",Odisha,Drug Offense,19.3167,84.7833
-20805.4688,Delhi,Delhi,Robbery,28.6139,77.209
 20805.4688,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20805.4688,Delhi,Delhi,Murder,28.6139,77.209
 20805.4792,Delhi,Delhi,Assault,28.6139,77.209
@@ -4203,7 +4076,6 @@ t,place,state,category,lat,lon
 20805.5000,"Dimapur, Assam",Assam,Fraud,25.9,93.7333
 20805.5000,"Vadnagar, Gujarat",Gujarat,Sexual violence,23.7833,72.6333
 20805.5104,"Gurdaspur, Punjab",Punjab,Assault,32.0333,75.5167
-20805.5208,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
 20805.5208,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20805.5208,"Gurdaspur, Punjab",Punjab,Assault,32.0333,75.5167
 20805.5312,"Guwahati, Assam",Assam,Drug Offense,26.1833,91.7333
@@ -4226,7 +4098,6 @@ t,place,state,category,lat,lon
 20805.6042,"Gurdaspur, Punjab",Punjab,Assault,32.0333,75.5167
 20805.6042,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20805.6146,"Gurdaspur, Punjab",Punjab,Assault,32.0333,75.5167
-20805.6146,"Nagpur, Maharashtra",Maharashtra,Murder,21.15,79.1
 20805.6250,Delhi,Delhi,Fraud,28.6139,77.209
 20805.6250,"Jaipur, Rajasthan",Rajasthan,Assault,26.9167,75.8167
 20805.6354,Delhi,Delhi,Murder,28.6139,77.209
@@ -4236,15 +4107,13 @@ t,place,state,category,lat,lon
 20805.6562,"Gurdaspur, Punjab",Punjab,Assault,32.0333,75.5167
 20805.6562,"Imphal, Manipur",Manipur,Murder,24.8167,93.95
 20805.6562,"Patna, Bihar",Bihar,Murder,25.6,85.1167
-20805.6562,"Amravati, Maharashtra",Maharashtra,Murder,20.9333,77.75
-20805.6562,Delhi,Delhi,Murder,28.6139,77.209
 20805.6771,Delhi,Delhi,Assault,28.6139,77.209
 20805.6771,"Bhiwandi, Maharashtra",Maharashtra,Murder,19.3,73.0667
 20805.6771,"Guwahati, Assam",Assam,Drug Offense,26.1833,91.7333
 20805.6771,Delhi,Delhi,Kidnapping,28.6139,77.209
 20805.6771,"Guwahati, Assam",Assam,Theft,26.1833,91.7333
 20805.6875,"Nellore, Andhra Pradesh",Andhra Pradesh,Fraud,14.4333,79.9667
-20805.6979,Delhi,Delhi,Kidnapping,28.6139,77.209
+20805.6979,Delhi,Delhi,Drug Offense,28.6139,77.209
 20805.7083,"Surat, Gujarat",Gujarat,Murder,20.9667,72.9
 20805.7083,Delhi,Delhi,Robbery,28.6139,77.209
 20805.7083,"Bhubaneswar, Odisha",Odisha,Fraud,20.2333,85.8333
@@ -4264,25 +4133,21 @@ t,place,state,category,lat,lon
 20805.7500,"Jalna, Maharashtra",Maharashtra,Robbery,19.8333,75.8833
 20805.7500,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20805.7500,Delhi,Delhi,Sexual violence,28.6139,77.209
-20805.7500,"Jammu, Jammu And Kashmir",Jammu And Kashmir,Kidnapping,32.7333,74.8667
+20805.7500,"Jammu, Jammu And Kashmir",Jammu And Kashmir,Drug Offense,32.7333,74.8667
 20805.7500,"Murbad, Maharashtra",Maharashtra,Murder,19.25,73.4
-20805.7604,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20805.7708,Delhi,Delhi,Drug Offense,28.6139,77.209
 20805.7708,"Indore, Madhya Pradesh",Madhya Pradesh,Murder,22.7167,75.8333
 20805.7708,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20805.7812,"Mohali, Madhya Pradesh",Madhya Pradesh,Murder,24.1492,78.9817
-20805.7812,"Kaushambi, Uttar Pradesh",Uttar Pradesh,Drug Offense,25.35,81.4
 20805.7917,Delhi,Delhi,Murder,28.6139,77.209
 20805.7917,"Bhopal, Madhya Pradesh",Madhya Pradesh,Assault,23.2667,77.4
 20805.7917,"Varanasi, Uttar Pradesh",Uttar Pradesh,Burglary,25.3333,83.0
 20805.7917,"Jabalpur, Madhya Pradesh",Madhya Pradesh,Murder,23.1667,79.95
 20805.8021,"Giridih, Jharkhand",Jharkhand,Robbery,24.1833,86.3
 20805.8021,"Mirzapur, Uttar Pradesh",Uttar Pradesh,Robbery,27.2494,79.3139
-20805.8021,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20805.8021,"Varanasi, Uttar Pradesh",Uttar Pradesh,Assault,25.3333,83.0
 20805.8021,"Guwahati, Assam",Assam,Burglary,26.1833,91.7333
 20805.8021,"Thiruvananthapuram, Kerala",Kerala,Theft,8.5069,76.9569
-20805.8021,"Varanasi, Uttar Pradesh",Uttar Pradesh,Murder,25.3333,83.0
 20805.8125,"Sonari, Maharashtra",Maharashtra,Murder,18.3667,75.4333
 20805.8125,"Pune, Maharashtra",Maharashtra,Assault,18.5333,73.8667
 20805.8229,"Ennore, Tamil Nadu",Tamil Nadu,Murder,13.2475,80.3253
@@ -4312,7 +4177,6 @@ t,place,state,category,lat,lon
 20805.8646,"Patna, Bihar",Bihar,Assault,25.6,85.1167
 20805.8646,"Chennai, Tamil Nadu",Tamil Nadu,Assault,13.0833,80.2833
 20805.8750,"Pathanamthitta, Kerala",Kerala,Sexual violence,9.2667,76.7833
-20805.8854,"Mohali, Madhya Pradesh",Madhya Pradesh,Murder,24.1492,78.9817
 20805.8854,"Nainital, Uttarakhand",Uttarakhand,Cyber Crime,29.3833,79.45
 20805.8854,"Khargone, Madhya Pradesh",Madhya Pradesh,Robbery,21.8167,75.6
 20805.8958,"Farrukhnagar, Andhra Pradesh",Andhra Pradesh,Drug Offense,17.0778,78.2011
@@ -4371,10 +4235,8 @@ t,place,state,category,lat,lon
 20806.2812,"Bhopal, Madhya Pradesh",Madhya Pradesh,Fraud,23.2667,77.4
 20806.3021,"Dhubri, Assam",Assam,Drug Offense,26.0333,89.9667
 20806.3021,"Silchar, Assam",Assam,Assault,24.8167,92.8
-20806.3229,"Rohtak, Haryana",Haryana,Murder,28.9,76.5667
 20806.3333,"Muzaffarpur, Bihar",Bihar,Murder,26.1167,85.4
 20806.3438,Delhi,Delhi,Kidnapping,28.6139,77.209
-20806.3542,"Chennai, Tamil Nadu",Tamil Nadu,Kidnapping,13.0833,80.2833
 20806.3542,"Badlapur, Maharashtra",Maharashtra,Assault,19.15,73.2667
 20806.3646,"Tigri, Uttar Pradesh",Uttar Pradesh,Murder,28.8167,78.15
 20806.3646,"Patna, Bihar",Bihar,Assault,25.6,85.1167
@@ -4385,7 +4247,6 @@ t,place,state,category,lat,lon
 20806.3958,"Bhopal, Madhya Pradesh",Madhya Pradesh,Fraud,23.2667,77.4
 20806.4062,"Rohini, West Bengal",West Bengal,Murder,22.1667,87.0833
 20806.4167,"Hyderabad, Telangana",Telangana,Cyber Crime,17.3753,78.4744
-20806.4375,Delhi,Delhi,Drug Offense,28.6139,77.209
 20806.4375,"Patna, Bihar",Bihar,Murder,25.6,85.1167
 20806.4479,"Nainital, Uttarakhand",Uttarakhand,Fraud,29.3833,79.45
 20806.4479,"Indore, Madhya Pradesh",Madhya Pradesh,Murder,22.7167,75.8333
@@ -4397,9 +4258,8 @@ t,place,state,category,lat,lon
 20806.4688,"Baripada, Odisha",Odisha,Murder,21.935,86.7214
 20806.4792,"Thiruvananthapuram, Kerala",Kerala,Sexual violence,8.5069,76.9569
 20806.4896,"Kurukshetra, Haryana",Haryana,Robbery,30.0,76.75
-20806.4896,"Bhopal, Madhya Pradesh",Madhya Pradesh,Kidnapping,23.2667,77.4
+20806.4896,"Bhopal, Madhya Pradesh",Madhya Pradesh,Drug Offense,23.2667,77.4
 20806.5000,Delhi,Delhi,Sexual violence,28.6139,77.209
-20806.5000,"Gorakhpur, Uttar Pradesh",Uttar Pradesh,Robbery,26.755,83.3739
 20806.5000,"Idgah, Uttar Pradesh",Uttar Pradesh,Sexual violence,27.1667,78.0
 20806.5000,"Singhbhum, Jharkhand",Jharkhand,Murder,22.5,85.5
 20806.5000,"Palghar, Maharashtra",Maharashtra,Murder,19.6833,72.75
@@ -4447,14 +4307,12 @@ t,place,state,category,lat,lon
 20806.6771,"Panipat, Haryana",Haryana,Snatching,29.3889,76.9681
 20806.6771,"Khamaria, Chhattisgarh",Chhattisgarh,Murder,21.8,81.3333
 20806.6771,"Bhubaneswar, Odisha",Odisha,Fraud,20.2333,85.8333
-20806.6771,"Shiv, Rajasthan",Rajasthan,Murder,26.1833,71.25
 20806.6771,Haryana,Haryana,Assault,29.6161,76.9806
 20806.6771,"Hisar, Haryana",Haryana,Fraud,29.1667,75.7167
 20806.6771,Delhi,Delhi,Drug Offense,28.6139,77.209
 20806.6875,"Mangaluru, Karnataka",Karnataka,Drug Offense,12.8639,74.8353
 20806.6875,"Hyderabad, Telangana",Telangana,Cyber Crime,17.3753,78.4744
 20806.6979,"Ahmedabad, Gujarat",Gujarat,Sexual violence,23.0333,72.6167
-20806.7083,"Kolkata, West Bengal",West Bengal,Robbery,22.5697,88.3697
 20806.7083,"Hyderabad, Telangana",Telangana,Cyber Crime,17.3753,78.4744
 20806.7188,"Tirunelveli, Tamil Nadu",Tamil Nadu,Sexual violence,8.7333,77.7
 20806.7188,Delhi,Delhi,Domestic Violence,28.6139,77.209
@@ -4482,8 +4340,6 @@ t,place,state,category,lat,lon
 20806.7500,"Mumbai, Maharashtra",Maharashtra,Fraud,18.975,72.8258
 20806.7708,"Katihar, Bihar",Bihar,Murder,25.5333,87.5833
 20806.7708,"Vasai, Maharashtra",Maharashtra,Murder,19.35,72.8
-20806.7708,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
-20806.7812,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20806.7917,"Chennai, Tamil Nadu",Tamil Nadu,Murder,13.0833,80.2833
 20806.8021,Delhi,Delhi,Robbery,28.6139,77.209
 20806.8021,"Ajit, Rajasthan",Rajasthan,Murder,25.85,72.6833
@@ -4492,7 +4348,7 @@ t,place,state,category,lat,lon
 20806.8021,"Bareilly, Uttar Pradesh",Uttar Pradesh,Sexual violence,28.35,79.4167
 20806.8021,"Latur, Maharashtra",Maharashtra,Sexual violence,18.4,76.5833
 20806.8021,"Ludhiana, Punjab",Punjab,Cyber Crime,30.9,75.85
-20806.8021,Delhi,Delhi,Kidnapping,28.6139,77.209
+20806.8021,Delhi,Delhi,Drug Offense,28.6139,77.209
 20806.8021,Delhi,Delhi,Drug Offense,28.6139,77.209
 20806.8125,"Palayamkottai, Tamil Nadu",Tamil Nadu,Sexual violence,8.7167,77.7333
 20806.8125,"Alagapuram, Tamil Nadu",Tamil Nadu,Drug Offense,11.8833,78.9167
@@ -4502,7 +4358,6 @@ t,place,state,category,lat,lon
 20806.8333,"Kalyan, Maharashtra",Maharashtra,Sexual violence,19.25,73.15
 20806.8333,"Nagpur, Maharashtra",Maharashtra,Drug Offense,21.15,79.1
 20806.8333,"Sillod, Maharashtra",Maharashtra,Theft,20.3,75.65
-20806.8333,"Lucknow, Uttar Pradesh",Uttar Pradesh,Cyber Crime,26.85,80.9167
 20806.8333,"Lucknow, Uttar Pradesh",Uttar Pradesh,Cyber Crime,26.85,80.9167
 20806.8333,"Vasai, Maharashtra",Maharashtra,Murder,19.35,72.8
 20806.8646,Delhi,Delhi,Drug Offense,28.6139,77.209
@@ -4533,7 +4388,6 @@ t,place,state,category,lat,lon
 20806.9688,"Vaishali, Bihar",Bihar,Murder,25.75,85.4167
 20806.9792,"Gadag, Karnataka",Karnataka,Assault,15.4167,75.6167
 20807.0000,"Patna, Bihar",Bihar,Assault,25.6,85.1167
-20807.0000,"Jalgaon, Maharashtra",Maharashtra,Murder,17.75,73.1833
 20807.0208,"Shahjahanpur, Uttar Pradesh",Uttar Pradesh,Cyber Crime,27.8833,79.9167
 20807.0208,"Chennai, Tamil Nadu",Tamil Nadu,Fraud,13.0833,80.2833
 20807.0312,"Ludhiana, Punjab",Punjab,Drug Offense,30.9,75.85
@@ -4552,21 +4406,21 @@ t,place,state,category,lat,lon
 20807.0729,"Naurangpur, Uttar Pradesh",Uttar Pradesh,Murder,27.1636,79.7829
 20807.0729,Delhi,Delhi,Robbery,28.6139,77.209
 20807.0729,"Thiruvananthapuram, Kerala",Kerala,Sexual violence,8.5069,76.9569
-20807.0938,"Hapur, Uttar Pradesh",Uttar Pradesh,Robbery,28.7167,77.7833
+20807.0938,"Hapur, Uttar Pradesh",Uttar Pradesh,Theft,28.7167,77.7833
 20807.0938,"Indore, Madhya Pradesh",Madhya Pradesh,Fraud,22.7167,75.8333
 20807.1354,"Pune, Maharashtra",Maharashtra,Cyber Crime,18.5333,73.8667
 20807.1354,"Ahmedabad, Gujarat",Gujarat,Theft,23.0333,72.6167
 20807.1458,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
 20807.1458,"Mumbai, Maharashtra",Maharashtra,Drug Offense,18.975,72.8258
+20807.1562,"Mohali, Madhya Pradesh",Madhya Pradesh,Murder,24.1492,78.9817
 20807.1562,"Model Town, Haryana",Haryana,Snatching,30.1479,76.6851
 20807.1562,"Manipur, Uttar Pradesh",Uttar Pradesh,Assault,27.0529,79.3583
 20807.1771,"Panaji, Goa",Goa,Sexual violence,15.4833,73.8333
 20807.1771,Delhi,Delhi,Drug Offense,28.6139,77.209
 20807.2188,"Pune, Maharashtra",Maharashtra,Domestic Violence,18.5333,73.8667
 20807.2604,"Rajguru Nagar, Maharashtra",Maharashtra,Robbery,18.8667,73.9
-20807.2812,Delhi,Delhi,Kidnapping,28.6139,77.209
+20807.2812,Delhi,Delhi,Drug Offense,28.6139,77.209
 20807.3333,"Pune, Maharashtra",Maharashtra,Cyber Crime,18.5333,73.8667
-20807.3333,"Khurd, West Bengal",West Bengal,Assault,22.2614,88.165
 20807.3438,Delhi,Delhi,Fraud,28.6139,77.209
 20807.3542,"Varanasi, Uttar Pradesh",Uttar Pradesh,Kidnapping,25.3333,83.0
 20807.3542,"Pune, Maharashtra",Maharashtra,Cyber Crime,18.5333,73.8667
@@ -4609,7 +4463,6 @@ t,place,state,category,lat,lon
 20807.5417,Delhi,Delhi,Fraud,28.6139,77.209
 20807.5521,Delhi,Delhi,Murder,28.6139,77.209
 20807.5521,"Hyderabad, Telangana",Telangana,Cyber Crime,17.3753,78.4744
-20807.5521,"Hyderabad, Telangana",Telangana,Murder,17.3753,78.4744
 20807.5625,Delhi,Delhi,Assault,28.6139,77.209
 20807.5729,"Pathankot, Punjab",Punjab,Robbery,32.2833,75.65
 20807.6042,"Pune, Maharashtra",Maharashtra,Cyber Crime,18.5333,73.8667
@@ -4625,7 +4478,6 @@ t,place,state,category,lat,lon
 20807.6250,"Rameshwar, Uttarakhand",Uttarakhand,Sexual violence,29.5333,80.1167
 20807.6250,Delhi,Delhi,Murder,28.6139,77.209
 20807.6250,"Valsad, Gujarat",Gujarat,Sexual violence,20.6333,72.9333
-20807.6250,"Jammu, Jammu And Kashmir",Jammu And Kashmir,Assault,32.7333,74.8667
 20807.6562,"Thiruvananthapuram, Kerala",Kerala,Murder,8.5069,76.9569
 20807.6667,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20807.6667,Haryana,Haryana,Murder,29.6161,76.9806
@@ -4673,7 +4525,7 @@ t,place,state,category,lat,lon
 20807.7917,"Mohali, Madhya Pradesh",Madhya Pradesh,Murder,24.1492,78.9817
 20807.7917,Delhi,Delhi,Assault,28.6139,77.209
 20807.8021,"Kodambakkam, Tamil Nadu",Tamil Nadu,Robbery,13.0481,80.2214
-20807.8021,"Chittoor, Andhra Pradesh",Andhra Pradesh,Kidnapping,13.2,79.1167
+20807.8021,"Chittoor, Andhra Pradesh",Andhra Pradesh,Drug Offense,13.2,79.1167
 20807.8021,"Kollam, Kerala",Kerala,Murder,11.45,75.6833
 20807.8125,"Raipur, Chhattisgarh",Chhattisgarh,Murder,21.2333,81.6333
 20807.8125,"Pune, Maharashtra",Maharashtra,Cyber Crime,18.5333,73.8667
@@ -4710,7 +4562,6 @@ t,place,state,category,lat,lon
 20807.9688,"Bhopal, Madhya Pradesh",Madhya Pradesh,Sexual violence,23.2667,77.4
 20807.9896,"Dombivli, Maharashtra",Maharashtra,Cyber Crime,19.2167,73.0833
 20807.9896,Delhi,Delhi,Assault,28.6139,77.209
-20808.0000,"Jaipur, Rajasthan",Rajasthan,Drug Offense,26.9167,75.8167
 20808.0000,"Sangrur, Punjab",Punjab,Drug Offense,30.2333,75.8333
 20808.0312,"Patna, Bihar",Bihar,Cyber Crime,25.6,85.1167
 20808.0521,"Godhra, Gujarat",Gujarat,Murder,20.9167,70.9167
@@ -4728,13 +4579,11 @@ t,place,state,category,lat,lon
 20808.1354,"Visavadar, Gujarat",Gujarat,Theft,21.3833,70.6833
 20808.1667,"Ferozepur, Punjab",Punjab,Murder,30.9167,74.6
 20808.1667,"Bhawan, Uttar Pradesh",Uttar Pradesh,Fraud,27.6154,79.6429
-20808.2604,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Drug Offense,28.6667,77.4333
 20808.3438,Delhi,Delhi,Theft,28.6139,77.209
 20808.3542,"Indore, Madhya Pradesh",Madhya Pradesh,Kidnapping,22.7167,75.8333
 20808.3750,Delhi,Delhi,Theft,28.6139,77.209
 20808.3854,"Indore, Madhya Pradesh",Madhya Pradesh,Murder,22.7167,75.8333
 20808.3958,Delhi,Delhi,Assault,28.6139,77.209
-20808.3958,"Medchal, Andhra Pradesh",Andhra Pradesh,Assault,17.6297,78.4814
 20808.4062,"Guwahati, Assam",Assam,Theft,26.1833,91.7333
 20808.4167,"Nadaul, Bihar",Bihar,Assault,25.3167,85.0333
 20808.4167,"Surat, Gujarat",Gujarat,Murder,20.9667,72.9
@@ -4742,7 +4591,7 @@ t,place,state,category,lat,lon
 20808.4271,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
 20808.4271,"Latur, Maharashtra",Maharashtra,Murder,18.4,76.5833
 20808.4479,"Jamshedpur, Jharkhand",Jharkhand,Cyber Crime,22.8,86.1833
-20808.4479,Delhi,Delhi,Drug Offense,28.6139,77.209
+20808.4479,Delhi,Delhi,Theft,28.6139,77.209
 20808.4583,"Mumbai, Maharashtra",Maharashtra,Drug Offense,18.975,72.8258
 20808.4688,"Udayagiri, Andhra Pradesh",Andhra Pradesh,Murder,14.8667,79.3167
 20808.4688,"Madhogarh, Madhya Pradesh",Madhya Pradesh,Murder,24.5667,80.9
@@ -4752,7 +4601,6 @@ t,place,state,category,lat,lon
 20808.4896,"Thiruvananthapuram, Kerala",Kerala,Sexual violence,8.5069,76.9569
 20808.4896,"Lucknow, Uttar Pradesh",Uttar Pradesh,Assault,26.85,80.9167
 20808.5208,"Panaji, Goa",Goa,Theft,15.4833,73.8333
-20808.5208,Delhi,Delhi,Drug Offense,28.6139,77.209
 20808.5208,"Khandola, Maharashtra",Maharashtra,Theft,20.0167,74.8
 20808.5208,"Patna, Bihar",Bihar,Murder,25.6,85.1167
 20808.5417,"Alwar City, Rajasthan",Rajasthan,Assault,27.5667,76.6
@@ -4774,7 +4622,6 @@ t,place,state,category,lat,lon
 20808.6458,"Hathras, Uttar Pradesh",Uttar Pradesh,Murder,27.6,78.05
 20808.6562,Bihar,Bihar,Murder,25.1833,85.5167
 20808.6667,"Thiruvananthapuram, Kerala",Kerala,Sexual violence,8.5069,76.9569
-20808.6667,Delhi,Delhi,Murder,28.6139,77.209
 20808.6667,"Pune, Maharashtra",Maharashtra,Robbery,18.5333,73.8667
 20808.6771,"Hingoli, Maharashtra",Maharashtra,Assault,19.7167,77.15
 20808.6771,"Shiv, Rajasthan",Rajasthan,Theft,26.1833,71.25
@@ -4861,7 +4708,6 @@ t,place,state,category,lat,lon
 20809.0521,"Patna, Bihar",Bihar,Sexual violence,25.6,85.1167
 20809.0521,"Hyderabad, Telangana",Telangana,Fraud,17.3753,78.4744
 20809.0625,"Hamirpur, Uttar Pradesh",Uttar Pradesh,Fraud,25.95,80.15
-20809.0729,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20809.0833,"Pullambadi, Tamil Nadu",Tamil Nadu,Murder,10.9667,78.9167
 20809.0833,"Latur, Maharashtra",Maharashtra,Murder,18.4,76.5833
 20809.0833,"Pune, Maharashtra",Maharashtra,Murder,18.5333,73.8667
@@ -4892,7 +4738,6 @@ t,place,state,category,lat,lon
 20809.5312,"Guwahati, Assam",Assam,Assault,26.1833,91.7333
 20809.5417,"Rohtak, Haryana",Haryana,Murder,28.9,76.5667
 20809.5417,"Vadodara, Gujarat",Gujarat,Sexual violence,22.3,73.2
-20809.5521,"Ayodhya, Uttar Pradesh",Uttar Pradesh,Murder,26.8,82.2
 20809.5521,"Pune, Maharashtra",Maharashtra,Assault,18.5333,73.8667
 20809.5625,"Depalpur, Madhya Pradesh",Madhya Pradesh,Assault,22.85,75.55
 20809.5729,Delhi,Delhi,Assault,28.6139,77.209
@@ -4902,7 +4747,6 @@ t,place,state,category,lat,lon
 20809.6042,"Haldwani, Uttarakhand",Uttarakhand,Kidnapping,29.2167,79.5167
 20809.6146,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
 20809.6146,"Burdwan, West Bengal",West Bengal,Murder,23.2406,87.8694
-20809.6146,"Visakhapatnam, Andhra Pradesh",Andhra Pradesh,Assault,17.7,83.3
 20809.6146,"Pune, Maharashtra",Maharashtra,Assault,18.5333,73.8667
 20809.6250,"Hyderabad, Telangana",Telangana,Murder,17.3753,78.4744
 20809.6250,"Ajmer, Rajasthan",Rajasthan,Assault,26.45,74.6333
@@ -4931,6 +4775,7 @@ t,place,state,category,lat,lon
 20809.7292,Delhi,Delhi,Robbery,28.6139,77.209
 20809.7292,Delhi,Delhi,Kidnapping,28.6139,77.209
 20809.7292,Delhi,Delhi,Arms Act,28.6139,77.209
+20809.7292,Delhi,Delhi,Drug Offense,28.6139,77.209
 20809.7292,Delhi,Delhi,Fraud,28.6139,77.209
 20809.7292,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20809.7292,Delhi,Delhi,Robbery,28.6139,77.209
@@ -4946,7 +4791,7 @@ t,place,state,category,lat,lon
 20809.7708,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20809.7812,"Pimpri, Maharashtra",Maharashtra,Sexual violence,17.4833,75.0
 20809.7812,"Jalgaon, Maharashtra",Maharashtra,Fraud,17.75,73.1833
-20809.7812,"Vasai, Maharashtra",Maharashtra,Kidnapping,19.35,72.8
+20809.7812,"Vasai, Maharashtra",Maharashtra,Drug Offense,19.35,72.8
 20809.7812,"Warangal, Telangana",Telangana,Murder,18.0,79.5833
 20809.7917,Delhi,Delhi,Assault,28.6139,77.209
 20809.8021,"Pune, Maharashtra",Maharashtra,Fraud,18.5333,73.8667
@@ -5007,20 +4852,17 @@ t,place,state,category,lat,lon
 20810.0625,Haryana,Haryana,Fraud,29.6161,76.9806
 20810.0625,Delhi,Delhi,Robbery,28.6139,77.209
 20810.0625,"Barabanki, Uttar Pradesh",Uttar Pradesh,Drug Offense,26.9167,81.2
-20810.0938,Delhi,Delhi,Assault,28.6139,77.209
 20810.1146,"Junagadh, Gujarat",Gujarat,Arson,21.5167,70.4667
 20810.1146,Delhi,Delhi,Murder,28.6139,77.209
 20810.1250,"Bhopal, Madhya Pradesh",Madhya Pradesh,Fraud,23.2667,77.4
 20810.1354,"Shivpuri, Uttarakhand",Uttarakhand,Sexual violence,30.15,78.3833
-20810.1354,Delhi,Delhi,Drug Offense,28.6139,77.209
+20810.1354,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20810.1354,"Bhopal, Madhya Pradesh",Madhya Pradesh,Robbery,23.2667,77.4
 20810.1354,"Amritsar, Punjab",Punjab,Robbery,31.6331,74.8656
 20810.1562,"Kolkata, West Bengal",West Bengal,Kidnapping,22.5697,88.3697
-20810.1875,Delhi,Delhi,Drug Offense,28.6139,77.209
 20810.1875,"Ludhiana, Punjab",Punjab,Assault,30.9,75.85
-20810.2396,"Manipur, Uttar Pradesh",Uttar Pradesh,Kidnapping,27.0529,79.3583
+20810.2396,"Manipur, Uttar Pradesh",Uttar Pradesh,Drug Offense,27.0529,79.3583
 20810.2396,"Hisar, Haryana",Haryana,Robbery,29.1667,75.7167
-20810.2500,Delhi,Delhi,Drug Offense,28.6139,77.209
 20810.2500,Delhi,Delhi,Drug Offense,28.6139,77.209
 20810.2604,"Surajpur, Uttar Pradesh",Uttar Pradesh,Sexual violence,28.5167,77.4833
 20810.2604,"Jalandhar, Punjab",Punjab,Kidnapping,31.3256,75.5792
@@ -5028,7 +4870,6 @@ t,place,state,category,lat,lon
 20810.3021,"Indore, Madhya Pradesh",Madhya Pradesh,Sexual violence,22.7167,75.8333
 20810.3021,"Bhopal, Madhya Pradesh",Madhya Pradesh,Fraud,23.2667,77.4
 20810.3229,"Kozhikode, Kerala",Kerala,Theft,11.25,75.7667
-20810.3438,"Manipur, Uttar Pradesh",Uttar Pradesh,Murder,27.0529,79.3583
 20810.3438,"Pune, Maharashtra",Maharashtra,Theft,18.5333,73.8667
 20810.3750,"Sawai Madhopur, Rajasthan",Rajasthan,Murder,25.9833,76.3667
 20810.3750,"Barabanki, Uttar Pradesh",Uttar Pradesh,Assault,26.9167,81.2
@@ -5042,7 +4883,6 @@ t,place,state,category,lat,lon
 20810.4062,"Lucknow, Uttar Pradesh",Uttar Pradesh,Murder,26.85,80.9167
 20810.4062,"Bhopal, Madhya Pradesh",Madhya Pradesh,Snatching,23.2667,77.4
 20810.4167,"Ganderbal, Jammu And Kashmir",Jammu And Kashmir,Snatching,34.2333,74.7833
-20810.4167,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
 20810.4271,"Indiranagar, Tamil Nadu",Tamil Nadu,Assault,12.9967,80.2531
 20810.4271,"Lucknow, Uttar Pradesh",Uttar Pradesh,Murder,26.85,80.9167
 20810.4375,"Bhubaneswar, Odisha",Odisha,Murder,20.2333,85.8333
@@ -5059,7 +4899,6 @@ t,place,state,category,lat,lon
 20810.5208,"Margao, Goa",Goa,Murder,15.3,73.95
 20810.5312,"Lucknow, Uttar Pradesh",Uttar Pradesh,Murder,26.85,80.9167
 20810.5312,Bihar,Bihar,Assault,25.1833,85.5167
-20810.5417,Delhi,Delhi,Cyber Crime,28.6139,77.209
 20810.5417,"Jaipur, Rajasthan",Rajasthan,Robbery,26.9167,75.8167
 20810.5521,"Kaliganj, West Bengal",West Bengal,Murder,23.7333,88.2333
 20810.5625,"Mannady, Tamil Nadu",Tamil Nadu,Fraud,13.0969,80.2881
@@ -5074,8 +4913,8 @@ t,place,state,category,lat,lon
 20810.6042,Delhi,Delhi,Robbery,28.6139,77.209
 20810.6042,"Ballia, Bihar",Bihar,Murder,25.75,84.1667
 20810.6042,"Faridabad, Haryana",Haryana,Assault,28.4333,77.3167
-20810.6146,"Saharanpur, Uttar Pradesh",Uttar Pradesh,Murder,29.9667,77.55
-20810.6146,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
+20810.6146,"Saharanpur, Uttar Pradesh",Uttar Pradesh,Kidnapping,29.9667,77.55
+20810.6146,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
 20810.6250,"Pune, Maharashtra",Maharashtra,Theft,18.5333,73.8667
 20810.6250,"Ghaziabad, Uttar Pradesh",Uttar Pradesh,Fraud,28.6667,77.4333
 20810.6354,"Fatehabad, Uttar Pradesh",Uttar Pradesh,Assault,27.0167,78.3167
@@ -5088,7 +4927,6 @@ t,place,state,category,lat,lon
 20810.6458,"Pune, Maharashtra",Maharashtra,Fraud,18.5333,73.8667
 20810.6458,"Mumbai, Maharashtra",Maharashtra,Murder,18.975,72.8258
 20810.6458,"Ajmer, Rajasthan",Rajasthan,Murder,26.45,74.6333
-20810.6458,"Parel, Maharashtra",Maharashtra,Murder,19.0,72.8333
 20810.6458,Delhi,Delhi,Fraud,28.6139,77.209
 20810.6458,"Raipur, Chhattisgarh",Chhattisgarh,Fraud,21.2333,81.6333
 20810.6562,"Kanpur, Uttar Pradesh",Uttar Pradesh,Snatching,26.4667,80.35
@@ -5126,7 +4964,6 @@ t,place,state,category,lat,lon
 20810.7917,"Hisar, Haryana",Haryana,Murder,29.1667,75.7167
 20810.7917,Haryana,Haryana,Fraud,29.6161,76.9806
 20810.7917,"Faridabad, Haryana",Haryana,Assault,28.4333,77.3167
-20810.7917,"Mumbai, Maharashtra",Maharashtra,Cyber Crime,18.975,72.8258
 20810.8021,"Karimnagar, Telangana",Telangana,Cyber Crime,18.4333,79.15
 20810.8125,"Khalilabad, Uttar Pradesh",Uttar Pradesh,Murder,26.775,83.0736
 20810.8125,Telangana,Telangana,Kidnapping,18.0,79.5
@@ -5162,7 +4999,6 @@ t,place,state,category,lat,lon
 20810.9375,"Hyderabad, Telangana",Telangana,Fraud,17.3753,78.4744
 20810.9479,"Bhubaneswar, Odisha",Odisha,Fraud,20.2333,85.8333
 20810.9479,"Sikar, Rajasthan",Rajasthan,Murder,27.6167,75.15
-20810.9479,"Jaipur, Rajasthan",Rajasthan,Cyber Crime,26.9167,75.8167
 20810.9479,Delhi,Delhi,Robbery,28.6139,77.209
 20810.9479,"Mysuru, Karnataka",Karnataka,Theft,12.3072,76.6497
 20810.9583,"Patna, Bihar",Bihar,Assault,25.6,85.1167

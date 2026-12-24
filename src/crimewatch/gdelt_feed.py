@@ -61,7 +61,9 @@ POLITICAL_OR_WAR = {"TAX_MILITARY_TITLE_SOLDIER", "MILITARY", "ARMEDCONFLICT", "
 # Headline keywords for categories the Delhi Police rules don't cover
 EXTRA_RULES: list[tuple[str, re.Pattern]] = [
     ("Sexual violence", re.compile(r"\b(rape\w*|gang[- ]?rape\w*|sexual(ly)? assault\w*|molest\w*|pocso)\b", re.I)),
-    ("Murder", re.compile(r"\b(hacked to death|bludgeoned|strangled|found dead|body found|shot dead)\b", re.I)),
+    ("Murder", re.compile(r"\b(hacked to death|bludgeoned|strangled|found dead|body found|shot dead|"
+                          r"murdered|(husband|wife|son|father|mother|brother|boyfriend|lover|"
+                          r"friend|man|youth)s? kills)\b", re.I)),
     ("Cyber Crime", re.compile(r"\b(digital arrest|online fraud|sextortion)\b", re.I)),
     ("Arson", re.compile(r"\b(arson|set (on )?fire|torched)\b", re.I)),
 ]
@@ -74,6 +76,10 @@ NOT_INCIDENT = re.compile(
     r"hit by|animals?|crash\w*|rams?|rammed|mishap|drown\w*|electrocut\w*|stampede|landslide|"
     r"flood\w*|blaze|fire broke|terror\w*|naxal\w*|maoist\w*|militant\w*|insurgen\w*|"
     r"collid\w*|anti-terror|26/11|outage|tiger|leopard|elephant|"
+    # illness and war, which also "attack"
+    r"heart attacks?|cardiolog\w*|heatstroke|suicides?|missiles?|airstrikes?|drone attacks?|"
+    # policy and business stories that name a crime
+    r"water theft|power theft|electricity theft|rbi nod|gets nod|literacy|"
     # medicines, not narcotics
     r"spurious|adulterat\w*|medicines?|pharma\w*|usfda|generic|drill|swept away|"
     # roundups and opinion columns
@@ -98,7 +104,9 @@ AT_COURT = re.compile(r"\b(outside|near|at)\b[^|:]{0,40}\bcourt\b|\bcourt (attac
 
 
 def _not_incident(title: str) -> bool:
-    if NOT_INCIDENT.search(title) or HINDI_NOT_INCIDENT.search(title):
+    if ALSO_KILLED.search(title):
+        title = SUICIDE.sub(" ", title)
+    if ANIMAL_ATTACK.search(title) or NOT_INCIDENT.search(title) or HINDI_NOT_INCIDENT.search(title):
         return True
     return bool(COURT.search(title)) and not AT_COURT.search(title)
 
@@ -120,7 +128,15 @@ HINDI_RULES: list[tuple[str, re.Pattern]] = [
 ]
 HINDI_NOT_INCIDENT = re.compile(
     r"(हादसा|दुर्घटना|सड़क|फिल्म|चुनाव|क्रिकेट|नक्सली|आतंक|जवानों|सेना|कांग्रेस|भाजपा|रैली|सभा|बोले|"
-    r"नेता|सांसद|विधायक|मंत्री|पाकिस्तान|ड्रिल|दवा)")
+    r"नेता|सांसद|विधायक|मंत्री|पाकिस्तान|ड्रिल|दवा|"
+    r"हार्ट अटैक|आत्महत्या|खुदकुशी|पाणीचोरी|पानी चोरी|बिजली चोरी|वोट चोरी|साइबर (खतर|सुरक्षा|लिटरेसी|जागरूक))")
+_ANIMAL = r"(dogs?|bears?|bees?|fox|jackal|snakes?|sharks?|crocodiles?|monkeys?|calf|cattle|bull|boar|wolf|wolves)"
+ANIMAL_ATTACK = re.compile(rf"\b{_ANIMAL}\b.{{0,25}}\b(attack\w*|bit\w*|maul\w*|found dead)\b|"
+                           rf"\battack\w*\b.{{0,15}}\bby\b.{{0,15}}\b{_ANIMAL}\b", re.I)
+# A crime word after "suicide" still counts: "killed his wife, then died by suicide" is a murder.
+SUICIDE = re.compile(r"suicides?|आत्महत्या|खुदकुशी", re.I)
+ALSO_KILLED = re.compile(r"\b(murder\w*|kills|killed|killing|abetment)\b|(?<!आत्म)हत्या|मर्डर|कत्ल", re.I)
+TRAFFICKED_DRUGS = re.compile(r"\b(drugs?|ndps|narcotic\w*|ganja|heroin)\b", re.I)
 DEVANAGARI = re.compile(r"[\u0900-\u097f]")
 # Theme-only categories trusted for headlines we cannot read (Gujarati, Tamil, Bengali, ...)
 UNREAD_TITLE_CATEGORIES = {"Sexual violence", "Kidnapping"}
@@ -276,6 +292,8 @@ def categorize(title: str | None, themes: set[str], english: bool = True) -> str
             if rx.search(title):
                 return cat
         cat = classify(title)
+        if cat == "Kidnapping" and TRAFFICKED_DRUGS.search(title):
+            return "Drug Offense"  # "drug trafficking" is not human trafficking
         if cat in NOT_CRIME or cat in {"Other", "Gambling"}:
             return None
         if cat == "Assault" and POLITICAL.search(title):
@@ -308,6 +326,13 @@ def categorize(title: str | None, themes: set[str], english: bool = True) -> str
     return None
 
 
+def headline_from_url(url: str) -> str | None:
+    """The words in an article's address, for feeds that carry no headline (mostly jagran.com)."""
+    slug = re.sub(r"\.(html?|cms|ece)$", "", urlparse(url).path.rstrip("/").rsplit("/", 1)[-1])
+    words = [w for w in re.split(r"[-_]+", slug) if w and not re.fullmatch(r"\d{5,}", w)]
+    return " ".join(words) if len(words) >= 4 else None
+
+
 def parse_rows(rows: Iterable[list[str]], origin: str = "news") -> Iterator[Incident]:
     for r in rows:
         if len(r) <= C_LOC2:
@@ -322,7 +347,10 @@ def parse_rows(rows: Iterable[list[str]], origin: str = "news") -> Iterator[Inci
         url = r[C_URL]
         if not url.startswith("http") or not indian_outlet(r[C_SOURCE] or urlparse(url).netloc):
             continue
-        cat = categorize(title, themes, english=(origin == "news"))
+        if title or origin == "news":
+            cat = categorize(title, themes, english=(origin == "news"))
+        else:  # themes alone called a story about a fort's visitor centre a drug offence
+            cat = categorize(headline_from_url(url), set())
         if not cat:
             continue
         place, state, lat, lon, precision = loc
@@ -393,6 +421,14 @@ def recheck(d: dict) -> dict | None:
     t = d.get("title") or ""
     if _not_incident(t):
         return None
+    if not t and d["origin"] == "news-translated" and \
+            d.get("category") not in PRIVATE_CATEGORIES | {"Assault", "Kidnapping"}:  # those may hide a headline
+        cat = categorize(headline_from_url(d["url"]), set())
+        if not cat:
+            return None
+        d["category"] = cat
+    if d.get("category") == "Kidnapping" and TRAFFICKED_DRUGS.search(t):
+        d["category"] = "Drug Offense"
     if d["origin"] == "news-translated" and t and not DEVANAGARI.search(t) and \
             d.get("category") not in UNREAD_TITLE_CATEGORIES:
         return None
