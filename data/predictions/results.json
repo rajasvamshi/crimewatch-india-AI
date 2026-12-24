@@ -1,0 +1,423 @@
+[
+ {
+  "day": "2026-12-23",
+  "made_at": "2026-12-22T17:17:00Z",
+  "checked_at": "2026-12-24T00:32:38Z",
+  "final": true,
+  "cases": 183,
+  "top_n": 25,
+  "hits": 17,
+  "expected_hits": 17.9,
+  "simple_hits": 19,
+  "listed_cases": 125,
+  "top": [
+   {
+    "place": "Delhi",
+    "category": "Murder",
+    "p": 0.968,
+    "reported": 5,
+    "examples": [
+     {
+      "title": "Bindapur Custody Case: Gurugram Air India Manager Accused of Killing Wife in Delhi",
+      "url": "https://www.heraldgoa.in/goa/bindapur-custody-case-gurugram-air-india-manager-accused-of-killing-wife-in-delhi/499893/"
+     },
+     {
+      "title": "दिल्ली में लूट का विरोध करने पर एयरलाइन कर्मचारी की चाकू मारकर हत्या",
+      "url": "https://www.tarunmitra.in/state/delhi/airline-employee-stabbed-to-death-after-protesting-against-robbery-in/article-177964"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Assault",
+    "p": 0.919,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "Your First Heart Attack Should Not Be Your First Warning: Harvard-Trained Cardiologist Launches MyCardioGen to Identify Hidden Heart Risks in Indians",
+      "url": "https://www.business-standard.com/content/press-releases-ani/your-first-heart-attack-should-not-be-your-first-warning-harvard-trained-cardiologist-launches-mycardiogen-to-identify-hidden-heart-risks-in-indians-126122300004_1.html"
+     },
+     {
+      "title": null,
+      "url": "https://delhipolice.gov.in/Images/newpressrelease/19069_DWD%2023%2012%202026%20PS%20BHD%20NAGAR%20LIFE%20IMPRISONMENT%20CONVICTION%20IN%20POCSO%20CASE.pdf"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Cyber Crime",
+    "p": 0.876,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Cybercrime: I4C Blocks 18.58 Lakh SIM Cards and 6.15 Lakh IMEIs to Curb Cyber Fraud, ETTelecom",
+      "url": "https://telecom.economictimes.indiatimes.com/news/policy/18-58-lakh-sim-cards-of-cyber-criminals-blocked-with-help-of-i4c-mos-home-bandi-sanjay-kumar/136966721"
+     },
+     {
+      "title": "BharatPe gets RBI nod for offline and online payments: What it means for its 2 crore merchants",
+      "url": "https://www.livemint.com/companies/news/bharatpe-gets-rbi-nod-for-offline-and-online-payments-what-it-means-for-its-2-crore-merchants-11798006676855.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Drug Offense",
+    "p": 0.876,
+    "reported": 5,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/delhi/new-delhi-city-delhi-police-destroys-7461-kg-drugs-targets-online-smuggling-40478045.html"
+     },
+     {
+      "title": null,
+      "url": "https://www.jagran.com/delhi/new-delhi-city-feroz-shah-kotla-fort-interpretation-centre-delhi-asi-40478053.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Fraud",
+    "p": 0.847,
+    "reported": 8,
+    "examples": [
+     {
+      "title": "CBI Extradites Australian National Rishi Levi From Philippines In ₹239.39 Crore NAFED Fraud Case After 16 Years On The Run",
+      "url": "https://www.freepressjournal.in/india/cbi-extradites-australian-national-rishi-levi-from-philippines-in-23939-crore-nafed-fraud-case-after-16-years-on-the-run"
+     },
+     {
+      "title": "Delhi Police Uncovers Counterfeit Branded Garment Operation In Sangam Vihar",
+      "url": "https://www.rediff.com/news/report/delhi-police-raids-godowns-storing-counterfeit-nike-lacoste-levis-goods/20261223.htm"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Theft",
+    "p": 0.846,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://delhipolice.gov.in/Images/newpressrelease/27317_23%2012%202026%20NWD%20PS%20Morya%20Enclave%20%20Theft.pdf"
+     },
+     {
+      "title": null,
+      "url": "https://delhipolice.gov.in/Images/newpressrelease/88697_23%2012%202026%20DWD%20PS%20SEC%2023%20THEFT.pdf"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Robbery",
+    "p": 0.845,
+    "reported": 5,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/delhi/new-delhi-city-indigo-employee-stabbed-to-death-during-robbery-in-palam-delhi-40478005.html"
+     },
+     {
+      "title": "Delhi Crime: 27-Year-Old Airline Employee Stabbed To Death After Allegedly Resisting Robbery In Mahavir Enclave",
+      "url": "https://www.freepressjournal.in/india/delhi-crime-27-year-old-airline-employee-stabbed-to-death-after-allegedly-resisting-robbery-in-mahavir-enclave"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Murder",
+    "p": 0.815,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/news/national-ekta-kapoor-office-balaji-telefilms-firing-case-brother-of-main-shooter-arrested-8-held-so-far-40478427.html"
+     },
+     {
+      "title": "Ujjwal Nikam To Step Down As Special Public Prosecutor In Beed Sarpanch Murder Case After Manoj Jarange-Patil's Criticism",
+      "url": "https://www.freepressjournal.in/mumbai/ujjwal-nikam-to-step-down-as-special-public-prosecutor-in-beed-sarpanch-murder-case-after-manoj-jarange-patils-criticism"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Assault",
+    "p": 0.81,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Kidnapping",
+    "p": 0.799,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://delhipolice.gov.in/Images/newpressrelease/4501_23%2012%202026%20WD%20PS%20Janak%20Puri%20Drug%20Peddlers.pdf"
+     },
+     {
+      "title": null,
+      "url": "https://delhipolice.gov.in/Images/newpressrelease/17495_23%2012%202026%20OND%20PS%20Alipur%20Kidnapping.pdf"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Sexual violence",
+    "p": 0.796,
+    "reported": 1,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.rediff.com/news/report/advocates-assault-delhi-police-outside-cwc-office/20261223.htm"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Snatching",
+    "p": 0.774,
+    "reported": 1,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://delhipolice.gov.in/Images/newpressrelease/96537_23%2012%202026%20NWD%20PS%20KESHAV%20PURAM%20SNATCHING.pdf"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Fraud",
+    "p": 0.693,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "Mumbai: EOW Registers FIR Against Rajendra Lodha And 16 Others In Alleged ₹18.95 Crore Lodha Developers Land Fraud Case",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-eow-registers-fir-against-rajendra-lodha-and-16-others-in-alleged-1895-crore-lodha-developers-land-fraud-case"
+     },
+     {
+      "title": "Vashi Logistics Company CEO Booked For Allegedly Cheating His Own Firm Of ₹10.60 Crore Through Parallel Company",
+      "url": "https://www.freepressjournal.in/mumbai/vashi-logistics-company-ceo-booked-for-allegedly-cheating-his-own-firm-of-1060-crore-through-parallel-company"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Drug Offense",
+    "p": 0.678,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Mumbai Anti-Narcotics Cell Seizes 70.5 Kg Ganja - Rediff.com India News",
+      "url": "https://www.rediff.com/news/report/two-held-with-70-kg-of-ganja-in-mumbai/20261223.htm"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Murder",
+    "p": 0.65,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Arms Act",
+    "p": 0.629,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Delhi Police Arrests Tillu Tajpuriya Gang Member With Semi-Automatic Pistol",
+      "url": "https://www.rediff.com/news/report/tillu-tajpuriya-gang-associate-arrested-in-delhi/20261223.htm"
+     },
+     {
+      "title": null,
+      "url": "https://delhipolice.gov.in/Images/newpressrelease/33931_23%2012%202026%20OND%20%20Special%20Staff%20Arms%20Act.pdf"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Theft",
+    "p": 0.622,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "पाणीचोरी आणि गळती रोखण्यासाठी मध्यवर्ती 'वॉर रूम' स्थापन",
+      "url": "https://www.prahaar.in/2026/12/23/central-war-room-established-to-curb-water-theft-and-leakage/"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.605,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "टाटा समूह साइबर खतरों से निपटने को समूह स्तर पर सुरक्षा मंच बना रहा है: चंद्रशेखरन - tata group is building a group level security platform to tackle cyber threats",
+      "url": "https://www.punjabkesari.in/business/news/tata-group-is-building-a-group-level-security-platform-to-tackle-cyber-threats-2412200"
+     },
+     {
+      "title": "Digital Arrest Fraud: Mumbai Police Seize SIM Boxes, Arrest Four",
+      "url": "https://www.rediff.com/news/report/mumbai-police-seize-sim-boxes-and-sim-bank-in-digital-arrest-fraud/20261223.htm"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Fraud",
+    "p": 0.593,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Gold Fraud Mastermind Held, Rs 1.16 Cr Seized",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/gold-fraud-mastermind-held-rs-116-cr-seized-2016853"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Assault",
+    "p": 0.575,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Bhopal, Madhya Pradesh",
+    "category": "Sexual violence",
+    "p": 0.565,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Assault",
+    "p": 0.564,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Murder",
+    "p": 0.544,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Drug Offense",
+    "p": 0.526,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Bhopal, Madhya Pradesh",
+    "category": "Assault",
+    "p": 0.508,
+    "reported": 0,
+    "examples": []
+   }
+  ],
+  "missed": [
+   {
+    "place": "Faridabad, Haryana",
+    "category": "Assault",
+    "p": 0.095,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Anjali Arora Family Dispute: Sister-In-Law Alleges Assault, Denied Entry",
+      "url": "https://www.rediff.com/news/report/anjali-aroras-sister-in-law-alleges-assault-denied-entry/20261223.htm"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Theft",
+    "p": 0.123,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "बँक ऑफ महाराष्ट्रच्या सायबर चोरीचे 38 कोटी सेल्फ चेक: एटीएमने काढले, सायबर दरोड्याचा तपास; सिन्नरमधून विद्यार्थी ताब्यात, आतापर्यंत 7 संशयित जाळ्यात - Bank of Maharashtra cyber theft: 38 crore self-ch",
+      "url": "https://divyamarathi.bhaskar.com/local/maharashtra/pune/news/bank-of-maharashtra-cyber-theft-38-crore-self-checks-withdrawn-from-atms-cyber-robbery-investigation-underway-student-detained-from-sinnar-7-suspects-in-custody-so-far-dbp-140071444.html"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Fraud",
+    "p": 0.25,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Ruling in financial fraud case: NCLT orders DS Kulkarni family to pay Rs 206.5 crore",
+      "url": "https://economictimes.indiatimes.com/news/india/ruling-in-financial-fraud-case-nclt-orders-ds-kulkarni-family-to-pay-rs-206-5-crore/articleshow/136960624.cms"
+     }
+    ]
+   },
+   {
+    "place": "Lucknow, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.503,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "लखनऊ में पूर्व मंगेतर की हत्या के बाद आशीष यादव ने फांसी लगा ली, नवंबर में हुई थी अंकिता की शादी",
+      "url": "https://navbharattimes.indiatimes.com/state/uttar-pradesh/lucknow/man-extreme-attempt-after-ex-girlfriend-murder-in-fazullaganj/articleshow/136968047.cms"
+     }
+    ]
+   },
+   {
+    "place": "Chhatarpur, Madhya Pradesh",
+    "category": "Murder",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "छतरपुर पुलिस ने हत्या के आरोपी मंजू पटेरिया का किया शॉर्ट एनकाउंटर, आरोपी पर पहले से दर्ज हैं 49 मामले, एक जवान भी घायल",
+      "url": "https://navbharattimes.indiatimes.com/state/madhya-pradesh/chhatarpur/manju-pateria-accused-in-murder-case-shot-in-encounter-in-chhatarpur-49-case-registered-against-him/articleshow/136974078.cms"
+     }
+    ]
+   },
+   {
+    "place": "Sikar, Rajasthan",
+    "category": "Murder",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "सीकर के हॉस्टल में छात्र की संदिग्ध मौत पर जैसलमेर में बवाल, कहा- चेनपाल की साजिश के तहत हुई हत्या",
+      "url": "https://navbharattimes.indiatimes.com/state/rajasthan/jaisalmer/chenpal-singh-sikar-hostel-student-death-case-read-jaisalmer-protest-updates/articleshow/136976226.cms"
+     }
+    ]
+   },
+   {
+    "place": "Vaishali, Bihar",
+    "category": "Murder",
+    "p": 0.035,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "जानिए 10वीं पास सुभाष झा कैसे बना सुपारी किलर: वैशाली ट्रिपल मर्डर केस का मुख्य शूटर पुरोहित का बेटा, किसी गिरोह के लिए एकबार करता है काम - Vaishali Triple Murder Case",
+      "url": "https://www.bhaskar.com/local/bihar/samastipur/news/vaishali-triple-murder-case-subhash-jha-supari-killer-stf-search-140071167.html"
+     }
+    ]
+   },
+   {
+    "place": "Ernakulam, Kerala",
+    "category": "Murder",
+    "p": 0.037,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Man held for killing migrant worker over alleged abuse of daughter",
+      "url": "https://www.thehindu.com/news/national/kerala/man-held-for-killing-migrant-worker-over-alleged-abuse-of-daughter/article71849131.ece"
+     }
+    ]
+   }
+  ],
+  "brier": 0.08747
+ }
+]
