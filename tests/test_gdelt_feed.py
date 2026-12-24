@@ -141,3 +141,31 @@ def test_business_policy_and_political_stories_dropped():
     assert j.category == "Cyber Crime"
     hi = _row("https://hi.ex.in/b7", "भोपाल रेल मंडल में चेतावनी सिस्टम", ["KIDNAP", "ARREST"], LKO)
     assert list(g.parse_rows([hi], origin="news-translated")) == []
+
+
+def test_words_that_only_look_like_crimes():
+    en = lambda t: g.categorize(t, set())  # noqa: E731
+    hi = lambda t: g.categorize(t, set(), english=False)  # noqa: E731
+    assert en("Your First Heart Attack Should Not Be Your First Warning") is None
+    assert en("Third-year student found dead in hostel, police say suicide") is None
+    assert en("Stray dogs attack boy in Thane") is None
+    assert en("Shop burgled? Three held for burglary near Zoo Road") == "Burglary"
+    assert en("Man murders wife, then dies by suicide: killed over dowry") == "Murder"
+    assert en("Two held in drug trafficking crackdown in Delhi, 5 kg ganja seized") == "Drug Offense"
+    assert en("Human trafficking racket busted, four women rescued") == "Kidnapping"
+    assert hi("आदर्श कारागार में कैदी ने की आत्महत्या") is None
+    assert hi("पत्नी की हत्या के बाद पति ने की आत्महत्या") == "Murder"
+    assert hi("पाणीचोरी आणि गळती रोखण्यासाठी वॉर रूम") is None
+
+
+def test_articles_without_a_headline_use_the_words_in_their_address():
+    fort = "https://www.jagran.com/delhi/new-delhi-city-kotla-fort-interpretation-centre-delhi-asi-40478053.html"
+    theft = "https://www.jagran.com/delhi/new-delhi-city-air-india-parts-theft-15-accused-40475873.html"
+    themes = ["CRIME_ILLEGAL_DRUGS", "ARREST"]
+    rows = [_row(u, "", themes, LKO, source="jagran.com") for u in (fort, theft)]
+    assert [i.category for i in g.parse_rows(rows, origin="news-translated")] == ["Theft"]
+    old = {"origin": "news-translated", "title": None, "place": "Delhi", "state": "Delhi", "category": "Drug Offense"}
+    assert g.recheck({**old, "url": fort}) is None
+    assert g.recheck({**old, "url": theft})["category"] == "Theft"
+    # a headline hidden to protect a child is kept as it is
+    assert g.recheck({**old, "url": fort, "category": "Kidnapping"})["category"] == "Kidnapping"
