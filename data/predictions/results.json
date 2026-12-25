@@ -419,5 +419,399 @@
    }
   ],
   "brier": 0.08747
+ },
+ {
+  "day": "2026-12-24",
+  "made_at": "2026-12-23T14:01:17Z",
+  "checked_at": "2026-12-25T06:56:21Z",
+  "final": true,
+  "cases": 127,
+  "top_n": 25,
+  "hits": 14,
+  "expected_hits": 17.5,
+  "simple_hits": 15,
+  "listed_cases": 85,
+  "top": [
+   {
+    "place": "Delhi",
+    "category": "Murder",
+    "p": 0.967,
+    "reported": 8,
+    "examples": [
+     {
+      "title": "दिल्ली में रास्ता देने को लेकर हुए विवाद में युवक की हत्या, 10वीं-12वीं के दो नाबालिग छात्र पकड़े गए",
+      "url": "https://www.livehindustan.com/ncr/delhi-mahavir-enclave-murder-road-dispute-two-minor-students-detained-201798047402941.html"
+     },
+     {
+      "title": "Pak-based social media accounts spread false claims of 63 Indian Army personnel killed in Russia-Ukraine conflict",
+      "url": "https://www.dailyexcelsior.com/pak-based-social-media-accounts-spread-false-claims-of-63-indian-army-personnel-killed-in-russia-ukraine-conflict/"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Assault",
+    "p": 0.926,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "Delhi Builder Office Firing: Police Probe Motive, Hunt Assailants",
+      "url": "https://www.rediff.com/news/report/firing-at-builders-office-in-delhis-tilak-nagar-none-injured/20261224.htm"
+     },
+     {
+      "title": "पंजाबी बाग के बाद अब तिलकनगर में फायरिंग, सुबह 3 बजे बिल्डर के ऑफिस को बनाया निशाना, हिमांशु भाऊ गैंग का नाम आया सामने",
+      "url": "https://navbharattimes.indiatimes.com/metro/delhi/crime/delhi-builder-office-firing-old-mahavir-nagar-tilak-nagar-himanshu-bhau-gang-threat/articleshow/137007251.cms"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Drug Offense",
+    "p": 0.887,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://delhipolice.gov.in/Images/newpressrelease/59857_24%2012%202026%20ED%20ANS%20DRUG%20PEDDLERS.pdf"
+     },
+     {
+      "title": null,
+      "url": "https://delhipolice.gov.in/Images/newpressrelease/40964_24%2012%202026%20ED%20ANS%20DRUG%20PEDDLERS.pdf"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Cyber Crime",
+    "p": 0.872,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Govt proposes new rules for social media platforms, aims to tackle deepfakes, cyberbullying and online fraud",
+      "url": "https://www.digit.in/news/general/govt-proposes-new-rules-for-social-media-platforms-aims-to-tackle-deepfakes-cyberbullying-and-online-fraud.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Fraud",
+    "p": 0.856,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Nirav Modi's sister Purvi gets pardon in PNB fraud cases: What she told CBI about overseas transactions, fund transfers",
+      "url": "https://www.livemint.com/news/india/nirav-modis-sister-purvi-gets-pardon-in-pnb-fraud-cases-what-she-told-cbi-about-overseas-transactions-fund-transfers-11798080618408.html"
+     },
+     {
+      "title": "2026 में AI का बढ़ता दबदबा ! कामकाज आसान करने से लेकर धोखाधड़ी और अनोखी शादियों तक पहुंचा असर",
+      "url": "https://www.punjabkesari.in/national/news/artificial-intelligence-news-2412367"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Robbery",
+    "p": 0.844,
+    "reported": 1,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://delhipolice.gov.in/Images/newpressrelease/22611_24%2012%202026%20OND%20NIA%20ROBBERY.pdf"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Theft",
+    "p": 0.828,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "गोबर से नंबर प्लेट छिपाकर टोल चोरी! गडकरी ने सुनाई हैरान करने वाली कहानी, अब AI कैमरों से होगी पहचान; लगेगा 5 गुना जुर्माना | nitin-gadkari-ai-cameras-cow-dung-number-plate-toll-evasion-five-times-fin",
+      "url": "https://www.deshbandhu.co.in/featured-news/nitin-gadkari-ai-cameras-cow-dung-number-plate-toll-evasion-five-times-fine-337925"
+     },
+     {
+      "title": "NDA की एकजुटता बनाम विपक्ष में तनातनी: 'गद्दार-चोर' के बयान से बढ़ी फांस, क्यों कमजोर हो रहा आईएनडीआईए गठबंधन? - nda unity shines amidst india alliance disarray news in hindi",
+      "url": "https://www.jagran.com/news/national-nda-unity-shines-amidst-india-alliance-disarray-news-in-hindi-40480044.html"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Assault",
+    "p": 0.82,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "Balaji Telefilms Firing Case Updates: एकता कपूर फायरिंग प्रकरणाला नवं वळण! पोलिसांवर हल्ल्याचा प्रयत्न, प्रत्युत्तरादाखल केलेल्या कारवाईत आरोपी जखमी",
+      "url": "https://www.prahaar.in/2026/12/24/updates-on-the-balaji-telefilms-firing-case-a-new-turn-in-the-ekta-kapoor-related-firing-incident-accused-attempts-to-attack-the-police-sustains-injuries-in-retaliatory-action/"
+     },
+     {
+      "title": "एकता कपूर के ऑफिस पर फायरिंग के आरोपी का एनकाउंटर: पुलिस वैन से भागते वक्त पैर में लगी गोली; 9 दिन पहले किया था हमला - Mumbai Balaji Telefilms Firing Case",
+      "url": "https://www.bhaskar.com/g/national/news/mumbai-balaji-telefilms-firing-accused-encounter-police-van-attack-140082041.html"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Murder",
+    "p": 0.801,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Kidnapping",
+    "p": 0.79,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Sexual violence",
+    "p": 0.781,
+    "reported": 3,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.dailythanthi.com/news/india/pune-horror-woman-gang-raped-in-front-of-husband-at-construction-site-in-pimpri-chinchwad-3-accused-held"
+     },
+     {
+      "title": null,
+      "url": "https://www.mathrubhumi.com/technology/news/india-new-online-safety-rules-deepfake-revenge-porn-digital-arrest-lhvh3sw1"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Snatching",
+    "p": 0.732,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Fraud",
+    "p": 0.696,
+    "reported": 5,
+    "examples": [
+     {
+      "title": "Bogus Invoices, Fake End-Use Certificates: ED Traces Diversion Of 7,120 Kg Of Precursor Chemicals For Salim Dola's MD Network",
+      "url": "https://www.freepressjournal.in/mumbai/bogus-invoices-fake-end-use-certificates-ed-traces-diversion-of-7120-kg-of-precursor-chemicals-for-salim-dolas-md-network"
+     },
+     {
+      "title": "Maharashtra Crime: CBI Books New India Assurance Official In ₹1.40 Crore Insurance Fraud Case Involving 760 Vehicle Policies",
+      "url": "https://www.freepressjournal.in/mumbai/maharashtra-crime-cbi-books-new-india-assurance-official-in-140-crore-insurance-fraud-case-involving-760-vehicle-policies"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Drug Offense",
+    "p": 0.659,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Mumbai Customs Seizes ₹35.62 Crore Contraband At CSMIA In December, Including Gold And Narcotics; 89 Cases Registered, 22 Arrested",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-customs-seizes-3562-crore-contraband-at-csmia-in-december-including-gold-and-narcotics-89-cases-registered-22-arrested"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Arms Act",
+    "p": 0.647,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Murder",
+    "p": 0.649,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Dead body found in washroom near RC Puram police station",
+      "url": "https://www.siasat.com/dead-body-found-in-washroom-near-rc-puram-police-station-3606957/"
+     },
+     {
+      "title": "Missing Hyderabad home guard found dead in Uppal after nine days",
+      "url": "https://www.siasat.com/missing-hyderabad-home-guard-found-dead-in-uppal-after-nine-days-3607001/"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Theft",
+    "p": 0.622,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.614,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Mumbai Cyber Police Bust Interstate Digital Arrest Fraud Network Linked To 4,445 Complaints And ₹139.80 Crore Transactions",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-cyber-police-bust-interstate-digital-arrest-fraud-network-linked-to-4445-complaints-and-13980-crore-transactions"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Fraud",
+    "p": 0.588,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Investment fraud tops Malkajgiri cybercrimes; Rs 33.20 cr refunded in 2026",
+      "url": "https://www.siasat.com/investment-fraud-tops-malkajgiri-cybercrimes-rs-33-20-cr-refunded-in-2026-3607228/"
+     }
+    ]
+   },
+   {
+    "place": "Bhopal, Madhya Pradesh",
+    "category": "Sexual violence",
+    "p": 0.554,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Lucknow, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.517,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Murder",
+    "p": 0.504,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Sexual violence",
+    "p": 0.461,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Indore, Madhya Pradesh",
+    "category": "Murder",
+    "p": 0.448,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Assault",
+    "p": 0.43,
+    "reported": 0,
+    "examples": []
+   }
+  ],
+  "missed": [
+   {
+    "place": "Bihar",
+    "category": "Murder",
+    "p": 0.323,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Vaishali SP Suspended For Dereliction In Triple Murder Case | Rediff-TV",
+      "url": "https://tv.rediff.com/news/vaishali-sp-suspended-for-dereliction-in-triple-murder-case/419815"
+     }
+    ]
+   },
+   {
+    "place": "Asansol, West Bengal",
+    "category": "Murder",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Chinakuri mine row: NHRC takes cognizance of alleged ECL, DGMS negligence in blast that killed 42 workers",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/23/chinakuri-mine-row-nhrc-takes-cognizance-of-alleged-ecl-dgms-negligence-in-blast-that-killed-42-workers"
+     }
+    ]
+   },
+   {
+    "place": "Nalanda, Bihar",
+    "category": "Murder",
+    "p": 0.065,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "'घूमने आया हूं, पानी देखकर डर लग रहा': हत्या के 30 मिनट पहले पत्नी से बात; भाई बोला- केरलम में अंतिम संस्कार का दबाव था, चंदा कर ला रहा शव - Nalanda Man Murdered In Kerala",
+      "url": "https://www.bhaskar.com/local/bihar/nalanda/news/nalanda-aniruddh-murder-kerala-wife-statement-crime-update-140081638.html"
+     }
+    ]
+   },
+   {
+    "place": "Ballia, Bihar",
+    "category": "Sexual violence",
+    "p": 0.139,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.rediff.com/news/report/school-vehicle-driver-held-for-raping-11-year-old-girl-in-up/20261224.htm"
+     }
+    ]
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Drug Offense",
+    "p": 0.218,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Kochi Police Seize MDMA, Arrest Man In 'Operation Toofan' Drug Crackdown",
+      "url": "https://www.rediff.com/news/report/operation-toofan-commercial-quantity-mdma-seized-in-kochi/20261224.htm"
+     }
+    ]
+   },
+   {
+    "place": "Surat, Gujarat",
+    "category": "Sexual violence",
+    "p": 0.246,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.divyabhaskar.co.in/local/gujarat/vadodara/news/vadodara-minor-niece-pocso-case-convict-sentenced-20-years-140078882.html"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.32,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "BoM cyber fraud: ₹51 crore withdrawn in cash through mule accounts",
+      "url": "https://www.business-standard.com/industry/banking/bom-cyber-fraud-51-crore-withdrawn-in-cash-through-mule-accounts-126122301452_1.html"
+     }
+    ]
+   },
+   {
+    "place": "Guwahati, Assam",
+    "category": "Murder",
+    "p": 0.365,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Jitmal Pegu Found Dead at Bhetapara Home in Guwahati",
+      "url": "https://www.sentinelassam.com/breakingnews/guwahati-class-10-student-jitmal-pegu-found-dead-at-bhetapara-residence"
+     }
+    ]
+   }
+  ],
+  "brier": 0.06326
  }
 ]
