@@ -813,5 +813,377 @@
    }
   ],
   "brier": 0.06326
+ },
+ {
+  "day": "2026-12-25",
+  "made_at": "2026-12-24T14:28:59Z",
+  "checked_at": "2026-12-26T06:20:48Z",
+  "final": true,
+  "cases": 149,
+  "top_n": 25,
+  "hits": 12,
+  "expected_hits": 16.8,
+  "simple_hits": 13,
+  "listed_cases": 92,
+  "top": [
+   {
+    "place": "Delhi",
+    "category": "Murder",
+    "p": 0.96,
+    "reported": 11,
+    "examples": [
+     {
+      "title": "दिल्ली में प्रॉपर्टी डीलर की हत्या, क्लिनिक के बाहर हमलावर ने मारा चाकू | Property Dealer Stabbed To Death In Delhi",
+      "url": "https://www.patrika.com/national-news/property-dealer-stabbed-to-death-in-delhi-21304477"
+     },
+     {
+      "title": "रीढ़ की हड्डी तोड़ सिर में मार दी गोली, दिल्ली में 11वीं के छात्र की बेरहमी से हत्या, DCP ऑफिस के पास मिला शव",
+      "url": "https://www.livehindustan.com/ncr/11th-class-student-shot-dead-in-delhi-madhu-vihar-201798182111365.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Assault",
+    "p": 0.919,
+    "reported": 5,
+    "examples": [
+     {
+      "title": "दिल्ली : स्कूटर पर आए दो लोगों ने जिम के बाहर की फायरिंग - bike borne men open fire outside gym centre in delhi greater kailash",
+      "url": "https://www.punjabkesari.in/delhi/news/bike-borne-men-open-fire-outside-gym-centre-in-delhi-greater-kailash-2412675"
+     },
+     {
+      "title": null,
+      "url": "https://www.hindustantimes.com/india-news/23yearold-man-stabbed-to-death-in-delhis-nabi-karim-over-monetary-dispute-one-held-others-absconding-101798174358054.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Drug Offense",
+    "p": 0.877,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "NCB arrests 9 for drug trafficking: 15 kg heroin recovered; UPSC aspirant, two Punjab Police personnel among accused",
+      "url": "https://www.moneycontrol.com/news/india/ncb-arrests-9-for-drug-trafficking-15-kg-heroin-recovered-upsc-aspirant-two-punjab-police-personnel-among-accused-14111467.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Fraud",
+    "p": 0.866,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Cyber Crime",
+    "p": 0.833,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "Bank of India ने सस्पेंड की डिजिटल बैंकिंग सर्विसेज, ग्राहकों के खातों पर साइबर अटैक का खतरा - bank of india suspends digital banking services",
+      "url": "https://www.punjabkesari.in/business/news/bank-of-india-suspends-digital-banking-services-2412649"
+     },
+     {
+      "title": null,
+      "url": "https://www.jagran.com/news/national-pune-auto-driver-linked-to-bank-of-maharashtra-cyber-fraud-40480515.html"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Assault",
+    "p": 0.83,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Robbery",
+    "p": 0.823,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Theft",
+    "p": 0.815,
+    "reported": 1,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/uttar-pradesh/noida-violence-at-engagement-ceremony-in-surajpur-firing-assault-jewellery-theft-reported-40480960.html"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Murder",
+    "p": 0.776,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "डबल मर्डर से सनसनी! पत्नी और बेटे की गला दबाकर कर दी हत्या, फिर दहाड़े मारकर रोया पति",
+      "url": "https://www.livehindustan.com/uttar-pradesh/up-kaushambi-husband-killed-wife-and-6-year-old-son-strangled-to-death-cried-in-morning-201798175746095.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Sexual violence",
+    "p": 0.766,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.mathrubhumi.com/technology/news/ashwini-vaishnaw-warns-online-platforms-cybercrime-against-women-ync7hlju"
+     },
+     {
+      "title": null,
+      "url": "https://www.siasat.com/up-passengers-rescue-woman-sexually-assaulted-in-washroom-3608011/"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Fraud",
+    "p": 0.725,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "CBI books Dubai-based firm in ₹98.72-cr bank fraud case",
+      "url": "https://www.hindustantimes.com/cities/mumbai-news/cbi-books-dubai-based-firm-in-98-72-cr-bank-fraud-case-101798137522246.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Kidnapping",
+    "p": 0.723,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Snatching",
+    "p": 0.708,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Drug Offense",
+    "p": 0.676,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Sangli Farmland Turned Into MD Labs: ED Names Pravin Shinde As Key Manufacturer In Salim Dola Syndicate; Maps ₹253-Cr Drug And Cash Trail",
+      "url": "https://www.freepressjournal.in/mumbai/sangli-farmland-turned-into-md-labs-ed-names-pravin-shinde-as-key-manufacturer-in-salim-dola-syndicate-maps-253-cr-drug-and-cash-trail"
+     },
+     {
+      "title": "DRI Seizes 615 Kg Of Pseudoephedrine, Amphetamine & Butalbital In Major Drug Trafficking Bust Across Maharashtra And Gujarat",
+      "url": "https://www.freepressjournal.in/mumbai/dri-seizes-615-kg-of-pseudoephedrine-amphetamine-butalbital-in-major-drug-trafficking-bust-across-maharashtra-and-gujarat"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Arms Act",
+    "p": 0.628,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.619,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "LLMjacking: Hackers hijack AI access, leaving enterprises with crores in cloud bills",
+      "url": "https://www.thehindu.com/business/Industry/llmjacking-hackers-hijack-ai-access-leaving-enterprises-with-crores-in-cloud-bills/article71852959.ece"
+     },
+     {
+      "title": "Navi Mumbai Cyber Fraud: Hackers Allegedly Siphon Off ₹3.63 Crore From Jio Payments Bank Through 111 Transactions In 17 Minutes",
+      "url": "https://www.freepressjournal.in/mumbai/navi-mumbai-cyber-fraud-hackers-allegedly-siphon-off-363-crore-from-jio-payments-bank-through-111-transactions-in-17-minutes"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Murder",
+    "p": 0.514,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Lucknow, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.508,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Murder",
+    "p": 0.498,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.498,
+    "reported": 1,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/news/national-bihar-connection-emerges-in-rs-92-crore-cyber-fraud-at-bank-of-maharashtra-police-keeping-60000-accounts-under-scrutiny-40480789.html"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Theft",
+    "p": 0.486,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Fraud",
+    "p": 0.479,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Indore, Madhya Pradesh",
+    "category": "Sexual violence",
+    "p": 0.445,
+    "reported": 1,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.freepressjournal.in/indore/indore-school-molestation-case-administrative-officer-accused-of-molesting-four-year-old-girl-injured-during-custody-escape-attempt"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Sexual violence",
+    "p": 0.439,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Assault",
+    "p": 0.418,
+    "reported": 0,
+    "examples": []
+   }
+  ],
+  "missed": [
+   {
+    "place": "Jaintia Hills, Meghalaya",
+    "category": "Murder",
+    "p": 0,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "5 killed in blast at illegal Meghalaya mine, several feared trapped",
+      "url": "https://www.rediff.com/news/report/blast-at-illegal-meghalaya-mine-several-feared-trapped/20261225.htm"
+     }
+    ]
+   },
+   {
+    "place": "Muzaffarpur, Bihar",
+    "category": "Murder",
+    "p": 0.204,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "वैशाली ट्रिपल मर्डरः मोबाइल ट्रिक से चकमा दे रहे सुभाष और राणा, पुलिस ने 3 संदिग्धों को उठाया",
+      "url": "https://www.livehindustan.com/bihar/vaishali-triple-murder-accused-subhash-rana-evading-using-mobile-tricks-police-nabbed-3-suspects-201798177735322.html"
+     }
+    ]
+   },
+   {
+    "place": "Kolkata, West Bengal",
+    "category": "Murder",
+    "p": 0.251,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Police given free hand to act against criminals: Suvendu on driver's encounter killing",
+      "url": "https://www.orissapost.com/police-given-free-hand-to-act-against-criminals-suvendu-on-drivers-encounter-killing/"
+     }
+    ]
+   },
+   {
+    "place": "Kanpur, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.265,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "तब तक मारो, जब तक मर न जाए; पार्किंग विवाद में कारोबारी की पीट-पीटकर हत्या",
+      "url": "https://www.livehindustan.com/uttar-pradesh/businessman-beaten-to-death-in-parking-dispute-in-kanpur-201798170958030.html"
+     }
+    ]
+   },
+   {
+    "place": "Patna, Bihar",
+    "category": "Murder",
+    "p": 0.418,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "वैशाली ट्रिपल मर्डर: फरार आरोपियों के घर पर चलेगा हैमर? कुर्की जब्ती की कार्रवाई शुरू",
+      "url": "https://www.livehindustan.com/bihar/vaishali-triple-murder-proceedings-for-attachment-seizure-kurki-jabti-of-houses-of-absconding-accused-201798185854667.html"
+     }
+    ]
+   },
+   {
+    "place": "Dhuri, Madhya Pradesh",
+    "category": "Murder",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Grassroots Anti-Drug Activist Satnam Singh Killed in Punjab's Sangrur District",
+      "url": "https://www.heraldgoa.in/globe-nation/grassroots-anti-drug-activist-satnam-singh-killed-in-punjabs-sangrur-district/500107/"
+     }
+    ]
+   },
+   {
+    "place": "Kaithal, Haryana",
+    "category": "Theft",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "कैथल में कार चोर को पकड़ने दौड़ी पुलिस, रजबाहे में गिरा आरोपी",
+      "url": "https://www.tarunmitra.in/state/haryana/police-ran-to-catch-car-thief-in-kaithal-accused-fell/article-178292"
+     }
+    ]
+   },
+   {
+    "place": "Sonipat, Haryana",
+    "category": "Assault",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "सोनीपत में दिल्ली रोड पर RK स्वीट्स पर फायरिंग, नकाबपोश बदमाशों ने चलाईं आठ से 10 राउंड गोलियां - sonipat firing at rk sweets on delhi road miscreants flee",
+      "url": "https://www.jagran.com/haryana/sonipat-sonipat-firing-at-rk-sweets-on-delhi-road-miscreants-flee-40480771.html"
+     }
+    ]
+   }
+  ],
+  "brier": 0.07521
  }
 ]
