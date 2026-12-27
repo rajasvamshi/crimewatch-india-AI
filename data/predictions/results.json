@@ -1185,5 +1185,408 @@
    }
   ],
   "brier": 0.07521
+ },
+ {
+  "day": "2026-12-26",
+  "made_at": "2026-12-25T14:42:54Z",
+  "checked_at": "2026-12-27T01:43:40Z",
+  "final": true,
+  "cases": 154,
+  "top_n": 25,
+  "hits": 15,
+  "expected_hits": 16.7,
+  "simple_hits": 16,
+  "listed_cases": 95,
+  "top": [
+   {
+    "place": "Delhi",
+    "category": "Murder",
+    "p": 0.964,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Assault",
+    "p": 0.924,
+    "reported": 9,
+    "examples": [
+     {
+      "title": "Delhi's GK-2 gym shooting accused was attracted to receptionist, plotted attack to intimidate owner: Police",
+      "url": "https://www.hindustantimes.com/cities/delhi-news/delhis-gk-2-gym-shooting-accused-was-attracted-to-receptionist-plotted-attack-to-intimidate-owner-police-101798270029644.html"
+     },
+     {
+      "title": "दिल्ली की जामा मस्जिद के पास ताबड़तोड़ फायरिंग, स्कूटी सवार बदमाशों ने रेस्टोरेंट के बाहर चलाई कई गोलियां | Delhi Jama Masjid Restaurant Firing Scooter Borne Miscreants",
+      "url": "https://www.patrika.com/new-delhi-news/delhi-jama-masjid-restaurant-firing-scooter-borne-miscreants-21323272"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Drug Offense",
+    "p": 0.873,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "दिल्ली की सात जेलों से मिले 373 चाकू, 296 मोबाइल और नशीले पदार्थ; CAG रिपोर्ट ने खोली सुरक्षा व्यवस्था की पोल - cag report exposes delhi jails security lapses knives phones found",
+      "url": "https://www.jagran.com/delhi/new-delhi-city-cag-report-exposes-delhi-jails-security-lapses-knives-phones-found-40481330.html"
+     },
+     {
+      "title": "Pune Mephedrone Seizure Case: Interpol Issues Silver Notice Against Pakistan-Based Drug Kingpin Sundip Dhunay",
+      "url": "https://www.freepressjournal.in/india/pune-mephedrone-seizure-case-interpol-issues-silver-notice-against-pakistan-based-drug-kingpin-sundip-dhunay"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Fraud",
+    "p": 0.858,
+    "reported": 3,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/uttar-pradesh/badaun-badaun-brothers-fake-will-dying-sister-property-seized-40481346.html"
+     },
+     {
+      "title": "दिल्ली में 84 साल के बुजुर्ग से 5.39 लाख की ठगी, लखनऊ से आरोपी गिरफ्तार",
+      "url": "https://www.tarunmitra.in/state/delhi/84-year-old-man-cheated-in-delhi-to-the-tune/article-178390"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Cyber Crime",
+    "p": 0.833,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Robbery",
+    "p": 0.81,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "'4.2 किलो गैस कम..एलपीजी क्रोनोलॉजी समझिए' खड़गे ने लगाया लूट के आरोप",
+      "url": "https://www.tarunmitra.in/national/42-kg-gas-less-lpg-chronology-understand-kharge-accused-of/article-178413"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Theft",
+    "p": 0.807,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Delhi's Barapullah-III corridor goes dark after theft of around 70% of lights",
+      "url": "https://www.hindustantimes.com/cities/delhi-news/delhis-barapullah-iii-corridor-goes-dark-after-theft-of-around-70-of-lights-101798221585028.html"
+     },
+     {
+      "title": "Coinbase suffers $86 million crypto theft through deposit processing bug",
+      "url": "https://ianslive.in/coinbase-suffers-86-million-crypto-theft-through-deposit-processing-bug-report--20261226114854"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Assault",
+    "p": 0.793,
+    "reported": 5,
+    "examples": [
+     {
+      "title": "BEST Bus Driver Allegedly Assaulted With Fire Extinguisher Over Honking Dispute In Goregaon West, FIR Registered",
+      "url": "https://www.freepressjournal.in/mumbai/best-bus-driver-allegedly-assaulted-with-fire-extinguisher-over-honking-dispute-in-goregaon-west-fir-registered"
+     },
+     {
+      "title": "राजस्थान-लॉरेंस गैंग के लिए काम कर रहा था परिवार!: कौन है गोवा में और एकता कपूर के ऑफिस पर फायरिंग करने वाला हिमांशु? - Pali Shooter Himanshu Arrested",
+      "url": "https://www.bhaskar.com/local/rajasthan/news/pali-shooter-himanshu-goa-ekta-kapoor-office-firing-arrest-case-140102216.html"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Murder",
+    "p": 0.761,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "तलाक की सुनवाई से एक दिन पहले पत्नी को मार डाला, मुंबई में लैब कर्मचारी की हत्या का आरोपी पति दौंड से गिरफ्तार | Mumbai Lower Parel Lab Employee Murder Accused Husband Arrested",
+      "url": "https://www.patrika.com/mumbai-news/mumbai-lower-parel-lab-employee-murder-accused-husband-arrested-21315727"
+     },
+     {
+      "title": "Mumbai Police Arrest Husband In Pathology Lab Murder Case",
+      "url": "https://www.rediff.com/news/report/husband-arrested-for-mumbai-pathology-lab-murder/20261226.htm"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Sexual violence",
+    "p": 0.752,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.oneindia.com/india/35-year-old-woman-claims-bus-conductor-raped-her-during-delhi-hardoi-journey-accused-arrested-8300479.html"
+     },
+     {
+      "title": null,
+      "url": "https://www.freepressjournal.in/business/indias-wheat-acreage-declines-76-per-cent-to-2964-million-hectares-amid-rainfall-deficit-rapeseed-and-mustard-sowing-rises-582-pc"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Fraud",
+    "p": 0.719,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "Sahar Police Detain Uttarakhand Siblings At Mumbai Airport Over Alleged Fake UK Visa And ₹6.80 Lakh Deal",
+      "url": "https://www.freepressjournal.in/mumbai/sahar-police-detain-uttarakhand-siblings-at-mumbai-airport-over-alleged-fake-uk-visa-and-680-lakh-deal"
+     },
+     {
+      "title": "Mumbai Black Magic Fraud: Retired Ghatkopar Resident Allegedly Duped Of ₹2.78 Crore With Promises Of Making Money From Rain",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-black-magic-fraud-retired-ghatkopar-resident-allegedly-duped-of-278-crore-with-promises-of-making-money-from-rain"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Snatching",
+    "p": 0.694,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Kidnapping",
+    "p": 0.692,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Drug Offense",
+    "p": 0.673,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Mumbai Crime: NCB Seizes 3.6 Kg Of Suspected Mephedrone Near Churchgate; 2 Arrested In Alleged Interstate Drug Trafficking Case",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-crime-ncb-seizes-36-kg-of-suspected-mephedrone-near-churchgate-2-arrested-in-alleged-interstate-drug-trafficking-case"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Murder",
+    "p": 0.646,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Zimbabwe MP's security officer found dead at Madhapur hotel",
+      "url": "https://www.siasat.com/zimbabwe-mps-security-officer-found-dead-at-madhapur-hotel-3608448/"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Fraud",
+    "p": 0.61,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.605,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Arms Act",
+    "p": 0.497,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Lucknow, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.496,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Aspiring model-actor Arnab Sharma found dead at apartment staircase after friend's birthday party in Lucknow, father alleges murder",
+      "url": "https://www.moneycontrol.com/entertainment/aspiring-model-actor-arnab-sharma-found-dead-at-apartment-staircase-after-friend-s-birthday-party-in-lucknow-father-alleges-murder-article-14111605.html"
+     },
+     {
+      "title": null,
+      "url": "https://www.jagran.com/uttar-pradesh/lucknow-city-lucknow-model-murder-friend-throws-arnab-from-10th-floor-40482172.html"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.488,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Murder",
+    "p": 0.47,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Theft",
+    "p": 0.468,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Mumbai: BMC cracks down on water thieves, disconnects 25 illegal connections",
+      "url": "https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-bmc-disconnects-25-illegal-water-connections-as-lake-stock-falls-to-64-64-per-cent-23665592"
+     }
+    ]
+   },
+   {
+    "place": "Patna, Bihar",
+    "category": "Murder",
+    "p": 0.453,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "मुजफ्फरपुर में डीएम का मर्डर, पटना में ट्रायल, तो आनंद मोहन सहरसा से जेल क्यों जा रहे?",
+      "url": "https://www.livehindustan.com/bihar/dm-murdered-in-muzaffarpur-trial-in-patna-then-why-anand-mohan-going-to-saharsa-jail-201798216780561.html"
+     },
+     {
+      "title": "Man Shot Dead In Patna Over Suspected Old Dispute As Police Investigate Possible Motive Behind Attack",
+      "url": "https://www.freepressjournal.in/india/man-shot-dead-in-patna-over-suspected-old-dispute-as-police-investigate-possible-motive-behind-attack"
+     }
+    ]
+   },
+   {
+    "place": "Indore, Madhya Pradesh",
+    "category": "Sexual violence",
+    "p": 0.435,
+    "reported": 1,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.naidunia.com/madhya-pradesh/indore-student-preparing-for-neet-molested-8486286"
+     }
+    ]
+   },
+   {
+    "place": "Indore, Madhya Pradesh",
+    "category": "Murder",
+    "p": 0.423,
+    "reported": 0,
+    "examples": []
+   }
+  ],
+  "missed": [
+   {
+    "place": "Hardoi, Uttar Pradesh",
+    "category": "Sexual violence",
+    "p": 0,
+    "reported": 3,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.hindustantimes.com/india-news/woman-alleges-rape-by-bus-conductor-on-delhi-hardoi-journey-accused-arrested-101798260846319.html"
+     }
+    ]
+   },
+   {
+    "place": "Ahmedabad, Gujarat",
+    "category": "Domestic Violence",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/news/national-canada-woman-from-ahmedabad-files-case-against-husband-alleging-dowry-harassment-man-threw-her-house-at-1-am-and-forced-her-to-pay-10-lakh-rupees-debt-40481569.html"
+     }
+    ]
+   },
+   {
+    "place": "Bareilly, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/uttar-pradesh/bareilly-city-canine-adenovirus-killing-bears-in-india-ivri-bareilly-report-suggests-vaccination-40481122.html"
+     }
+    ]
+   },
+   {
+    "place": "Bhiwandi, Maharashtra",
+    "category": "Fraud",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Bhiwandi Police Seize Suspected Counterfeit Polycab Electric Wires Worth ₹2.11 Lakh From Hardware Shop In Kamatghar",
+      "url": "https://www.freepressjournal.in/mumbai/bhiwandi-police-seize-suspected-counterfeit-polycab-electric-wires-worth-211-lakh-from-hardware-shop-in-kamatghar"
+     }
+    ]
+   },
+   {
+    "place": "Colva, Goa",
+    "category": "Murder",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Search continues for murdered Coimbatore woman techie's severed head, lake area under police scanner",
+      "url": "https://www.tribuneindia.com/news/india/search-continues-for-murdered-coimbatore-woman-techies-severed-head-lake-area-under-police-scanner/"
+     }
+    ]
+   },
+   {
+    "place": "Jaintia Hills, Meghalaya",
+    "category": "Murder",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Autopsy of 8 workers killed in Meghalaya mine blast to be conducted on Saturday",
+      "url": "https://www.thehindu.com/incoming/meghalaya-mine-blast-victim-autopsy-details-december-26-2026/article71858507.ece"
+     }
+    ]
+   },
+   {
+    "place": "Madikeri, Karnataka",
+    "category": "Drug Offense",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Madikeri Police Arrest Four For Illegal Drug Activities Under NDPS Act",
+      "url": "https://www.rediff.com/news/report/four-men-arrested-for-narcotic-substances-in-madikeri/20261226.htm"
+     }
+    ]
+   },
+   {
+    "place": "Singanallur, Tamil Nadu",
+    "category": "Murder",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Coimbatore Police Widen Search in Swathi Murder Case as Family Holds Off Final Rites",
+      "url": "https://www.heraldgoa.in/goa/coimbatore-police-widen-search-in-swathi-murder-case-as-family-holds-off-final-rites/500158/"
+     }
+    ]
+   }
+  ],
+  "brier": 0.076
  }
 ]
