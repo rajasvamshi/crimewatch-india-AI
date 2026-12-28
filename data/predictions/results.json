@@ -1588,5 +1588,390 @@
    }
   ],
   "brier": 0.076
+ },
+ {
+  "day": "2026-12-27",
+  "made_at": "2026-12-26T18:22:37Z",
+  "checked_at": "2026-12-28T03:03:38Z",
+  "final": true,
+  "cases": 131,
+  "top_n": 25,
+  "hits": 13,
+  "expected_hits": 16.5,
+  "simple_hits": 13,
+  "listed_cases": 99,
+  "top": [
+   {
+    "place": "Delhi",
+    "category": "Murder",
+    "p": 0.964,
+    "reported": 10,
+    "examples": [
+     {
+      "title": "South Delhi Road Rage Murder: SUV Chase Kills One, Two Arrested",
+      "url": "https://www.rediff.com/news/report/1-killed-1-injured-in-south-delhi-road-rage-incident/20261226.htm"
+     },
+     {
+      "title": "NGT orders Rs 20 lakh compensation to family of worker killed in Delhi factory fire",
+      "url": "https://www.tribuneindia.com/news/delhi/ngt-orders-rs-20-lakh-compensation-to-family-of-worker-killed-in-delhi-factory-fire/"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Assault",
+    "p": 0.928,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "One-sided love, feud led to GK gym firing: Cops",
+      "url": "https://www.newindianexpress.com/thesundaystandard/2026/Dec/27/one-sided-love-feud-led-to-gk-gym-firing-cops"
+     },
+     {
+      "title": null,
+      "url": "https://www.jagran.com/news/national-pakistani-nationals-based-in-iran-had-hatched-plot-to-attack-jewish-sites-targets-in-india-they-were-acting-at-behest-of-iranian-military-40482797.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Fraud",
+    "p": 0.857,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Zero gold, 84 fake loans: How a cooperative bank manager allegedly siphoned ₹3 crore to cover crypto losses",
+      "url": "https://www.livemint.com/news/india/zero-gold-84-fake-loans-how-a-cooperative-bank-manager-allegedly-siphoned-3-crore-to-cover-crypto-losses-11798375995036.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Drug Offense",
+    "p": 0.847,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "दिल्ली में नशा तस्करों पर पुलिस का शिकंजा, 24 घंटे में तीन गिरफ्तार, स्मैक और हेरोइन बरामद | delhi-police-cracks-down-on-drug-smugglers-three-arrested-in-24-hours-smack-heroin-recovered",
+      "url": "https://www.deshbandhu.co.in/delhi/delhi-police-cracks-down-on-drug-smugglers-three-arrested-in-24-hours-smack-heroin-recovered-338416"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Theft",
+    "p": 0.843,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Cyber Crime",
+    "p": 0.821,
+    "reported": 5,
+    "examples": [
+     {
+      "title": "दिल्ली पुलिस ने अंतर-राज्यीय साइबर धोखाधड़ी नेटवर्क का किया भंडाफोड़, लुधियाना से दो लोग गिरफ्तार - delhi police bust inter state cyber fraud network arrest two in ludhiana",
+      "url": "https://www.punjabkesari.in/national/news/delhi-police-bust-inter-state-cyber-fraud-network-arrest-two-in-ludhiana-2413256"
+     },
+     {
+      "title": "Cyber fraud: Delhi Police uncovers Rs 1.24 crore money trail, arrests two",
+      "url": "https://www.dailyexcelsior.com/cyber-fraud-delhi-police-uncovers-rs-1-24-crore-money-trail-arrests-two/"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Assault",
+    "p": 0.814,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Murder",
+    "p": 0.812,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "विराट कोहलीला चाहत्यांनीच सुनावले! धोनी-सचिनसोबत असं कधी घडलं नाही; नेमकं प्रकरण काय?",
+      "url": "https://www.prahaar.in/2026/12/27/virat-kohli-slams-fans-for-mobbing-car-in-kabini-social-media-compares-with-dhoni-and-sachin/"
+     },
+     {
+      "title": "Thane: Missing Man Found Dead At Foot Of Hill Near Khidkali Temple; Family Suspects Foul Play",
+      "url": "https://www.freepressjournal.in/mumbai/thane-missing-man-found-dead-at-foot-of-hill-near-khidkali-temple-family-suspects-foul-play"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Robbery",
+    "p": 0.766,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Fraud",
+    "p": 0.755,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Mumbai Police's EOW bust Ponzi scam, arrest man accused of cheating over 500 investors",
+      "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/article/mumbai-police-eow-bust-ponzi-scam-arrest-man-accused-of-cheating-over-500-investors-23665675"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Sexual violence",
+    "p": 0.746,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.dinamalar.com/news/india-tamil-news/woman-commits-suicide-in-train-washroom/4414468"
+     },
+     {
+      "title": null,
+      "url": "https://www.jagran.com/delhi/new-delhi-city-attempted-rape-of-young-woman-on-unchahar-express-and-accused-sent-to-tihar-jail-following-police-remand-40482599.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Snatching",
+    "p": 0.673,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Kidnapping",
+    "p": 0.657,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Drug Offense",
+    "p": 0.647,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.612,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Lucknow, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.523,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Lucknow Murder: Six Held Over Financial Dispute | Rediff-TV",
+      "url": "https://tv.rediff.com/news/lucknow-murder-six-held-over-financial-dispute/420271"
+     },
+     {
+      "title": "मॉडल और एक्टर अरनब को अपार्टमेंट की 8वीं मंजिल से नीचे फेंका, लखनऊ की बर्थडे पार्टी में कत्ल",
+      "url": "https://www.livehindustan.com/uttar-pradesh/model-and-actor-arnab-was-thrown-from-the-8th-floor-of-his-apartment-and-murdered-at-a-birthday-party-in-lucknow-201798332006455.html"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Murder",
+    "p": 0.508,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Saroornagar Police Crack Woman's Murder Case in 24 Hours; Husband Held",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/saroornagar-police-crack-womans-murder-case-in-24-hours-husband-held-2017801"
+     }
+    ]
+   },
+   {
+    "place": "Patna, Bihar",
+    "category": "Murder",
+    "p": 0.506,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "पालीगंज हत्याकांड का मुख्य आरोपी मुठभेड़ में घायल, पैर में लगी गोली",
+      "url": "https://www.tarunmitra.in/state/bihar/main-accused-of-paliganj-murder-case-injured-in-encounter-shot/article-178586"
+     },
+     {
+      "title": "Patna Police Encounter: Murder Accused Injured While Recovering Weapon",
+      "url": "https://www.rediff.com/news/report/murder-accused-injured-in-gunfight-with-patna-police/20261227.htm"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Theft",
+    "p": 0.482,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.475,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/maharashtra/pune-pune-couple-arrested-in-92-crore-bank-of-maharashtra-cyber-fraud-case-40482764.html"
+     },
+     {
+      "title": "₹92 करोड़ के बैंक साइबर फ्रॉड में पहली बड़ी गिरफ्तारी, कौन हैं पकड़े गए पति-पत्नी? 51cr कैश निकाल चुके आरोपी!",
+      "url": "https://hindi.oneindia.com/news/india/who-is-pune-husband-wife-arrested-bank-of-maharashtra-cyber-fraud-92-crore-1712737.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Arms Act",
+    "p": 0.464,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Fraud",
+    "p": 0.46,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Murder",
+    "p": 0.451,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Bhopal, Madhya Pradesh",
+    "category": "Murder",
+    "p": 0.447,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Indore, Madhya Pradesh",
+    "category": "Sexual violence",
+    "p": 0.438,
+    "reported": 1,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.freepressjournal.in/india/indore-neet-aspirant-sexual-assault-case-teacher-arrested-for-allegedly-forcing-student-to-drink-alcohol-inside-vehicle"
+     }
+    ]
+   }
+  ],
+  "missed": [
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Assault",
+    "p": 0.324,
+    "reported": 7,
+    "examples": [
+     {
+      "title": "पुण्यात पुन्हा गोळीबार: कल्याणीनगरमधील बॉलर पबच्या पार्किंगमध्ये तरुणावर फायरिंग, लॉरेन्स बिश्नोई गँगचा संबंध असल्याचा संशय - Pune Firing Incident: Youth Injured at Ballr Pub Parking in Kalyaninagar",
+      "url": "https://divyamarathi.bhaskar.com/local/maharashtra/news/yerwada-kalyaninagar-pub-parking-firing-incident-pune-140109161.html"
+     }
+    ]
+   },
+   {
+    "place": "Kanpur, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.323,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "Kanpur Murder: निर्माणाधीन मकान में पत्नी की ईंट से कूंचकर हत्या...कपड़े बदलकर सोया; भेद खुलते ही काटी हाथ की नस - ex armyman beats wife to death with brick in kanpur",
+      "url": "https://www.jagran.com/uttar-pradesh/kanpur-city-ex-armyman-beats-wife-to-death-with-brick-in-kanpur-40482448.html"
+     }
+    ]
+   },
+   {
+    "place": "Jamshedpur, Jharkhand",
+    "category": "Assault",
+    "p": 0.059,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "जमशेदपुर में महिला बैंककर्मी पर फायरिंग का आरोपी मुठभेड़ में घायल, सिपाही को भी लगी गोली",
+      "url": "https://www.tarunmitra.in/state/jharkhand/accused-of-firing-on-female-bank-employee-in-jamshedpur-constable/article-178589"
+     }
+    ]
+   },
+   {
+    "place": "Ranchi, Jharkhand",
+    "category": "Murder",
+    "p": 0.236,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Ramgarh Double Murder: Police Probe Killings Of Coal Businessman's Employees",
+      "url": "https://www.rediff.com/news/report/two-staff-members-of-coal-businessman-shot-dead-in-ramgarh/20261226.htm"
+     }
+    ]
+   },
+   {
+    "place": "Dwarka, Gujarat",
+    "category": "Murder",
+    "p": 0.038,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Delhi RTI Activist Murdered By Unidentified Assailants | Rediff-TV",
+      "url": "https://tv.rediff.com/news/delhi-rti-activist-murdered-by-unidentified-assailants/420331"
+     }
+    ]
+   },
+   {
+    "place": "Kolkata, West Bengal",
+    "category": "Cyber Crime",
+    "p": 0.043,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "2500 करोड़ की साइबर ठगी मामले में कोलकाता से सरगना वजाहत खान गिरफ्तार, पाक ऑपरेटर के सीधे संपर्क में था आरोपी - kingpin arrested from kolkata in rs 2500 crore cyber fraud case",
+      "url": "https://www.jagran.com/news/national-kingpin-arrested-from-kolkata-in-rs-2500-crore-cyber-fraud-case-40482465.html"
+     }
+    ]
+   },
+   {
+    "place": "Jamshedpur, Jharkhand",
+    "category": "Murder",
+    "p": 0.082,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/jharkhand/jamshedpur-jamshedpur-police-encounters-7-shootouts-in-2-years-1-killed-40482610.html"
+     }
+    ]
+   },
+   {
+    "place": "Ranchi, Jharkhand",
+    "category": "Assault",
+    "p": 0.1,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/jharkhand/ranchi-police-encounter-rahul-jaiswal-shot-5-others-arrested-in-ranchi-40482979.html"
+     }
+    ]
+   }
+  ],
+  "brier": 0.07416
  }
 ]
