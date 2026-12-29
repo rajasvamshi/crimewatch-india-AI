@@ -1973,5 +1973,398 @@
    }
   ],
   "brier": 0.07416
+ },
+ {
+  "day": "2026-12-28",
+  "made_at": "2026-12-27T15:03:41Z",
+  "checked_at": "2026-12-29T04:01:16Z",
+  "final": true,
+  "cases": 104,
+  "top_n": 25,
+  "hits": 13,
+  "expected_hits": 16.5,
+  "simple_hits": 12,
+  "listed_cases": 80,
+  "top": [
+   {
+    "place": "Delhi",
+    "category": "Murder",
+    "p": 0.962,
+    "reported": 5,
+    "examples": [
+     {
+      "title": "Woman among 2 killed in fire at Delhi guest house; 9 rescued",
+      "url": "https://www.tribuneindia.com/news/delhi/woman-among-2-killed-in-fire-at-delhi-guest-house-9-rescued/"
+     },
+     {
+      "title": "Delhi road rage murder: CCTV shows Scorpio chasing Kia Sonet, ramming it 7-8 times",
+      "url": "https://www.moneycontrol.com/city/delhi-road-rage-death-cctv-shows-scorpio-chasing-kia-sonet-ramming-it-7-8-times-article-14112076.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Assault",
+    "p": 0.913,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "एक ही फल से चाहिए डबल पोषण? तो साइड में रख दें चाकू, हमेशा छिलके के साथ ही खाएं ये 8 Fruits - want double nutrition from one fruit put the knife away and eat these 8 fruits with the peel",
+      "url": "https://www.jagran.com/lifestyle/food-news-want-double-nutrition-from-one-fruit-put-the-knife-away-and-eat-these-8-fruits-with-the-peel-40482834.html"
+     },
+     {
+      "title": "Two arrested for assaulting youth, brandishing firearm in Delhi's Mustafabad area",
+      "url": "https://ianslive.in/two-arrested-for-assault-brandishing-firearm-in-public-in-delhis-mustafabad--20261228122935"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Drug Offense",
+    "p": 0.839,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "263 people arrested, drugs seized during Delhi Police's anti-narcotics crackdown",
+      "url": "https://www.hindustantimes.com/cities/delhi-news/263-people-arrested-drugs-seized-during-delhi-polices-anti-narcotics-crackdown-101798435280264.html"
+     },
+     {
+      "title": null,
+      "url": "https://www.jagran.com/jharkhand/koderma-koderma-rpf-seizes-15-kg-opium-worth-80-lakh-at-railway-station-40484016.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Cyber Crime",
+    "p": 0.83,
+    "reported": 5,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/news/national-centre-issues-advisory-to-tackle-the-threat-of-digital-arrest-losses-amount-to-rs-55000-crore-40483438.html"
+     },
+     {
+      "title": "Over 66 lakh cyber fraud complaints, Rs 55,000 crore lost in five years",
+      "url": "https://www.tribuneindia.com/news/india/over-66-lakh-cyber-fraud-complaints-rs-55000-crore-lost-in-five-years/"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Fraud",
+    "p": 0.826,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Senior journalist cheated of ₹40.59 lakh; accused's bank accounts linked to ₹6 crore fraud",
+      "url": "https://www.hindustantimes.com/india-news/senior-journalist-cheated-of-rs-40-59-lakh-accused-s-bank-accounts-linked-to-rs-6-crore-fraud-101798448616285.html"
+     },
+     {
+      "title": "Delhi Police Nabs Proclaimed Offender In Major Crypto Fraud Case | Rediff-TV",
+      "url": "https://tv.rediff.com/news/delhi-police-nabs-proclaimed-offender-in-major-crypto-fraud-case/420481"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Theft",
+    "p": 0.797,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Assault",
+    "p": 0.785,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Mumbai: Police Firing On Bishnoi Gang Accused After Nearly 16 Years Sparks Debate Over Return Of 'Half-Encounters'",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-police-firing-on-bishnoi-gang-accused-after-nearly-16-years-sparks-debate-over-return-of-half-encounters"
+     },
+     {
+      "title": "Bollywood celebrities threatened in 2026: 11 Bollywood Stars Reportedly Targeted by Gang Threats and Attacks in 2026",
+      "url": "https://bangaloremirror.indiatimes.com/entertainment/bollywood/under-threat/articleshow/137093581.cms"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Murder",
+    "p": 0.781,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Robbery",
+    "p": 0.758,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Fraud",
+    "p": 0.745,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Old loan frauds push bank fraud amount to ₹48,379 crore in FY26",
+      "url": "https://www.livemint.com/industry/old-loan-frauds-push-bank-fraud-amount-to-48-379-crore-in-fy26-11798463237139.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Sexual violence",
+    "p": 0.74,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Snatching",
+    "p": 0.661,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Kidnapping",
+    "p": 0.649,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Drug Offense",
+    "p": 0.644,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "Six Including Three Women Arrested For Alleged Drug Peddling Outside Nerul Station, Narcotics Worth ₹3.17 Lakh Seized",
+      "url": "https://www.freepressjournal.in/mumbai/six-including-three-women-arrested-for-alleged-drug-peddling-outside-nerul-station-narcotics-worth-317-lakh-seized"
+     },
+     {
+      "title": "पूकी से हेरोइन, डेलुलु से LSD: ड्रग्स के कोड बने Gen G स्लैंग, मुंबई पुलिस ने डिकोड की भाषा - mumbai police decodes gen z drug slang and codewords",
+      "url": "https://www.jagran.com/maharashtra/mumbai-mumbai-police-decodes-gen-z-drug-slang-and-codewords-40483472.html"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.615,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "हैकरों के निशाने पर Axis Bank, साइबर अटैक का पता चला; शुरुआती जांच के बाद बैंक ने उठाए बड़े कदम - axis bank detects cybersecurity incident says banking services remain unaffecte",
+      "url": "https://www.punjabkesari.in/business/news/axis-bank-detects-cybersecurity-incident-says-banking-services-remain-unaffecte-2413522"
+     },
+     {
+      "title": "Retired engineer, wife lose ₹1.55 crore to 'digital arrest' fraud in Kota",
+      "url": "https://www.hindustantimes.com/india-news/retired-engineer-wife-lose-rs-1-55-crore-to-digital-arrest-fraud-in-kota-101798454791069.html"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Assault",
+    "p": 0.581,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Lucknow, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.556,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "लखनऊ मॉडल हत्याः 10वें से आठवें माले पर खींचकर लाए, फिर नीचे फेंक दिया",
+      "url": "https://www.livehindustan.com/uttar-pradesh/lucknow-model-murder-dragged-from-the-10th-floor-to-the-8th-then-thrown-down-201798419470358.html"
+     },
+     {
+      "title": null,
+      "url": "https://www.jagran.com/uttar-pradesh/lucknow-city-unnao-double-murder-kin-block-lucknowhardoi-highway-demanding-arrests-40483767.html"
+     }
+    ]
+   },
+   {
+    "place": "Patna, Bihar",
+    "category": "Murder",
+    "p": 0.531,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "पटना में 11वीं के छात्र की हत्या से सनसनी",
+      "url": "https://www.tarunmitra.in/education-employment/sensation-due-to-murder-of-11th-class-student-in-patna/article-178719"
+     },
+     {
+      "title": "पटना में छात्र को पहले गोली मारी फिर शव को ट्रक के नीचे फेंक दिया, लव अफेयर में दोस्तों पर मर्डर का इल्जाम",
+      "url": "https://www.livehindustan.com/bihar/student-shot-dead-by-friends-and-dead-body-thrown-under-truck-murder-in-love-affair-patna-phulwarisharif-201798425991201.html"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.507,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "बैंक ऑफ महाराष्ट्र साइबर फ्रॉड मामले में पुणे पुलिस की कार्रवाई, दंपती गिरफ्तार",
+      "url": "https://hindi.business-standard.com/india-news/bank-of-maharashtra-cyber-fraud-couple-arrested-id-17950538329/"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Murder",
+    "p": 0.497,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Murder",
+    "p": 0.464,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Coimbatore techie murder: police get three-day custody of Sanjay",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-techie-murder-police-get-three-day-custody-of-sanjay/article71865244.ece"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Arms Act",
+    "p": 0.46,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Fraud",
+    "p": 0.454,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Theft",
+    "p": 0.455,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Indore, Madhya Pradesh",
+    "category": "Sexual violence",
+    "p": 0.441,
+    "reported": 0,
+    "examples": []
+   }
+  ],
+  "missed": [
+   {
+    "place": "Bhiwandi, Maharashtra",
+    "category": "Assault",
+    "p": 0.031,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Bhiwandi man stabbed to death, friend injured after objecting to public urination",
+      "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/article/bhiwandi-man-stabbed-to-death-friend-injured-after-objecting-to-four-men-urinating-on-road-23665876"
+     }
+    ]
+   },
+   {
+    "place": "Ballia, Bihar",
+    "category": "Domestic Violence",
+    "p": 0.034,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "UP Woman Alleges Dowry Harassment, Cruelty By Husband And In-Laws | Rediff-TV",
+      "url": "https://tv.rediff.com/news/up-woman-alleges-dowry-harassment-cruelty-by-husband-and-inlaws/420476"
+     }
+    ]
+   },
+   {
+    "place": "Dwarka, Gujarat",
+    "category": "Murder",
+    "p": 0.102,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Main accused in RTI activist's murder shot in police encounter in Delhi's Dwarka; three arrested",
+      "url": "https://www.thehindu.com/news/cities/Delhi/main-accused-in-rti-activists-murder-shot-in-police-encounter-in-delhis-dwarka-three-arrested/article71863905.ece"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Arms Act",
+    "p": 0.2,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Mumbai crime: Cab driver threatened with firearm near NESCO Gate, accused taken into custody",
+      "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/article/mumbai-crime-cab-driver-threatened-with-firearm-near-nesco-gate-accused-taken-into-custody-23665781"
+     }
+    ]
+   },
+   {
+    "place": "Faridabad, Haryana",
+    "category": "Murder",
+    "p": 0.248,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "4 Faridabad residents killed, 3 hurt as car falls into gorge in Mussoorie",
+      "url": "https://www.tribuneindia.com/news/faridabad/4-faridabad-residents-killed-3-hurt-as-car-falls-into-gorge-in-mussoorie/"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Fraud",
+    "p": 0.312,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "BoM fraud: Couple arrested in Pune, crypto transactions surface",
+      "url": "https://www.siasat.com/bom-fraud-couple-arrested-in-pune-crypto-transactions-surface-3609294/"
+     }
+    ]
+   },
+   {
+    "place": "Kolkata, West Bengal",
+    "category": "Murder",
+    "p": 0.327,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Bengal Police Firing: 'ठंडे दिमाग से की गई हत्या न्याय नहीं'- ट्रक ड्राइवर की मौत पर राहुल गांधी",
+      "url": "https://hindi.oneindia.com/news/india/bengal-police-firing-rahul-gandhi-says-cold-blooded-killing-is-not-justice-on-rubel-sheikh-death-1713135.html"
+     }
+    ]
+   },
+   {
+    "place": "Anjuna, Goa",
+    "category": "Drug Offense",
+    "p": 0,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "गोवा: अंजुना पुलिस की बड़ी कार्रवाई, जर्मन नागरिक से एलएसडी और जीबीएल ड्रग्स बरामद, 60 हजार का माल जब्त",
+      "url": "https://www.deshbandhu.co.in/goa/goa-major-action-by-anjuna-police-lsd-and-gbl-drugs-recovered-from-a-german-national-contraband-worth-60000-seized-338449"
+     }
+    ]
+   }
+  ],
+  "brier": 0.07393
  }
 ]
