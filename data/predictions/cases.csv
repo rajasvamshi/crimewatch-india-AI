@@ -5676,3 +5676,132 @@ t,place,state,category,lat,lon
 20815.9583,"Pune, Maharashtra",Maharashtra,Kidnapping,18.5333,73.8667
 20815.9583,"Bhiwandi, Maharashtra",Maharashtra,Assault,19.3,73.0667
 20815.9688,"Dhanbad, Jharkhand",Jharkhand,Robbery,23.8,86.45
+20816.0000,"Bulandshahr, Uttar Pradesh",Uttar Pradesh,Murder,28.4,77.85
+20816.0000,"Pune, Maharashtra",Maharashtra,Fraud,18.5333,73.8667
+20816.0000,"Kaimur, Madhya Pradesh",Madhya Pradesh,Murder,23.3833,79.75
+20816.0000,"Dausa, Rajasthan",Rajasthan,Murder,26.8833,76.3333
+20816.0000,Delhi,Delhi,Assault,28.6139,77.209
+20816.0000,"Bareilly, Uttar Pradesh",Uttar Pradesh,Assault,28.35,79.4167
+20816.0208,"Bareilly, Uttar Pradesh",Uttar Pradesh,Murder,28.35,79.4167
+20816.0208,"Rourkela, Odisha",Odisha,Cyber Crime,22.2,84.8833
+20816.0208,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
+20816.0312,"Kaithal, Haryana",Haryana,Cyber Crime,29.8,76.3833
+20816.0312,"Kurukshetra, Haryana",Haryana,Drug Offense,30.0,76.75
+20816.0312,"Jalandhar, Punjab",Punjab,Drug Offense,31.3256,75.5792
+20816.0521,Delhi,Delhi,Fraud,28.6139,77.209
+20816.0729,"Jaipur, Rajasthan",Rajasthan,Fraud,26.9167,75.8167
+20816.0833,"Patna City, Bihar",Bihar,Assault,25.5833,85.25
+20816.0938,Delhi,Delhi,Sexual violence,28.6139,77.209
+20816.0938,"Mumbai, Maharashtra",Maharashtra,Fraud,18.975,72.8258
+20816.0938,"Manipur, Uttar Pradesh",Uttar Pradesh,Murder,27.0529,79.3583
+20816.1146,"Bengaluru, Karnataka",Karnataka,Cyber Crime,12.9833,77.5833
+20816.1146,"Pune, Maharashtra",Maharashtra,Assault,18.5333,73.8667
+20816.1146,Delhi,Delhi,Assault,28.6139,77.209
+20816.1250,"Bengaluru, Karnataka",Karnataka,Cyber Crime,12.9833,77.5833
+20816.1354,"Kharar, Uttar Pradesh",Uttar Pradesh,Robbery,24.3667,82.95
+20816.1354,"Amritsar, Punjab",Punjab,Murder,31.6331,74.8656
+20816.1354,"Dwarka, Gujarat",Gujarat,Murder,22.2394,68.9678
+20816.1354,Haryana,Haryana,Murder,29.6161,76.9806
+20816.1354,"Tarn Taran, Punjab",Punjab,Drug Offense,31.45,74.9253
+20816.1354,"Mustafabad, Haryana",Haryana,Assault,30.2,77.15
+20816.2396,"Bengaluru, Karnataka",Karnataka,Fraud,12.9833,77.5833
+20816.2708,"Gurudwara, Haryana",Haryana,Assault,29.3925,76.9719
+20816.3021,"Singur, West Bengal",West Bengal,Assault,22.8092,88.2294
+20816.3542,"Koregaon, Maharashtra",Maharashtra,Murder,18.65,74.0833
+20816.3646,Delhi,Delhi,Murder,28.6139,77.209
+20816.3646,Bihar,Bihar,Fraud,25.1833,85.5167
+20816.3646,Delhi,Delhi,Murder,28.6139,77.209
+20816.3854,"Patna, Bihar",Bihar,Murder,25.6,85.1167
+20816.4167,"Ernakulam, Kerala",Kerala,Arson,9.9833,76.2833
+20816.4271,Delhi,Delhi,Cyber Crime,28.6139,77.209
+20816.4375,"Panaji, Goa",Goa,Fraud,15.4833,73.8333
+20816.4479,"Dashapalla, Odisha",Odisha,Assault,20.35,84.85
+20816.4479,"Manipur, Uttar Pradesh",Uttar Pradesh,Murder,27.0529,79.3583
+20816.4583,"Kaithal, Haryana",Haryana,Assault,29.8,76.3833
+20816.4583,"Pune, Maharashtra",Maharashtra,Kidnapping,18.5333,73.8667
+20816.4583,"Ranchi, Jharkhand",Jharkhand,Murder,23.35,85.3333
+20816.4583,"Imphal, Manipur",Manipur,Murder,24.8167,93.95
+20816.4688,"Jaipur, Rajasthan",Rajasthan,Theft,26.9167,75.8167
+20816.4688,"Ayodhya, Uttar Pradesh",Uttar Pradesh,Robbery,26.8,82.2
+20816.4792,"Baroda, Gujarat",Gujarat,Theft,22.3,73.2
+20816.4792,"Kolkata, West Bengal",West Bengal,Cyber Crime,22.5697,88.3697
+20816.4896,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
+20816.5208,"Kanpur, Uttar Pradesh",Uttar Pradesh,Murder,26.4667,80.35
+20816.5312,"Phillaur, Punjab",Punjab,Fraud,31.0292,75.7842
+20816.5312,"Kangra, Himachal Pradesh",Himachal Pradesh,Drug Offense,32.1,76.2667
+20816.5521,"Araria, Bihar",Bihar,Theft,26.15,87.5167
+20816.5521,Delhi,Delhi,Kidnapping,28.6139,77.209
+20816.5625,"Hyderabad, Telangana",Telangana,Assault,17.3753,78.4744
+20816.5833,"Pune, Maharashtra",Maharashtra,Cyber Crime,18.5333,73.8667
+20816.5833,"Hazira, Haryana",Haryana,Kidnapping,29.3167,75.0833
+20816.5833,"Mumbai, Maharashtra",Maharashtra,Assault,18.975,72.8258
+20816.5833,"Jabalpur, Madhya Pradesh",Madhya Pradesh,Sexual violence,23.1667,79.95
+20816.5938,"Gurugram, Haryana",Haryana,Murder,28.4667,77.0333
+20816.5938,Delhi,Delhi,Theft,28.6139,77.209
+20816.6042,"Mumbai, Maharashtra",Maharashtra,Cyber Crime,18.975,72.8258
+20816.6146,Delhi,Delhi,Cyber Crime,28.6139,77.209
+20816.6146,Delhi,Delhi,Assault,28.6139,77.209
+20816.6250,"Hoshiarpur, Punjab",Punjab,Murder,31.5322,75.9172
+20816.6354,"Raipur, Chhattisgarh",Chhattisgarh,Drug Offense,21.2333,81.6333
+20816.6562,"Rahata, Maharashtra",Maharashtra,Fraud,19.7167,74.4833
+20816.6562,"Pune, Maharashtra",Maharashtra,Cyber Crime,18.5333,73.8667
+20816.6562,"Guwahati, Assam",Assam,Drug Offense,26.1833,91.7333
+20816.6562,"Maligaon, Rajasthan",Rajasthan,Murder,28.2208,75.4933
+20816.6562,"Pune, Maharashtra",Maharashtra,Assault,18.5333,73.8667
+20816.6771,"Vizianagaram, Andhra Pradesh",Andhra Pradesh,Fraud,18.1167,83.4167
+20816.6771,"Dombivli, Maharashtra",Maharashtra,Murder,19.2167,73.0833
+20816.6771,"Patna, Bihar",Bihar,Assault,25.6,85.1167
+20816.6771,Delhi,Delhi,Murder,28.6139,77.209
+20816.6771,"West Godavari, Andhra Pradesh",Andhra Pradesh,Murder,16.7,81.1
+20816.6771,Delhi,Delhi,Assault,28.6139,77.209
+20816.7083,"Nehrunagar, Tamil Nadu",Tamil Nadu,Assault,13.0644,80.2806
+20816.7083,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
+20816.7083,"Mumbai, Maharashtra",Maharashtra,Burglary,18.975,72.8258
+20816.7083,"Bhopal, Madhya Pradesh",Madhya Pradesh,Murder,23.2667,77.4
+20816.7396,Delhi,Delhi,Sexual violence,28.6139,77.209
+20816.7396,"Palghar, Maharashtra",Maharashtra,Murder,19.6833,72.75
+20816.7396,"Kalyan, Maharashtra",Maharashtra,Murder,19.25,73.15
+20816.7396,Delhi,Delhi,Assault,28.6139,77.209
+20816.7396,"Patna, Bihar",Bihar,Assault,25.6,85.1167
+20816.7500,"Unnao, Uttar Pradesh",Uttar Pradesh,Fraud,26.5333,80.5
+20816.7500,Chhattisgarh,Chhattisgarh,Murder,21.5,81.75
+20816.7500,"Hyderabad, Telangana",Telangana,Drug Offense,17.3753,78.4744
+20816.7500,"Hyderabad, Telangana",Telangana,Sexual violence,17.3753,78.4744
+20816.7604,"Igatpuri, Maharashtra",Maharashtra,Murder,19.7,73.55
+20816.7708,"Yelahanka, Karnataka",Karnataka,Fraud,13.1075,77.6003
+20816.7917,"Khandwa, Madhya Pradesh",Madhya Pradesh,Drug Offense,21.8333,76.3333
+20816.8021,"Satara, Maharashtra",Maharashtra,Murder,17.6833,73.9833
+20816.8021,"Gurugram, Haryana",Haryana,Murder,28.4667,77.0333
+20816.8125,"Manoharthana, Rajasthan",Rajasthan,Fraud,24.2333,76.8
+20816.8229,"Igatpuri, Maharashtra",Maharashtra,Cyber Crime,19.7,73.55
+20816.8229,"Koppal, Karnataka",Karnataka,Fraud,15.35,76.15
+20816.8438,"Adilabad, Telangana",Telangana,Cyber Crime,19.6667,78.5333
+20816.8438,"Lucknow, Uttar Pradesh",Uttar Pradesh,Murder,26.85,80.9167
+20816.8438,Delhi,Delhi,Assault,28.6139,77.209
+20816.8438,"Quepem, Goa",Goa,Assault,15.2167,74.0667
+20816.8438,"Mangalam, Tamil Nadu",Tamil Nadu,Sexual violence,11.6333,79.3
+20816.8438,Delhi,Delhi,Cyber Crime,28.6139,77.209
+20816.8646,"Ernakulam, Kerala",Kerala,Cyber Crime,9.9833,76.2833
+20816.8750,"Moula-Ali, Andhra Pradesh",Andhra Pradesh,Cyber Crime,17.4631,78.5586
+20816.8750,"Bengaluru, Karnataka",Karnataka,Cyber Crime,12.9833,77.5833
+20816.8854,"Bhadohi, Uttar Pradesh",Uttar Pradesh,Sexual violence,25.4167,82.5667
+20816.8854,"Bengaluru, Karnataka",Karnataka,Fraud,12.9833,77.5833
+20816.8854,"Champanagar, Bihar",Bihar,Murder,25.9,87.3333
+20816.8854,"Bahraich, Uttar Pradesh",Uttar Pradesh,Drug Offense,27.5833,81.6
+20816.8854,"Kunnamkulam, Kerala",Kerala,Theft,10.65,76.0833
+20816.8854,"Hoshiarpur, Punjab",Punjab,Murder,31.5322,75.9172
+20816.8854,"Gopalganj, Bihar",Bihar,Assault,26.4667,84.4333
+20816.9062,"Prakasam, Andhra Pradesh",Andhra Pradesh,Murder,15.5,79.5
+20816.9062,"Jammu, Jammu And Kashmir",Jammu And Kashmir,Murder,32.7333,74.8667
+20816.9167,Delhi,Delhi,Assault,28.6139,77.209
+20816.9271,"Tiruppur, Tamil Nadu",Tamil Nadu,Murder,11.1,77.35
+20816.9271,"Gopalganj, Bihar",Bihar,Murder,26.4667,84.4333
+20816.9375,Delhi,Delhi,Sexual violence,28.6139,77.209
+20816.9375,"Kolkata, West Bengal",West Bengal,Sexual violence,22.5697,88.3697
+20816.9375,"Pune, Maharashtra",Maharashtra,Assault,18.5333,73.8667
+20816.9479,"Bengaluru, Karnataka",Karnataka,Murder,12.9833,77.5833
+20816.9583,"Faridabad, Haryana",Haryana,Murder,28.4333,77.3167
+20816.9583,"Mumbai, Maharashtra",Maharashtra,Theft,18.975,72.8258
+20816.9583,"Sundar Nagar, Himachal Pradesh",Himachal Pradesh,Murder,31.5333,76.8833
+20816.9583,"Ambernath, Maharashtra",Maharashtra,Drug Offense,19.1833,73.1667
+20816.9688,"Lucknow, Uttar Pradesh",Uttar Pradesh,Assault,26.85,80.9167

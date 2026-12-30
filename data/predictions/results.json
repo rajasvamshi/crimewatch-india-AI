@@ -2366,5 +2366,405 @@
    }
   ],
   "brier": 0.07393
+ },
+ {
+  "day": "2026-12-29",
+  "made_at": "2026-12-27T19:41:21Z",
+  "checked_at": "2026-12-30T01:35:27Z",
+  "final": true,
+  "cases": 129,
+  "top_n": 25,
+  "hits": 16,
+  "expected_hits": 16.8,
+  "simple_hits": 14,
+  "listed_cases": 77,
+  "top": [
+   {
+    "place": "Delhi",
+    "category": "Murder",
+    "p": 0.96,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Delhi cops to seek electrical probe of e-rickshaws parked below guesthouse after 2 killed in fire",
+      "url": "https://www.hindustantimes.com/india-news/delhi-police-to-seek-electrical-probe-of-e-rickshaws-parked-below-guesthouse-after-2-killed-in-fire-kabir-nagar-101798511194009.html"
+     },
+     {
+      "title": "Delhi Metro murder case: Police issue public appeal seeking eyewitnesses to assault over seat dispute",
+      "url": "https://news.webindia123.com/news/Articles/India/20261229/4537847.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Assault",
+    "p": 0.914,
+    "reported": 7,
+    "examples": [
+     {
+      "title": "Left Parties Slam US Attack on Cuba, Urge India to Press Washington to Halt It",
+      "url": "https://www.deccanchronicle.com/nation/politics/left-parties-condemn-us-attack-on-cuba-urge-india-to-press-us-to-stop-aggression-2018208"
+     },
+     {
+      "title": "Connaught Place Assault: Drunk Men Attack Eatery Employee With Rod, Bottle",
+      "url": "https://www.rediff.com/news/report/drunk-men-assault-connaught-place-eatery-employee-with-rod-bottle/20261228.htm"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Cyber Crime",
+    "p": 0.846,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "एसबीआई और एक्सीस बैंक के बाद बंधन बैंक पर साइबर हमला, एक हफ्ते में 6 वित्तीय संस्थान निशाने पर; ग्राहकों का पैसा कितना सुरक्षित? | bandhan-bank-cyber-attack-axis-sbi-boi-banking-security-update",
+      "url": "https://www.deshbandhu.co.in/featured-news/bandhan-bank-cyber-attack-axis-sbi-boi-banking-security-update-338612"
+     },
+     {
+      "title": "बैंकों पर साइबर हमलों की बाढ़, एक्सिस बैंक भी निशाने पर; 11 वित्तीय संस्थानों में मची हलचल | cyber-attacks-on-indian-banks-axis-bank-11-financial-institutions-security-alert",
+      "url": "https://www.deshbandhu.co.in/business/cyber-attacks-on-indian-banks-axis-bank-11-financial-institutions-security-alert-338652"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Fraud",
+    "p": 0.845,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "'20 custodial deaths, 10 fake encounters in Bengal': Pawan Khera alleges breakdown of law and order, says Oppn staged RS walkout",
+      "url": "https://news.webindia123.com/news/Articles/India/20261228/4537433.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Drug Offense",
+    "p": 0.836,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Theft",
+    "p": 0.797,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "दिल्ली-जयपुर हाईवे पर गोवंश चोरी की कोशिश नाकाम, स्कॉर्पियो पर फेंकी स्टेपनी; टायर पंक्चर होने के बाद फरार हुए आरोपी - attempt to steal cattle on the delhi jaipur highway foiled",
+      "url": "https://haryana.punjabkesari.in/haryana/news/attempt-to-steal-cattle-on-the-delhi-jaipur-highway-foiled-2413994"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Murder",
+    "p": 0.784,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Assault",
+    "p": 0.78,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Mumbai's Koli Women In The Firing Line As ₹1,000 Fine Warning Over Fish Water Spills Raises Concerns",
+      "url": "https://www.freepressjournal.in/mumbai/mumbais-koli-women-in-the-firing-line-as-1000-fine-warning-over-fish-water-spills-raises-concerns"
+     },
+     {
+      "title": "Maitreyi Ramakrishnan celebrates 25th birthday with a trip to 'Attack on Titan' birthplace",
+      "url": "https://ianslive.in/maitreyi-ramakrishnan-celebrates-25th-birthday-with-a-trip-to-attack-on-titan-birthplace--20261229084808"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Robbery",
+    "p": 0.757,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Fraud",
+    "p": 0.754,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "11 Booked For Alleged Forgery Of Redevelopment Consent Documents At Kasturi Housing Society In Sanpada",
+      "url": "https://www.freepressjournal.in/mumbai/11-booked-for-alleged-forgery-of-redevelopment-consent-documents-at-kasturi-housing-society-in-sanpada"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Sexual violence",
+    "p": 0.743,
+    "reported": 3,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.mathrubhumi.com/technology/news/meity-raises-concern-meta-content-takedowns-india-i34vkj4r"
+     },
+     {
+      "title": null,
+      "url": "https://www.rediff.com/news/report/man-wanted-in-pocso-case-arrested-in-delhi-after-days-long-police-search/20261229.htm"
+     }
+    ]
+   },
+   {
+    "place": "Patna, Bihar",
+    "category": "Murder",
+    "p": 0.743,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "पहले फोन पर पैसों की डिमांड, फिर घर में घुस युवक की चाकू गोद कर हत्या; पटना में सनसनीखेज मर्डर",
+      "url": "https://www.livehindustan.com/bihar/miscreants-demands-money-on-phone-then-stabbed-man-after-enter-in-house-patna-crime-201798513877020.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Snatching",
+    "p": 0.664,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Kidnapping",
+    "p": 0.639,
+    "reported": 1,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/delhi/new-delhi-city-police-ahtu-126-missing-children-recovered-two-women-head-constables-seema-suman-find-300-40484861.html"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Drug Offense",
+    "p": 0.629,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.602,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "बैंकिंग सेक्टर से आई बड़ी खबर, अब ये बैंक साइबर अटैक की चपेट में, सभी बैंकिंग-डिजिटल पेमेंट सेवाएं बिना किसी रुकावट के जारी - bandhan bank cybersecurity banking operations private sector",
+      "url": "https://www.punjabkesari.in/national/news/bandhan-bank-cybersecurity-banking-operations-private-sector-2413984"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Assault",
+    "p": 0.575,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Pune Pub Firing Case: Fourth Arrest, Rohit Godara Gang Links Probed",
+      "url": "https://www.rediff.com/news/report/pune-pub-firing-man-held-for-coordinating-four-in-custody/20261228.htm"
+     },
+     {
+      "title": "Ballr Pub Firing Case: Pune Police Alerted In June, Why No Preventive Action? Asks Ravindra Dhangekar",
+      "url": "https://www.freepressjournal.in/pune/ballr-pub-firing-case-pune-police-alerted-in-june-why-no-preventive-action-asks-ravindra-dhangekar"
+     }
+    ]
+   },
+   {
+    "place": "Lucknow, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.551,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "खेत में सो रहे ट्रक चालक की भारी वस्तु से हत्या सिर पर किए कई वार",
+      "url": "https://www.tarunmitra.in/state/uttar-pradesh/the-truck-driver-sleeping-in-the-field-was-murdered-and/article-179024"
+     }
+    ]
+   },
+   {
+    "place": "Bhopal, Madhya Pradesh",
+    "category": "Assault",
+    "p": 0.507,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Murder",
+    "p": 0.488,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Coimbatore murder: Accused R Sanjay's parents shifted to Salem police department",
+      "url": "https://www.hindustantimes.com/india-news/coimbatore-murder-accused-r-sanjay-s-parents-shifted-to-salem-police-department-101798562396693.html"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Murder",
+    "p": 0.487,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.484,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Pune Police Website Hacked? Betting App Link Displayed",
+      "url": "https://www.freepressjournal.in/pune/pune-police-website-hacked-betting-app-link-displayed"
+     },
+     {
+      "title": "Pune Police Website Not Hacked; Old Vendor's Domain Acquired By New Owner, Says Addl CP Tejaswi Satpute",
+      "url": "https://www.freepressjournal.in/pune/pune-police-website-not-hacked-old-vendors-domain-acquired-by-new-owner-says-addl-cp-tejaswi-satpute"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Theft",
+    "p": 0.467,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Mumbai Crime News : मुंबईत चोरट्याची नवी शक्कल! आग लागल्याची खोटी माहिती देत फ्लॅटमध्ये शिरण्याचा प्रयत्न",
+      "url": "https://www.prahaar.in/2026/12/29/new-trick-for-thieves-in-mumbai-attempt-to-enter-flat-by-falsely-informing-of-fire/"
+     },
+     {
+      "title": "Labourer Arrested For Allegedly Smashing ATM With Hammer After Failed Theft Attempt At Borivali Station",
+      "url": "https://www.freepressjournal.in/mumbai/labourer-arrested-for-allegedly-smashing-atm-with-hammer-after-failed-theft-attempt-at-borivali-station"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Arms Act",
+    "p": 0.456,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Fraud",
+    "p": 0.451,
+    "reported": 0,
+    "examples": []
+   }
+  ],
+  "missed": [
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Cyber Crime",
+    "p": 0.111,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Bengaluru Firm Proprietor Among Three Held In Multi-Crore Cyber Fraud Case",
+      "url": "https://www.rediff.com/news/report/three-held-in-share-market-scam-linked-to-bank-of-maharashtra-cyber-fraud/20261228.htm"
+     }
+    ]
+   },
+   {
+    "place": "Hoshiarpur, Punjab",
+    "category": "Murder",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/punjab/hoshiarpur-pratham-sharma-murder-gangster-sonu-majara-mastermind-3-arrested-40484995.html"
+     }
+    ]
+   },
+   {
+    "place": "Manipur, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.045,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Manipur में खूनी हमला! उग्रवादियों ने वाहनों पर बरसाईं गोलियां, Nagas समुदाय के 7 लोगों की हत्या-एक घायल",
+      "url": "https://hindi.oneindia.com/news/india/manipur-violence-7-nagas-killed-one-injured-suspected-militant-attack-in-kamjong-ambush-news-hindi-1713823.html"
+     }
+    ]
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Fraud",
+    "p": 0.251,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "​'I suggested coffee, but she wanted dinner and drinks': Man calls Bengaluru dating scene 'scary', internet suspects a scam",
+      "url": "https://timesofindia.indiatimes.com/relationships/i-suggested-coffee-but-she-wanted-dinner-and-drinks-bengaluru-man-calls-dating-scene-scary-after-woman-he-matched-with-online-allegedly-ghosts-him-following-dinner-date/articleshow/137102998.cms"
+     }
+    ]
+   },
+   {
+    "place": "Gurugram, Haryana",
+    "category": "Murder",
+    "p": 0.253,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "चारे में यूरिया मिलाकर की 32 गौवंश की हत्या, SIT ने किए दो गिरफ्तार - 32 cattle killed after urea was mixed into their fodder",
+      "url": "https://haryana.punjabkesari.in/haryana/news/32-cattle-killed-after-urea-was-mixed-into-their-fodder-2414045"
+     }
+    ]
+   },
+   {
+    "place": "Patna, Bihar",
+    "category": "Assault",
+    "p": 0.294,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Patna Stabbing Death: Police Investigate Altercation - Rediff.com India News",
+      "url": "https://www.rediff.com/news/report/man-stabbed-to-death-in-patna-after-altercation/20261229.htm"
+     }
+    ]
+   },
+   {
+    "place": "Adilabad, Telangana",
+    "category": "Cyber Crime",
+    "p": 0,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Adilabad police arrest cyber fraudster involved in ₹41 crore fake airline job racket",
+      "url": "https://www.thehindu.com/news/national/telangana/adilabad-police-arrest-cyber-fraudster-involved-in-41-crore-fake-airline-job-racket/article71868994.ece"
+     }
+    ]
+   },
+   {
+    "place": "Ambernath, Maharashtra",
+    "category": "Drug Offense",
+    "p": 0,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Ambernath Police Bust Odisha-To-Maharashtra Cannabis Smuggling Attempt Through Courier Service; Drugs Worth ₹12.37 Lakh Seized, 2 Arrested",
+      "url": "https://www.freepressjournal.in/mumbai/ambernath-police-bust-odisha-to-maharashtra-cannabis-smuggling-attempt-through-courier-service-drugs-worth-1237-lakh-seized-2-arrested"
+     }
+    ]
+   }
+  ],
+  "brier": 0.06696
  }
 ]
