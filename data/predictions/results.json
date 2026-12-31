@@ -2766,5 +2766,401 @@
    }
   ],
   "brier": 0.06696
+ },
+ {
+  "day": "2026-12-30",
+  "made_at": "2026-12-28T21:36:49Z",
+  "checked_at": "2026-12-31T03:03:43Z",
+  "final": true,
+  "cases": 136,
+  "top_n": 25,
+  "hits": 16,
+  "expected_hits": 16.7,
+  "simple_hits": 13,
+  "listed_cases": 99,
+  "top": [
+   {
+    "place": "Delhi",
+    "category": "Murder",
+    "p": 0.964,
+    "reported": 10,
+    "examples": [
+     {
+      "title": "दिल्ली में ₹1,500 के विवाद में शख्स की चाकू मारकर हत्या, बचाने आए परिवार पर भी अटैक",
+      "url": "https://www.livehindustan.com/ncr/delhi-crime-man-stabbed-to-death-over-rs-1500-dispute-in-old-seemapuri-201798565605988.html"
+     },
+     {
+      "title": null,
+      "url": "https://www.jagran.com/delhi/new-delhi-city-delhi-senior-citizens-safety-caretakers-neighbors-involved-in-murder-ncrb-report-40485753.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Assault",
+    "p": 0.905,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "'Never Want To Hurt Sentiments...': Guru Randhawa Apologises After Backlash Over AI-Generated Photo With Guru Nanak, Deletes Post",
+      "url": "https://www.freepressjournal.in/entertainment/never-want-to-hurt-sentiments-guru-randhawa-apologises-after-backlash-over-ai-generated-photo-with-guru-nanak-deletes-post"
+     },
+     {
+      "title": "Beijing Tried To Mend Ties With India But Backed Pakistan In Aftermath Of 2025 Pahalgam Attack: Pentagon Report",
+      "url": "https://www.freepressjournal.in/india/beijing-tried-to-mend-ties-with-india-but-backed-pakistan-in-aftermath-of-2025-pahalgam-attack-pentagon-report"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Cyber Crime",
+    "p": 0.856,
+    "reported": 9,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/delhi/new-delhi-city-east-delhi-cyber-police-busted-e-challan-fraud-gang-via-1200-petrol-payment-40485758.html"
+     },
+     {
+      "title": "A year of protests and online mobilisation that pushed Delhi Police to rethink policing",
+      "url": "https://www.thehindu.com/news/cities/Delhi/a-year-of-protests-and-online-mobilisation-that-pushed-delhi-police-to-rethink-policing/article71869963.ece"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Drug Offense",
+    "p": 0.839,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Fraud",
+    "p": 0.826,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Delhi Police Uncovers Rs 8,000 Crore Crypto Fraud Network",
+      "url": "https://www.rediff.com/news/report/delhi-police-busts-cyber-fraud-network-rs-8000-cr-usdt-exposed/20261230.htm"
+     },
+     {
+      "title": "From Rs 25,000 fraud compensation to WhatsApp SIM rule: What changes from Jan 1",
+      "url": "https://ianslive.in/from-rs-25000-fraud-compensation-to-whatsapp-sim-rule-what-changes-from-jan-1--20261230101216"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Theft",
+    "p": 0.802,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "Jharkhand Police Arrests Three In Major Cable Theft Case",
+      "url": "https://www.rediff.com/news/report/three-members-of-inter-state-theft-gang-arrested-in-jharkhand/20261229.htm"
+     },
+     {
+      "title": "Google AI Cyberattack: Gemini 4 Hydrogen और Carbon का कोड चोरी, विशेषज्ञों ने जताई चिंता — CGKhabar",
+      "url": "https://cgkhabar.com/news/google-ai-cyberattack-gemini-4-hydrogen-carbon-20261230"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Assault",
+    "p": 0.792,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Mumbai: Amit Thackeray Meets Men Accused Of Attacking Ameet Satam's Office In Andheri",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-amit-thackeray-meets-men-accused-of-attacking-ameet-satams-office-in-andheri-mumbai-news"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Murder",
+    "p": 0.777,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Robbery",
+    "p": 0.747,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Fraud",
+    "p": 0.741,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Banks Report 4.44 Lakh Digital Fraud Cases Worth Rs 2918 Cr In 3 Yrs",
+      "url": "https://www.deccanchronicle.com/nation/banks-report-444-lakh-digital-fraud-cases-worth-rs-2918-cr-in-3-yrs-2018521"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Sexual violence",
+    "p": 0.734,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Lucknow, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.718,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Patna, Bihar",
+    "category": "Murder",
+    "p": 0.703,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Snatching",
+    "p": 0.668,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Drug Offense",
+    "p": 0.63,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Maharashtra: Illegal Mephedrone Labs Busted Double From 3 To 6 In 2026, Drug Seizures Decline Nearly 47 Per Cent To 98.90 Kg, Reveals Govt Data",
+      "url": "https://www.freepressjournal.in/mumbai/maharashtra-illegal-mephedrone-labs-busted-double-from-3-to-6-in-2026-drug-seizures-decline-nearly-47-per-cent-to-9890-kg-reveals-govt-data"
+     },
+     {
+      "title": "Mumbai Drug Cases Rise 10% In 2026, Seizures Drop 34% To 1,056 Kg; DRI Records 72.4% Surge In Narcotics Cases Nationwide In FY26",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-drug-cases-rise-10-in-2026-seizures-drop-34-to-1056-kg-dri-records-724-surge-in-narcotics-cases-nationwide-in-fy26"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Kidnapping",
+    "p": 0.624,
+    "reported": 1,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://haryana.punjabkesari.in/haryana/news/case-of-the-abduction-of-a-6-year-old-child-from-gurugram-police-rescued-the-gi-2414465"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.593,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Mumbai Cyber Crime: Andheri Police Bust Fraud Racket, Arrest 2 For Allegedly Duping Company Of ₹3.98 Lakh Using Fake Email ID",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-cyber-crime-andheri-police-bust-fraud-racket-arrest-2-for-allegedly-duping-company-of-398-lakh-using-fake-email-id"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Assault",
+    "p": 0.535,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Maharashtra: MNS Pune City President Sainath Babar arrested in woman tehsildar assault case",
+      "url": "https://news.webindia123.com/news/Articles/India/20261230/4538410.html"
+     }
+    ]
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Murder",
+    "p": 0.478,
+    "reported": 5,
+    "examples": [
+     {
+      "title": "RTI Activist Killed During Walk Near Bengaluru Home; Had Complained About Land Irregularities, Encroachment",
+      "url": "https://www.freepressjournal.in/india/rti-activist-killed-during-walk-near-bengaluru-home-had-complained-about-land-irregularities-encroachment"
+     },
+     {
+      "title": "RTI activist murdered in Bengaluru",
+      "url": "https://www.hindustantimes.com/cities/bengaluru-news/rti-activist-murdered-in-bengaluru-101798620204454.html"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.479,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Pune Cyber Fraud: 72-Year-Old Farmer Duped Of ₹34 Lakh By Fake ED Officials Over Bogus Money Laundering Case",
+      "url": "https://www.freepressjournal.in/pune/pune-cyber-fraud-72-year-old-farmer-duped-of-34-lakh-by-fake-ed-officials-over-bogus-money-laundering-case"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Fraud",
+    "p": 0.469,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Pune: PMC Files Case Over ₹1.22-Crore Fake Medical Bills Scam",
+      "url": "https://www.freepressjournal.in/pune/pune-pmc-files-case-over-122-crore-fake-medical-bills-scam"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Murder",
+    "p": 0.463,
+    "reported": 1,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/news/national-hyderabad-woman-plots-two-year-old-child-murder-over-husband-affair-suspicion-lures-11-year-old-boy-with-chocolates-to-kill-neighbor-son-40485800.html"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Theft",
+    "p": 0.449,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Bank locker theft and ₹70,00,000 compensation: National consumer panel upholds Maharashtra commission order | Details",
+      "url": "https://www.livemint.com/money/bank-locker-theft-and-rs-70-00-000-compensation-national-consumer-panel-upholds-maharashtra-commission-order-details-11798620459548.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Arms Act",
+    "p": 0.447,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Indore, Madhya Pradesh",
+    "category": "Sexual violence",
+    "p": 0.424,
+    "reported": 0,
+    "examples": []
+   }
+  ],
+  "missed": [
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Sexual violence",
+    "p": 0.305,
+    "reported": 3,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.hindustantimes.com/india-news/mns-pune-chief-sainath-babar-arrested-for-molesting-woman-official-obstructing-government-work-101798594758249.html"
+     }
+    ]
+   },
+   {
+    "place": "Ashok Nagar, Madhya Pradesh",
+    "category": "Murder",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "नाम पूछकर डेयरी संचालक के सीने में मारी गोली, हत्या कर तमंचा और मफलर फेंक भागे",
+      "url": "https://www.livehindustan.com/uttar-pradesh/up-bareilly-dairy-operator-shot-dead-in-chest-accused-asked-name-first-left-gun-and-muffler-201798618912513.html"
+     }
+    ]
+   },
+   {
+    "place": "Fatehabad, Uttar Pradesh",
+    "category": "Drug Offense",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Fatehabad में 1 करोड़ की हेरोइन बरामद: मुख्य सप्लायर समेत तीन तस्कर गिरफ्तार, 3.15 लाख नकद व पिस्तौल जब्त",
+      "url": "https://haryana.punjabkesari.in/haryana/news/heroin-worth-1-crore-seized-in-2414460"
+     }
+    ]
+   },
+   {
+    "place": "Sonam, Uttarakhand",
+    "category": "Murder",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "पुलिस की मदद से पत्नी को मायके से ले गया पति, घर पर हथौड़े से कूचकर मार डाला; अवैध संबंध में मर्डर की चर्चा",
+      "url": "https://www.livehindustan.com/bihar/husband-killed-wife-after-attack-with-hammer-in-bihar-madhepura-201798618638123.html"
+     }
+    ]
+   },
+   {
+    "place": "Jammu, Jammu And Kashmir",
+    "category": "Murder",
+    "p": 0.156,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "23 people killed across J&K as snow, rain wreak havoc",
+      "url": "https://navhindtimes.in/national-news/23-people-killed-across-jk-as-snow-rain-wreak-havoc/"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Drug Offense",
+    "p": 0.172,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Pune Drug Bust: Man Arrested With Mephedrone And Poppy Straw",
+      "url": "https://www.rediff.com/news/report/man-arrested-with-mephedrone-poppy-straw-worth-rs-5-lakh/20261229.htm"
+     }
+    ]
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Drug Offense",
+    "p": 0.211,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Bengaluru Drug Bust: Seven Arrested, Rs 1.69 Crore Hashish Oil, Ganja, MDMA Seized",
+      "url": "https://www.rediff.com/news/report/seven-arrested-drugs-worth-rs-169-crore-seized-in-bengaluru-raids/20261230.htm"
+     }
+    ]
+   },
+   {
+    "place": "Kolkata, West Bengal",
+    "category": "Sexual violence",
+    "p": 0.22,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.jagran.com/news/national-woman-misdeed-in-bengal-after-being-lured-to-a-house-under-the-pretext-of-being-provided-with-a-cat-40485750.html"
+     }
+    ]
+   }
+  ],
+  "brier": 0.07751
  }
 ]
