@@ -3162,5 +3162,373 @@
    }
   ],
   "brier": 0.07751
+ },
+ {
+  "day": "2026-12-31",
+  "made_at": "2026-12-30T16:39:23Z",
+  "checked_at": "2027-01-01T04:08:39Z",
+  "final": true,
+  "cases": 114,
+  "top_n": 25,
+  "hits": 12,
+  "expected_hits": 16.7,
+  "simple_hits": 11,
+  "listed_cases": 70,
+  "top": [
+   {
+    "place": "Delhi",
+    "category": "Murder",
+    "p": 0.973,
+    "reported": 8,
+    "examples": [
+     {
+      "title": "Delhi Police arrest 20-year-old roommate in JNU student murder case; accused alleges harassment",
+      "url": "https://news.webindia123.com/news/Articles/India/20261231/4538796.html"
+     },
+     {
+      "title": "JNU murder case: Accused confesses, cites harassment",
+      "url": "https://www.orissapost.com/jnu-murder-case-accused-confesses-cites-harassment/"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Assault",
+    "p": 0.92,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Man stabbed to death in east Delhi's Jagatpuri; police suspect old rivalry behind dispute",
+      "url": "https://www.hindustantimes.com/cities/delhi-news/man-stabbed-to-death-in-east-delhi-s-jagatpuri-police-suspect-old-rivalry-behind-dispute-101798717731386.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Cyber Crime",
+    "p": 0.883,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "भारतीय वित्तीय प्रणाली पर मंडराया साइबर हमलों का खतरा, RBI ने बताया बड़ा जोखिम - threat of cyberattacks looms over indian financial rbi flags it as a maj",
+      "url": "https://www.punjabkesari.in/national/news/threat-of-cyberattacks-looms-over-indian-financial-rbi-flags-it-as-a-maj-2414869"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Drug Offense",
+    "p": 0.826,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "नशीले पदार्थों के दुरुपयोग से निपटने के लिए जेपी नड्डा ने की समीक्षा बैठक",
+      "url": "https://www.tarunmitra.in/national/health-ministry-made-strategy-to-deal-with-drug-abuse/article-179289"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Theft",
+    "p": 0.801,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Fraud",
+    "p": 0.8,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Investment scams, account takeovers, UPI frauds dominate Delhi cybercrime crackdown; arrests rise 72% in 2026",
+      "url": "https://www.thehindu.com/news/cities/Delhi/investment-scams-account-takeovers-upi-frauds-dominate-delhi-cybercrime-crackdown-arrests-rise-72-in-2026/article71872972.ece"
+     },
+     {
+      "title": "Customer alerted IndusInd Bank to Rs 39,000 credit card fraud on same day, but transactions were not reversed; Delhi consumer commission orders refund with Rs 30,000 compensation",
+      "url": "https://timesofindia.indiatimes.com/legal/news/customer-alerted-indusind-bank-to-rs-39000-credit-card-fraud-on-same-day-but-transactions-were-not-reversed-delhi-consumer-commission-orders-refund-with-rs-30000-compensation/articleshow/137190562.cms"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Assault",
+    "p": 0.779,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Murder",
+    "p": 0.771,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Sexual violence",
+    "p": 0.74,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Robbery",
+    "p": 0.736,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Rapido Cab Driver Robbed At Knifepoint; Four Accused Arrested",
+      "url": "https://www.rediff.com/news/report/four-arrested-for-robbing-cab-driver-at-knifepoint-in-faridabad/20261231.htm"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Fraud",
+    "p": 0.731,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "Lodha Developers Fraud Case: Accused Rajendra Lodha Arrested, Sent To Police Custody Till January 2",
+      "url": "https://www.freepressjournal.in/mumbai/lodha-developers-fraud-case-accused-rajendra-lodha-arrested-sent-to-police-custody-till-january-2"
+     },
+     {
+      "title": "Man suspects 'hotspot scam' targeting runners and senior citizens in Malad, Mumbai Police responds",
+      "url": "https://www.moneycontrol.com/news/trends/man-suspects-hotspot-scam-targeting-runners-and-senior-citizens-in-malad-mumbai-police-responds-14114563.html"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Drug Offense",
+    "p": 0.665,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Murder",
+    "p": 0.651,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Patna, Bihar",
+    "category": "Murder",
+    "p": 0.645,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "4 लाख रुपये के कर्ज के लिए युवक की हत्या, घर में सोते समय मारी गोली",
+      "url": "https://www.tarunmitra.in/state/bihar/young-man-murdered-for-loan-of-rs-4-lakh-shot/article-179282"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Kidnapping",
+    "p": 0.639,
+    "reported": 1,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://www.tribuneindia.com/news/delhi/cbi-tracks-down-woman-in-delhi-after-11-years-on-the-run-in-minor-trafficking-case-gets-7-year-jail-term/"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Snatching",
+    "p": 0.633,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.62,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Mumbai Cyber Crime: Police Raise Financial Fraud Investigation Threshold For Regional Cyber Police Stations To ₹1 Crore",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-cyber-crime-police-raise-financial-fraud-investigation-threshold-for-regional-cyber-police-stations-to-1-crore"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Assault",
+    "p": 0.558,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Lucknow, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.546,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "मॉडल अरनब शर्मा हत्याकांड: 6 दिन बाद भी पुलिस की पकड़ से दूर आकृति, भाई के पास मिला मोबाइल - akriti absconding in arnab sharma murder case lucknow police",
+      "url": "https://www.jagran.com/uttar-pradesh/lucknow-city-akriti-absconding-in-arnab-sharma-murder-case-lucknow-police-40486800.html"
+     },
+     {
+      "title": "UP: Robbery down 84 pc, murder 48 pc in 2026 compared to 2017, says DGP",
+      "url": "https://www.hindustantimes.com/cities/lucknow-news/up-robbery-down-84-pc-murder-48-pc-in-2026-compared-to-2017-says-dgp-101798710733016.html"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.513,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Fraud",
+    "p": 0.488,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Murder",
+    "p": 0.468,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Theft",
+    "p": 0.466,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Indore, Madhya Pradesh",
+    "category": "Sexual violence",
+    "p": 0.424,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Murder",
+    "p": 0.423,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Toddlers found dead after allegedly eating cake in Pune",
+      "url": "https://www.siasat.com/toddlers-found-dead-after-allegedly-eating-cake-in-pune-3611011/"
+     },
+     {
+      "title": "Pune: 19-Year-Old Arrested For Killing Roommate, Hiding Severed Head & Arm",
+      "url": "https://www.freepressjournal.in/pune/pune-19-year-old-arrested-for-killing-roommate-hiding-severed-head-arm"
+     }
+    ]
+   }
+  ],
+  "missed": [
+   {
+    "place": "Mohali, Madhya Pradesh",
+    "category": "Assault",
+    "p": 0.054,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Prem Dhillon Performance Targeted In Chandigarh Firing Incident",
+      "url": "https://www.rediff.com/news/report/firing-at-chandigarh-club-before-prem-dhillon-performance/20261230.htm"
+     }
+    ]
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Assault",
+    "p": 0.372,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Bengaluru: Four police personnel suspended for assaulting advocates",
+      "url": "https://www.hindustantimes.com/cities/bengaluru-news/bengaluru-four-police-personnel-suspended-for-assaulting-advocates-101798692383741.html"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Assault",
+    "p": 0.372,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Two injured in knife attack in Hyderabad's Old City",
+      "url": "https://www.siasat.com/two-injured-in-knife-attack-in-hyderabads-old-city-3611050/"
+     }
+    ]
+   },
+   {
+    "place": "Ahmedabad, Gujarat",
+    "category": "Cyber Crime",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Gujarat: Cross-border links uncovered in digital arrest fraud; seven held",
+      "url": "https://ianslive.in/cops-uncover-cross-border-links-in-rs-590-crore-digital-arrest-fraud-seven-held-across-gujarat-telangana--20261231164210"
+     }
+    ]
+   },
+   {
+    "place": "Sohna, Haryana",
+    "category": "Murder",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "सोहना में दिनदहाड़े महिला की बेरहमी से हत्या, घर से लाखों रुपये के जेवरात व कीमती सामान मिला गायब",
+      "url": "https://haryana.punjabkesari.in/haryana/news/woman-brutally-murdered-in-sohna-2414644"
+     }
+    ]
+   },
+   {
+    "place": "Tirupati, Andhra Pradesh",
+    "category": "Murder",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "JNU murder case: Roommate held for killing student with dumbbells",
+      "url": "https://www.newindianexpress.com/cities/delhi/2026/Dec/31/jnu-murder-case-roommate-held-for-killing-student-with-dumbbells"
+     }
+    ]
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Drug Offense",
+    "p": 0.263,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Bengaluru Drug Bust: Man Arrested With Ganja, Odisha-Andhra Pradesh Link Probed",
+      "url": "https://www.rediff.com/news/report/man-held-with-75-kg-ganja-in-bengaluru/20261231.htm"
+     }
+    ]
+   },
+   {
+    "place": "Jammu, Jammu And Kashmir",
+    "category": "Murder",
+    "p": 0.264,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Kashmir avalanches: 11 killed in Gurez, Tulail; 55 houses damaged in Bandipora",
+      "url": "https://www.moneycontrol.com/city/kashmir-avalanches-11-killed-in-gurez-tulail-55-houses-damaged-in-bandipora-article-14114476.html"
+     }
+    ]
+   }
+  ],
+  "brier": 0.06839
  }
 ]
