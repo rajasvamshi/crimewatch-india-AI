@@ -3530,5 +3530,390 @@
    }
   ],
   "brier": 0.06839
+ },
+ {
+  "day": "2027-01-01",
+  "made_at": "2026-12-31T18:18:02Z",
+  "checked_at": "2027-01-02T01:46:43Z",
+  "final": true,
+  "cases": 105,
+  "top_n": 25,
+  "hits": 13,
+  "expected_hits": 16.3,
+  "simple_hits": 10,
+  "listed_cases": 62,
+  "top": [
+   {
+    "place": "Delhi",
+    "category": "Murder",
+    "p": 0.976,
+    "reported": 5,
+    "examples": [
+     {
+      "title": "Father's Slap Turns Deadly For 6-Year-Old Girl, 16-Year-Old Boy Detained For Her Murder In Revenge",
+      "url": "https://www.oneindia.com/new-delhi/father-slap-turns-deadly-for-6-year-old-girl-16-year-old-boy-detained-for-her-murder-in-revenge-8305227.html"
+     },
+     {
+      "title": "JNU हत्याकांड: बेस्ट फ्रेंड से कैसे बना कातिल, रवि तेजा और नरेंद्र के बीच आई 'फीमेल फ्रेंड' कौन? - jnu murder female friend led to ravi tejas death by best friend",
+      "url": "https://www.jagran.com/delhi/new-delhi-city-jnu-murder-female-friend-led-to-ravi-tejas-death-by-best-friend-40487943.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Assault",
+    "p": 0.913,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Two Indian seafarers missing after Liberia-flagged oil tanker attacked in Hormuz Strait",
+      "url": "https://www.orissapost.com/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-in-hormuz-strait/"
+     },
+     {
+      "title": "Pahalgam Attack Case: Trial in Absentia Begins Against Pak-Based Handlers",
+      "url": "https://www.deccanchronicle.com/nation/current-affairs/pahalgam-attack-case-trial-in-absentia-begins-against-pak-based-handlers-2019229"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Cyber Crime",
+    "p": 0.87,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "AI-driven cyber threats, DPDP compliance deadline to accelerate Indias cybersecurity spending in 2027",
+      "url": "https://www.livemint.com/technology/aidriven-cyber-threats-dpdp-compliance-deadline-to-accelerate-indias-cybersecurity-spending-in-2027-11798817861618.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Drug Offense",
+    "p": 0.828,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Delhi Police Seizes Rs 1 Crore Hybrid Cannabis And Charas, Two Arrested",
+      "url": "https://www.rediff.com/news/report/delhi-police-arrest-drug-peddlers-seize-rs-1-crore-contraband/20270101.htm"
+     },
+     {
+      "title": "Delhi Police Nabs Two Drug Peddlers, Recovers Rs 1 Crore Worth Of Narcotics | Rediff-TV",
+      "url": "https://tv.rediff.com/news/delhi-police-nabs-two-drug-peddlers-recovers-rs-1-crore-worth-of-narcotics/421146"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Fraud",
+    "p": 0.792,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Theft",
+    "p": 0.774,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Murder",
+    "p": 0.766,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Assault",
+    "p": 0.75,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Fraud",
+    "p": 0.736,
+    "reported": 4,
+    "examples": [
+     {
+      "title": "ED Attaches 7 Mumbai Properties Worth ₹43.78 Crore In Bank Of Baroda Fraud Case",
+      "url": "https://www.freepressjournal.in/mumbai/ed-attaches-7-mumbai-properties-worth-4378-crore-in-bank-of-baroda-fraud-case"
+     },
+     {
+      "title": "RBI Banking Rules 2027 Kick In, ₹25,000 Fraud Compensation & Stricter Loan Recovery Norms Take Effect",
+      "url": "https://www.freepressjournal.in/business/rbi-banking-rules-2027-kick-in-25000-fraud-compensation-stricter-loan-recovery-norms-take-effect"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Sexual violence",
+    "p": 0.725,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Delhi",
+    "category": "Robbery",
+    "p": 0.691,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Patna, Bihar",
+    "category": "Murder",
+    "p": 0.652,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Bengaluru, Karnataka",
+    "category": "Murder",
+    "p": 0.644,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Drug Offense",
+    "p": 0.641,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Mumbai Police Detect Five Suspected Drug Users During New Year Celebrations Using Specialised Anti-Narcotics Forensic Van",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-police-detect-five-suspected-drug-users-during-new-year-celebrations-using-specialised-anti-narcotics-forensic-van"
+     },
+     {
+      "title": "New Year 2027: Five held as Mumbai Police deploy anti-narcotics van for New Year's Eve checks in Santacruz, Khar and Juhu",
+      "url": "https://www.mid-day.com/mumbai/mumbai-crime-news/article/new-year-2027-five-held-on-new-years-eve-as-mumbai-police-deploys-its-anti-narcotics-van-in-santacruz-khar-and-juhu-23666458"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Kidnapping",
+    "p": 0.639,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.585,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Maharashtra Cyber Arrests Another Accused In SBI Data Theft Case Involving 3.75 Lakh Customer Records Leaked On Dark Web",
+      "url": "https://www.freepressjournal.in/mumbai/maharashtra-cyber-arrests-another-accused-in-sbi-data-theft-case-involving-375-lakh-customer-records-leaked-on-dark-web"
+     }
+    ]
+   },
+   {
+    "place": "Lucknow, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.547,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "शिवा शर्मा हत्याकांड की मुख्य आरोपित श्रद्धा दुबे से जेल में मिली मां, 22 अक्टूबर से बहन व ड्राइवर के साथ के साथ बंद - mother of shraddha and rashmi dubey met then in jail after 68 days shraddha says ",
+      "url": "https://www.jagran.com/uttar-pradesh/lucknow-city-mother-of-shraddha-and-rashmi-dubey-met-then-in-jail-after-68-days-shraddha-says-she-in-innocent-40488502.html"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Assault",
+    "p": 0.539,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Pune Pub Firing: Husband-Wife Duo Among Three Arrested | Rediff-TV",
+      "url": "https://tv.rediff.com/news/pune-pub-firing-husbandwife-duo-among-three-arrested/421068"
+     },
+     {
+      "title": "Pune pub firing: Man, wife from Rajasthan among three held; couple provided logistical support",
+      "url": "https://www.hindustantimes.com/cities/pune-news/pune-pub-firing-man-wife-from-rajasthan-among-three-held-couple-provided-logistical-support-101798773187847.html"
+     }
+    ]
+   },
+   {
+    "place": "Delhi",
+    "category": "Snatching",
+    "p": 0.506,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Cyber Crime",
+    "p": 0.501,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "64-year-old man plays trumpet on Pune streets to repay Rs 25 lakh debt, wins hearts online",
+      "url": "https://www.moneycontrol.com/news/trends/64-year-old-man-plays-trumpet-on-pune-streets-to-repay-rs-25-lakh-debt-wins-hearts-online-14115032.html"
+     },
+     {
+      "title": "Pune Senior Citizen Cyber Fraud: Rs 40.5 Lakh Lost To Fake Cop",
+      "url": "https://www.rediff.com/news/report/pune-senior-citizen-cheated-of-rs-4050-lakh-by-fake-cop/20270101.htm"
+     }
+    ]
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Fraud",
+    "p": 0.474,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "Bank of Maharashtra fraud: Cops find Chinese link; woman accused 'converted' crypto into cash",
+      "url": "https://www.hindustantimes.com/india-news/bank-of-maharashtra-fraud-cops-find-chinese-link-woman-accused-converted-crypto-into-cash-101798798235573.html"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Murder",
+    "p": 0.457,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Pune, Maharashtra",
+    "category": "Murder",
+    "p": 0.451,
+    "reported": 3,
+    "examples": [
+     {
+      "title": "Nanded Court Attack : नांदेड न्यायालय परिसरात रक्तरंजित थरार : सात जणांच्या टोळक्याचा हल्ला; तरुणाची जागीच हत्या",
+      "url": "https://www.prahaar.in/2027/01/01/nanded-court-attack-nanded-crime-news-deadly-attack-inside-courtroom-a-man-is-hacked-to-death-with-swords-by-a-gang/"
+     },
+     {
+      "title": "Pune Crime: 10 Including 4 Minors Booked For Allegedly Attacking 22-Year-Old Complainant In July Murder Case In Katraj",
+      "url": "https://www.freepressjournal.in/pune/pune-crime-10-including-4-minors-booked-for-allegedly-attacking-22-year-old-complainant-in-july-murder-case-in-katraj"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Assault",
+    "p": 0.443,
+    "reported": 0,
+    "examples": []
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Theft",
+    "p": 0.437,
+    "reported": 1,
+    "examples": [
+     {
+      "title": "MP student arrested for sharing stolen SBI customer data",
+      "url": "https://www.hindustantimes.com/cities/mumbai-news/mp-student-arrested-for-sharing-stolen-sbi-customer-data-101798823136672.html"
+     }
+    ]
+   }
+  ],
+  "missed": [
+   {
+    "place": "Mysuru, Karnataka",
+    "category": "Assault",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Wild Tusker Attacks Two RRT Staffers in Madikeri; One Critical",
+      "url": "https://avenuemail.in/wild-tusker-attacks-two-rrt-staffers-in-madikeri-one-critical/"
+     }
+    ]
+   },
+   {
+    "place": "Thanjavur, Tamil Nadu",
+    "category": "Sexual violence",
+    "p": 0,
+    "reported": 2,
+    "examples": [
+     {
+      "title": null,
+      "url": "https://theekkathir.in/news/thanjavur-gang-rape-disabled-girl-police-hunt-four-youths"
+     }
+    ]
+   },
+   {
+    "place": "Shahjahanpur, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.06,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "शाहजहांपुर: भाभी की हत्या में चचेरा देवर फरार, आरोपित की तलाश में जुटी पुलिस",
+      "url": "https://www.tarunmitra.in/state/uttar-pradesh/shahjahanpur-police-engaged-in-search-of-absconding-cousin-brother-in-law-in/article-179432"
+     }
+    ]
+   },
+   {
+    "place": "Hyderabad, Telangana",
+    "category": "Theft",
+    "p": 0.128,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Goat's Reunion With Kids Exposes Livestock Theft Racket In Narayanpet",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/goats-reunion-with-kids-exposes-livestock-theft-racket-in-narayanpet-2019060"
+     }
+    ]
+   },
+   {
+    "place": "Palghar, Maharashtra",
+    "category": "Murder",
+    "p": 0.171,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "पती मासेमारीसाठी गुजरातला, गावात दोन महिलांची हत्या; पालघरमध्ये दुहेरी हत्याकांडाने खळबळ",
+      "url": "https://www.lokmat.com/thane/double-murder-in-palghar-on-new-year-day-two-women-killed-child-found-crying-at-home-a1001/"
+     }
+    ]
+   },
+   {
+    "place": "Chennai, Tamil Nadu",
+    "category": "Fraud",
+    "p": 0.181,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Woman arrested for cheating 100 people of over ₹3.21 crore on promise of allotting tenements in Chennai",
+      "url": "https://www.thehindu.com/news/cities/chennai/woman-arrested-for-cheating-100-people-of-over-321-crore-on-promise-of-allotting-tenements-in-chennai/article71879347.ece"
+     }
+    ]
+   },
+   {
+    "place": "Meerut, Uttar Pradesh",
+    "category": "Murder",
+    "p": 0.188,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Meerut Father Kills Son To Avoid Debt, Seeks Sympathy - Rediff.com India News",
+      "url": "https://www.rediff.com/news/report/up-man-kills-10-year-old-son-over-debt-pressure/20270101.htm"
+     }
+    ]
+   },
+   {
+    "place": "Mumbai, Maharashtra",
+    "category": "Robbery",
+    "p": 0.203,
+    "reported": 2,
+    "examples": [
+     {
+      "title": "Mumbai Crime: 60-Year-Old Woman Allegedly Robbed Of Gold Worth ₹3.57 Lakh Aboard Hubballi–Dadar Express After Consuming Sweet; FIR Registered",
+      "url": "https://www.freepressjournal.in/mumbai/mumbai-crime-60-year-old-woman-allegedly-robbed-of-gold-worth-357-lakh-aboard-hubballidadar-express-after-consuming-sweet-fir-registered"
+     }
+    ]
+   }
+  ],
+  "brier": 0.06039
  }
 ]
